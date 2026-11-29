@@ -21,15 +21,15 @@ UI = {
     "en": {"view": "View on {m}", "soon": "Coming soon to {m}", "more": "More {n} designs",
            "all": "All designs", "niche": "Niche", "available": "Available as a {p} on {m}.",
            "soon_long": "This design is being published on {m}. The link appears here as soon as it is live.",
-           "artwork": "The artwork", "note": "Sold and shipped by Amazon. Prices, sizes and colours are on the product page."},
+           "artwork": "The artwork", "home": "Home", "also": "You may also like", "note": "Sold and shipped by Amazon. Prices, sizes and colours are on the product page."},
     "de": {"view": "Bei {m} ansehen", "soon": "Bald auf {m}", "more": "Mehr {n} Motive",
            "all": "Alle Motive", "niche": "Thema", "available": "Erhältlich als {p} auf {m}.",
            "soon_long": "Dieses Motiv wird gerade auf {m} veröffentlicht. Der Link erscheint hier, sobald es live ist.",
-           "artwork": "Das Motiv", "note": "Verkauf und Versand durch Amazon. Preise, Größen und Farben stehen auf der Produktseite."},
+           "artwork": "Das Motiv", "home": "Startseite", "also": "Das könnte dir auch gefallen", "note": "Verkauf und Versand durch Amazon. Preise, Größen und Farben stehen auf der Produktseite."},
     "it": {"view": "Vedi su {m}", "soon": "Presto su {m}", "more": "Altre grafiche {n}",
            "all": "Tutte le grafiche", "niche": "Tema", "available": "Disponibile come {p} su {m}.",
            "soon_long": "Questa grafica è in pubblicazione su {m}. Il link apparirà qui appena sarà online.",
-           "artwork": "La grafica", "note": "Venduto e spedito da Amazon. Prezzi, taglie e colori sono sulla pagina del prodotto."},
+           "artwork": "La grafica", "home": "Home", "also": "Potrebbe piacerti anche", "note": "Venduto e spedito da Amazon. Prezzi, taglie e colori sono sulla pagina del prodotto."},
 }
 def ui(lang): return UI.get(lang.split("-")[0], UI["en"])
 
@@ -129,7 +129,7 @@ h2.sec{font-size:1.6rem;margin:0 0 16px}
 .prose{max-width:720px}.prose h1{font-size:2.2rem;margin-top:0}.prose h2{margin-top:2em}
 .fill{background:#fff3c4;padding:0 4px;border-radius:4px}
 footer{background:var(--plum);color:#e9dbe7;padding:28px 0;font-size:.88rem}
-footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer .wrap{display:flex;justify-content:space-between;gap:12px 16px;flex-wrap:wrap}footer .fn{flex-basis:100%;order:-1;font-size:.82rem}
 footer a{color:#fff}
 @media (max-width:760px){.hero .wrap{grid-template-columns:1fr}.hero img{width:120px;order:-1}.prod{grid-template-columns:1fr;gap:24px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}nav.main{gap:12px}}
 """
@@ -162,7 +162,7 @@ def page(path, title, desc, body, lang="en", og_img=None, og_type="website", ext
 <link rel="apple-touch-icon" href="{r}img/brand/logo-180.png">
 <link rel="stylesheet" href="{r}assets/site.css">
 {extra_head}
-{('<script type="application/ld+json">' + json.dumps(jsonld, ensure_ascii=False) + '</script>') if jsonld else ''}
+{''.join('<script type="application/ld+json">' + json.dumps(j, ensure_ascii=False) + '</script>' for j in (jsonld if isinstance(jsonld, list) else [jsonld])) if jsonld else ''}
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -172,6 +172,7 @@ def page(path, title, desc, body, lang="en", og_img=None, og_type="website", ext
 """
     foot = f"""<footer><div class="wrap">
 <div>&copy; {datetime.date.today().year} {e(BRAND)}. Original designs, printed on demand and sold through Amazon.</div>
+<div class="fn">{' &middot; '.join(f'<a href="{r}niches/{n["slug"]}/">{e(n["name"])}</a>' for n in cfg["niches"])}</div>
 <div><a href="{r}about/">About</a> &middot; <a href="{r}legal/">Imprint &amp; privacy</a> &middot; <a href="{cfg['pinterest']}" rel="me noopener">Pinterest</a></div>
 </div></footer>
 </body></html>
@@ -185,7 +186,7 @@ def card(d):
     u = ui(d["lang"])
     status = f'<span class="tag">{e(d["market"])}</span>' if d["amazon"] else f'<span class="tag soon">{e(u["soon"].format(m=d["market"]))}</span>'
     return f"""<a class="card" href="{{R}}designs/{d['slug']}/" lang="{d['lang']}">
-<div class="ph"><img src="{{R}}img/{d['slug']}/1-sm.webp" alt="{e(d['name'])} {e(d['product'])}" width="480" height="720" loading="lazy"></div>
+<div class="ph"><img src="{{R}}img/{d['slug']}/1-sm.webp" alt="{e(d.get('alt') or d['name'])}" width="480" height="720" loading="lazy"></div>
 <div class="tx">{status}<h3>{e(d['name'])}</h3><p>{e(d['summary'])}</p></div></a>"""
 
 def build_pages():
@@ -204,6 +205,7 @@ def build_pages():
 </div></main>"""
     ld = {"@context": "https://schema.org", "@type": "Organization", "name": BRAND, "url": BASE + "/",
           "logo": BASE + "/img/brand/logo-512.png", "sameAs": [cfg["pinterest"]]}
+    ld = [ld, {"@context": "https://schema.org", "@type": "WebSite", "name": BRAND, "url": BASE + "/"}, itemlist(live)]
     urls.append(page("index.html", f"{BRAND} | Funny hobby shirts and jumpers",
                      "Original funny designs for darts, airsoft, gardening, ice fishing, sauna, retirement and graduation, available as shirts and jumpers on Amazon.",
                      body, jsonld=ld))
@@ -211,14 +213,15 @@ def build_pages():
     for n in cfg["niches"]:
         ds = [d for d in designs if d["niche"] == n["slug"]]
         body = f"""<main><div class="wrap">
-<div class="crumbs"><a href="{{R}}">Home</a> / {e(n['name'])}</div>
-<div class="prose"><h1>{e(n['title'])}</h1><p>{e(n['intro'])}</p></div>
+<div class="crumbs"><a href="{{R}}">{e(ui(n['lang'])['home'])}</a> / {e(n['name'])}</div>
+<div class="prose"><h1>{e(n['title'])}</h1><p>{e(n['intro'])}</p><p>{e(n.get('more',''))}</p></div>
 <div class="grid" style="margin-top:24px">{''.join(card(d) for d in ds)}</div>
 <p style="margin-top:40px"><a href="{{R}}#niches">&larr; {e(ui(n['lang'])['all'])}</a></p>
 </div></main>"""
         ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": n["title"], "inLanguage": n["lang"],
               "breadcrumb": crumbs([("Home", BASE + "/"), (n["name"], f"{BASE}/niches/{n['slug']}/")])}
-        urls.append(page(f"niches/{n['slug']}/index.html", f"{n['title']} | {BRAND}", n["intro"][:158], body,
+        ld = [ld, itemlist(ds)]
+        urls.append(page(f"niches/{n['slug']}/index.html", n.get("seo_title") or f"{n['title']} | {BRAND}", n.get("seo_desc") or n["intro"][:158], body,
                          lang=n["lang"], og_img=f"{BASE}/img/{ds[0]['slug']}/1.jpg", jsonld=ld))
     # designs
     for d in designs:
@@ -233,11 +236,16 @@ def build_pages():
             cta = f"""<p>{e(u['soon_long'].format(m=d['market']))}</p>
 <div class="cta"><span class="btn off" aria-disabled="true">{e(u['soon'].format(m=d['market']))}</span></div>"""
         others = [x for x in designs if x["niche"] == d["niche"] and x is not d]
-        more = (f"""<h2 class="sec" style="margin-top:48px">{e(u['more'].format(n=n['name']))}</h2><div class="grid">{''.join(card(x) for x in others)}</div>""" if others else "")
+        if others:
+            more = f"""<h2 class="sec" style="margin-top:48px">{e(u['more'].format(n=n['name']))}</h2><div class="grid">{''.join(card(x) for x in others)}</div>"""
+        else:
+            rest = [x for x in designs if x is not d and x["lang"].split("-")[0] == d["lang"].split("-")[0]]
+            rest += [x for x in designs if x is not d and x not in rest]
+            more = f"""<h2 class="sec" style="margin-top:48px">{e(u['also'])}</h2><div class="grid">{''.join(card(x) for x in rest[:4])}</div>"""
         body = f"""<main><div class="wrap">
-<div class="crumbs"><a href="{{R}}">Home</a> / <a href="{{R}}niches/{n['slug']}/">{e(n['name'])}</a> / {e(d['name'])}</div>
+<div class="crumbs"><a href="{{R}}">{e(u['home'])}</a> / <a href="{{R}}niches/{n['slug']}/">{e(n['name'])}</a> / {e(d['name'])}</div>
 <div class="prod">
-<div class="gal"><div class="main"><img id="mainimg" src="{{R}}img/{d['slug']}/1.webp" alt="{e(d['name'])} {e(d['product'])}" width="800" height="1200"></div><div class="thumbs">{thumbs}</div></div>
+<div class="gal"><div class="main"><img id="mainimg" src="{{R}}img/{d['slug']}/1.webp" alt="{e(d.get('alt') or d['name'])}" width="800" height="1200" fetchpriority="high"></div><div class="thumbs">{thumbs}</div></div>
 <div class="info"><span class="tag">{e(n['name'])}</span>
 <h1>{e(d['name'])}</h1>
 <p class="lead">{e(d['summary'])}</p>
@@ -248,13 +256,14 @@ def build_pages():
 {more}
 </div></main>
 <script>document.querySelectorAll('.thumbs button').forEach(b=>b.addEventListener('click',()=>{{document.getElementById('mainimg').src=b.dataset.src;document.querySelectorAll('.thumbs button').forEach(x=>x.setAttribute('aria-current',x===b));}}));</script>"""
-        desc = (d["summary"] + " " + d["body"][0])[:158]
+        desc = d.get("seo_desc") or (d["summary"] + " " + d["body"][0])[:158]
         url = f"{BASE}/designs/{d['slug']}/"
         ld = {"@context": "https://schema.org", "@type": "WebPage", "name": d["name"], "inLanguage": d["lang"],
               "description": desc, "primaryImageOfPage": f"{BASE}/img/{d['slug']}/1.jpg",
               "breadcrumb": crumbs([("Home", BASE + "/"), (n["name"], f"{BASE}/niches/{n['slug']}/"), (d["name"], url)])}
         extra = f'<meta property="article:published_time" content="{TODAY}">\n<meta property="article:section" content="{e(n["name"])}">'
-        urls.append(page(f"designs/{d['slug']}/index.html", f"{d['name']} {d['product']} | {BRAND}", desc, body,
+        extra += f'\n<link rel="preload" as="image" href="../../img/{d["slug"]}/1.webp" fetchpriority="high">'
+        urls.append(page(f"designs/{d['slug']}/index.html", d.get("seo_title") or f"{d['name']} {d['product']} | {BRAND}", desc, body,
                          lang=d["lang"], og_img=f"{BASE}/img/{d['slug']}/1.jpg", og_type="article", extra_head=extra, jsonld=ld))
     # about
     body = f"""<main><div class="wrap prose">
@@ -295,6 +304,9 @@ Email: {em}</p>
 
 def crumbs(items):
     return {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": n, "item": u} for i, (n, u) in enumerate(items)]}
+def itemlist(ds):
+    return {"@context": "https://schema.org", "@type": "ItemList", "itemListElement": [
+        {"@type": "ListItem", "position": i + 1, "url": f"{BASE}/designs/{d['slug']}/", "name": d["name"]} for i, d in enumerate(ds)]}
 def first(ns): return next(d for d in designs if d["niche"] == ns)
 def count(ns): return sum(1 for d in designs if d["niche"] == ns)
 
@@ -304,8 +316,12 @@ def main():
     open(os.path.join(OUT, "assets", "site.css"), "w").write(CSS.strip())
     build_images()
     urls = build_pages()
-    sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
-    sm += [f"<url><loc>{u}</loc><lastmod>{TODAY}</lastmod></url>" for u in urls]
+    sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">']
+    bys = {f"{BASE}/designs/{d['slug']}/": d for d in designs}
+    for u in urls:
+        d = bys.get(u)
+        imgs = "".join(f"<image:image><image:loc>{BASE}/img/{d['slug']}/{i[0]}.jpg</image:loc></image:image>" for i in d["_imgs"]) if d else ""
+        sm.append(f"<url><loc>{u}</loc><lastmod>{TODAY}</lastmod>{imgs}</url>")
     sm.append("</urlset>")
     open(os.path.join(OUT, "sitemap.xml"), "w").write("\n".join(sm) + "\n")
     open(os.path.join(OUT, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n")

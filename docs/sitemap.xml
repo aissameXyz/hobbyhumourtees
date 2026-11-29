@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 <url><loc>https://www.hobbyhumourtees.com/</loc><lastmod>2026-11-29</lastmod></url>
 <url><loc>https://www.hobbyhumourtees.com/niches/darts/</loc><lastmod>2026-11-29</lastmod></url>
 <url><loc>https://www.hobbyhumourtees.com/niches/airsoft/</loc><lastmod>2026-11-29</lastmod></url>
@@ -10,16 +10,16 @@
 <url><loc>https://www.hobbyhumourtees.com/niches/graduation/</loc><lastmod>2026-11-29</lastmod></url>
 <url><loc>https://www.hobbyhumourtees.com/niches/mock-trial/</loc><lastmod>2026-11-29</lastmod></url>
 <url><loc>https://www.hobbyhumourtees.com/niches/anti-valentines/</loc><lastmod>2026-11-29</lastmod></url>
-<url><loc>https://www.hobbyhumourtees.com/designs/im-only-here-for-the-180s/</loc><lastmod>2026-11-29</lastmod></url>
-<url><loc>https://www.hobbyhumourtees.com/designs/my-weekend-plan-airsoft/</loc><lastmod>2026-11-29</lastmod></url>
-<url><loc>https://www.hobbyhumourtees.com/designs/airsoft-papa/</loc><lastmod>2026-11-29</lastmod></url>
-<url><loc>https://www.hobbyhumourtees.com/designs/my-allotment-is-where-im-happiest/</loc><lastmod>2026-11-29</lastmod></url>
-<url><loc>https://www.hobbyhumourtees.com/designs/id-rather-be-ice-fishing/</loc><lastmod>2026-11-29</lastmod></url>
-<url><loc>https://www.hobbyhumourtees.com/designs/ich-komme-nur-zum-aufguss/</loc><lastmod>2026-11-29</lastmod></url>
-<url><loc>https://www.hobbyhumourtees.com/designs/rentner-2027/</loc><lastmod>2026-11-29</lastmod></url>
-<url><loc>https://www.hobbyhumourtees.com/designs/abi-2027/</loc><lastmod>2026-11-29</lastmod></url>
-<url><loc>https://www.hobbyhumourtees.com/designs/objection-im-in-mock-trial/</loc><lastmod>2026-11-29</lastmod></url>
-<url><loc>https://www.hobbyhumourtees.com/designs/cupid-missed/</loc><lastmod>2026-11-29</lastmod></url>
+<url><loc>https://www.hobbyhumourtees.com/designs/im-only-here-for-the-180s/</loc><lastmod>2026-11-29</lastmod><image:image><image:loc>https://www.hobbyhumourtees.com/img/im-only-here-for-the-180s/1.jpg</image:loc></image:image><image:image><image:loc>https://www.hobbyhumourtees.com/img/im-only-here-for-the-180s/2.jpg</image:loc></image:image><image:image><image:loc>https://www.hobbyhumourtees.com/img/im-only-here-for-the-180s/3.jpg</image:loc></image:image><image:image><image:loc>https://www.hobbyhumourtees.com/img/im-only-here-for-the-180s/4.jpg</image:loc></image:image></url>
+<url><loc>https://www.hobbyhumourtees.com/designs/my-weekend-plan-airsoft/</loc><lastmod>2026-11-29</lastmod><image:image><image:loc>https://www.hobbyhumourtees.com/img/my-weekend-plan-airsoft/1.jpg</image:loc></image:image><image:image><image:loc>https://www.hobbyhumourtees.com/img/my-weekend-plan-airsoft/2.jpg</image:loc></image:image></url>
+<url><loc>https://www.hobbyhumourtees.com/designs/airsoft-papa/</loc><lastmod>2026-11-29</lastmod><image:image><image:loc>https://www.hobbyhumourtees.com/img/airsoft-papa/1.jpg</image:loc></image:image><image:image><image:loc>https://www.hobbyhumourtees.com/img/airsoft-papa/2.jpg</image:loc></image:image></url>
+<url><loc>https://www.hobbyhumourtees.com/designs/my-allotment-is-where-im-happiest/</loc><lastmod>2026-11-29</lastmod><image:image><image:loc>https://www.hobbyhumourtees.com/img/my-allotment-is-where-im-happiest/1.jpg</image:loc></image:image></url>
+<url><loc>https://www.hobbyhumourtees.com/designs/id-rather-be-ice-fishing/</loc><lastmod>2026-11-29</lastmod><image:image><image:loc>https://www.hobbyhumourtees.com/img/id-rather-be-ice-fishing/1.jpg</image:loc></image:image><image:image><image:loc>https://www.hobbyhumourtees.com/img/id-rather-be-ice-fishing/2.jpg</image:loc></image:image></url>
+<url><loc>https://www.hobbyhumourtees.com/designs/ich-komme-nur-zum-aufguss/</loc><lastmod>2026-11-29</lastmod><image:image><image:loc>https://www.hobbyhumourtees.com/img/ich-komme-nur-zum-aufguss/1.jpg</image:loc></image:image><image:image><image:loc>https://www.hobbyhumourtees.com/img/ich-komme-nur-zum-aufguss/2.jpg</image:loc></image:image></url>
+<url><loc>https://www.hobbyhumourtees.com/designs/rentner-2027/</loc><lastmod>2026-11-29</lastmod><image:image><image:loc>https://www.hobbyhumourtees.com/img/rentner-2027/1.jpg</image:loc></image:image><image:image><image:loc>https://www.hobbyhumourtees.com/img/rentner-2027/2.jpg</image:loc></image:image><image:image><image:loc>https://www.hobbyhumourtees.com/img/rentner-2027/3.jpg</image:loc></image:image><image:image><image:loc>https://www.hobbyhumourtees.com/img/rentner-2027/4.jpg</image:loc></image:image></url>
+<url><loc>https://www.hobbyhumourtees.com/designs/abi-2027/</loc><lastmod>2026-11-29</lastmod><image:image><image:loc>https://www.hobbyhumourtees.com/img/abi-2027/1.jpg</image:loc></image:image><image:image><image:loc>https://www.hobbyhumourtees.com/img/abi-2027/2.jpg</image:loc></image:image><image:image><image:loc>https://www.hobbyhumourtees.com/img/abi-2027/3.jpg</image:loc></image:image><image:image><image:loc>https://www.hobbyhumourtees.com/img/abi-2027/4.jpg</image:loc></image:image></url>
+<url><loc>https://www.hobbyhumourtees.com/designs/objection-im-in-mock-trial/</loc><lastmod>2026-11-29</lastmod><image:image><image:loc>https://www.hobbyhumourtees.com/img/objection-im-in-mock-trial/1.jpg</image:loc></image:image><image:image><image:loc>https://www.hobbyhumourtees.com/img/objection-im-in-mock-trial/2.jpg</image:loc></image:image><image:image><image:loc>https://www.hobbyhumourtees.com/img/objection-im-in-mock-trial/3.jpg</image:loc></image:image><image:image><image:loc>https://www.hobbyhumourtees.com/img/objection-im-in-mock-trial/4.jpg</image:loc></image:image></url>
+<url><loc>https://www.hobbyhumourtees.com/designs/cupid-missed/</loc><lastmod>2026-11-29</lastmod><image:image><image:loc>https://www.hobbyhumourtees.com/img/cupid-missed/1.jpg</image:loc></image:image><image:image><image:loc>https://www.hobbyhumourtees.com/img/cupid-missed/2.jpg</image:loc></image:image></url>
 <url><loc>https://www.hobbyhumourtees.com/about/</loc><lastmod>2026-11-29</lastmod></url>
 <url><loc>https://www.hobbyhumourtees.com/legal/</loc><lastmod>2026-11-29</lastmod></url>
 </urlset>

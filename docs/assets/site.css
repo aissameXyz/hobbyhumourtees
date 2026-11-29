@@ -55,6 +55,6 @@ h2.sec{font-size:1.6rem;margin:0 0 16px}
 .prose{max-width:720px}.prose h1{font-size:2.2rem;margin-top:0}.prose h2{margin-top:2em}
 .fill{background:#fff3c4;padding:0 4px;border-radius:4px}
 footer{background:var(--plum);color:#e9dbe7;padding:28px 0;font-size:.88rem}
-footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer .wrap{display:flex;justify-content:space-between;gap:12px 16px;flex-wrap:wrap}footer .fn{flex-basis:100%;order:-1;font-size:.82rem}
 footer a{color:#fff}
 @media (max-width:760px){.hero .wrap{grid-template-columns:1fr}.hero img{width:120px;order:-1}.prod{grid-template-columns:1fr;gap:24px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}nav.main{gap:12px}}
