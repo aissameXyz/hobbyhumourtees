@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://aissamexyz.github.io/hobbyhumourtees/sitemap.xml
