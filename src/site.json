@@ -114,7 +114,13 @@
       ],
       "seo_title": "I'm Only Here For The 180s Darts Sweatshirt | Funny Darts Jumper",
       "seo_desc": "Funny darts jumper with a retro dartboard and three darts in the treble 20. For pub league players and darts fans. Available on Amazon.co.uk.",
-      "alt": "Man wearing a black darts sweatshirt that says I'm only here for the 180s"
+      "alt": "Man wearing a black darts sweatshirt that says I'm only here for the 180s",
+      "quip": "Ask me about my checkout. Actually, don't.",
+      "tags": [
+        "for-him",
+        "for-dad",
+        "winter"
+      ]
     },
     {
       "slug": "my-weekend-plan-airsoft",
@@ -124,15 +130,20 @@
       "name": "My Weekend Plan: Airsoft. Mud. Pizza. Repeat.",
       "product": "T-shirt",
       "market": "Amazon.it",
-      "amazon": "",
+      "amazon": "https://www.amazon.it/dp/B0HT8LPY1N",
       "summary": "Il piano del weekend di ogni giocatore di softair.",
       "body": [
         "Il piano del weekend è semplice: partita in campo, fango sugli anfibi, pizza con la squadra e poi si ricomincia.",
         "Grafica divertente con occhiali protettivi, impronta di scarpone e trancio di pizza, per chi passa ogni domenica al campo di softair."
       ],
       "seo_title": "Maglietta Softair Divertente: My Weekend Plan Airsoft Mud Pizza",
-      "seo_desc": "Maglietta divertente per giocatori di softair: airsoft, fango, pizza e si ricomincia. Grafica originale per il weekend al campo, presto su Amazon.it.",
-      "alt": "Ragazzo con maglietta nera softair My weekend plan: airsoft, mud, pizza, repeat"
+      "seo_desc": "Maglietta divertente per giocatori di softair: airsoft, fango, pizza e si ricomincia. Grafica originale per il weekend al campo, su Amazon.it.",
+      "alt": "Ragazzo con maglietta nera softair My weekend plan: airsoft, mud, pizza, repeat",
+      "quip": "Il weekend ha già un programma.",
+      "tags": [
+        "for-him",
+        "for-dad"
+      ]
     },
     {
       "slug": "airsoft-papa",
@@ -150,7 +161,12 @@
       ],
       "seo_title": "Airsoft Papa T-Shirt | Lustiges Shirt für Airsoft Väter",
       "seo_desc": "Lustiges Airsoft Papa T-Shirt mit Campingstühlen, Thermoskanne und Kaffee zwischen den Runden. Für Väter, die am Wochenende Airsoft spielen.",
-      "alt": "Mann in olivgrünem Airsoft Papa T-Shirt mit Campingstühlen und Thermoskanne"
+      "alt": "Mann in olivgrünem Airsoft Papa T-Shirt mit Campingstühlen und Thermoskanne",
+      "quip": "Papa hat heute Spieltag.",
+      "tags": [
+        "for-dad",
+        "fathers-day"
+      ]
     },
     {
       "slug": "my-allotment-is-where-im-happiest",
@@ -160,15 +176,22 @@
       "name": "My Allotment Is Where I'm Happiest",
       "product": "Sweatshirt",
       "market": "Amazon.co.uk",
-      "amazon": "",
+      "amazon": "https://www.amazon.co.uk/dp/B0HT8L3X6Q",
       "summary": "A cuppa on the potting bench, looking out over the veg plot.",
       "body": [
         "Tea first, then weeding. An enamel mug on the potting bench, looking out over tomatoes, bean poles and cabbages.",
         "A warm vintage-style design for plot holders, veg growers and anyone who spends every spare hour down the allotment."
       ],
       "seo_title": "My Allotment Is Where I'm Happiest Sweatshirt | Allotment Jumper",
-      "seo_desc": "Cosy allotment jumper with a cuppa on the potting bench and the veg plot behind. For plot holders and grow-your-own gardeners. Coming to Amazon.co.uk.",
-      "alt": "Woman wearing a black allotment sweatshirt with a mug of tea on a potting bench that says My allotment is where I'm happiest"
+      "seo_desc": "Cosy allotment jumper with a cuppa on the potting bench and the veg plot behind. For plot holders and grow-your-own gardeners. On Amazon.co.uk.",
+      "alt": "Woman wearing a black allotment sweatshirt with a mug of tea on a potting bench that says My allotment is where I'm happiest",
+      "quip": "Back by teatime. Probably.",
+      "tags": [
+        "for-her",
+        "for-grandparents",
+        "retirement",
+        "winter"
+      ]
     },
     {
       "slug": "id-rather-be-ice-fishing",
@@ -178,15 +201,23 @@
       "name": "I'd Rather Be Ice Fishing",
       "product": "Sweatshirt",
       "market": "Amazon.com",
-      "amazon": "",
+      "amazon": "https://www.amazon.com/dp/B0HT8CZ9YP",
       "summary": "A classic wooden tip-up with the flag up over the hole.",
       "body": [
         "A classic wooden tip-up with its flag up over the ice hole, because nothing beats hearing \"Flag!\" across the lake.",
         "For walleye, perch and pike anglers, ice shack regulars and anyone hooked on hard-water fishing."
       ],
       "seo_title": "I'd Rather Be Ice Fishing Sweatshirt | Funny Ice Fishing Gift Idea",
-      "seo_desc": "Funny ice fishing sweatshirt with a wooden tip-up and the flag up. For walleye, perch and pike anglers who live for first ice. Coming to Amazon.com.",
-      "alt": "Man wearing a navy sweatshirt with a tip-up flag that says I'd rather be ice fishing"
+      "seo_desc": "Funny ice fishing sweatshirt with a wooden tip-up and the flag up. For walleye, perch and pike anglers who live for first ice. On Amazon.com.",
+      "alt": "Man wearing a navy sweatshirt with a tip-up flag that says I'd rather be ice fishing",
+      "quip": "Flag's up. Gotta go.",
+      "tags": [
+        "for-dad",
+        "for-him",
+        "for-grandparents",
+        "winter",
+        "fathers-day"
+      ]
     },
     {
       "slug": "ich-komme-nur-zum-aufguss",
@@ -204,7 +235,13 @@
       ],
       "seo_title": "Ich komme nur zum Aufguss Sweatshirt | Lustiger Sauna Pullover",
       "seo_desc": "Lustiger Sauna Pullover: Ich komme nur zum Aufguss, mit Saunabank, Handtuch, Kübel und Kelle. Für Saunagänger und Thermenfans, bald auf Amazon.de.",
-      "alt": "Frau in schwarzem Sauna Sweatshirt mit Saunabank und dem Spruch Ich komme nur zum Aufguss"
+      "alt": "Frau in schwarzem Sauna Sweatshirt mit Saunabank und dem Spruch Ich komme nur zum Aufguss",
+      "quip": "Erst Aufguss, dann reden.",
+      "tags": [
+        "for-her",
+        "for-him",
+        "winter"
+      ]
     },
     {
       "slug": "rentner-2027",
@@ -222,7 +259,13 @@
       ],
       "seo_title": "Rentner 2027 Sweatshirt | Lustiger Pullover zum Ruhestand",
       "seo_desc": "Rentner 2027 Pullover mit retro Liegestuhl und Sonne. Für den letzten Arbeitstag, die Abschiedsfeier und alle, die 2027 in Rente gehen. Auf Amazon.de.",
-      "alt": "Älterer Mann in grauem Rentner 2027 Sweatshirt mit Liegestuhl und Sonne"
+      "alt": "Älterer Mann in grauem Rentner 2027 Sweatshirt mit Liegestuhl und Sonne",
+      "quip": "Ab jetzt ist jeden Tag Samstag.",
+      "tags": [
+        "retirement",
+        "for-grandparents",
+        "winter"
+      ]
     },
     {
       "slug": "abi-2027",
@@ -240,7 +283,12 @@
       ],
       "seo_title": "Abi 2027 T-Shirt | Abschluss Shirt mit Retro Schulglocke",
       "seo_desc": "Abi 2027 T-Shirt mit roter Retro Schulglocke für den Abschlussjahrgang: Mottowoche, Abistreich, Abiball und der letzte Schultag. Auf Amazon.de.",
-      "alt": "Schüler in hellblauem Abi 2027 T-Shirt mit roter Schulglocke"
+      "alt": "Schüler in hellblauem Abi 2027 T-Shirt mit roter Schulglocke",
+      "quip": "Die Glocke klingelt. Für uns zum letzten Mal.",
+      "tags": [
+        "for-students",
+        "graduation"
+      ]
     },
     {
       "slug": "objection-im-in-mock-trial",
@@ -258,7 +306,12 @@
       ],
       "seo_title": "Objection! I'm In Mock Trial T-Shirt | Funny Mock Trial Shirt",
       "seo_desc": "Funny mock trial shirt with a green case binder and an OBJECTION! tab. For high school and college mock trial teams, attorneys and coaches. On Amazon.com.",
-      "alt": "Student wearing a black t-shirt with a case binder that says Objection! I'm in mock trial"
+      "alt": "Student wearing a black t-shirt with a case binder that says Objection! I'm in mock trial",
+      "quip": "Objection sustained. Outfit approved.",
+      "tags": [
+        "for-students",
+        "graduation"
+      ]
     },
     {
       "slug": "cupid-missed",
@@ -276,7 +329,97 @@
       ],
       "seo_title": "Cupid Missed Sweatshirt | Funny Anti Valentine's Day Jumper",
       "seo_desc": "Funny anti-Valentine's jumper with retro groovy lettering and a heart arrow that flew right past. For the happily single. Coming to Amazon.co.uk.",
-      "alt": "Woman wearing a black anti-Valentine's sweatshirt that says Cupid missed with a heart arrow"
+      "alt": "Woman wearing a black anti-Valentine's sweatshirt that says Cupid missed with a heart arrow",
+      "quip": "Cupid's aim: terrible. My weekend: great.",
+      "tags": [
+        "valentines",
+        "for-her",
+        "winter"
+      ]
+    }
+  ],
+  "gifts": [
+    {
+      "slug": "for-dad",
+      "group": "who",
+      "label": "Dad",
+      "face": "airsoft-papa",
+      "title": "Gifts for dads with a hobby",
+      "intro": "For the dad who already has every gadget but would still wear his hobby on his chest: darts nights, airsoft weekends and early mornings on the ice."
+    },
+    {
+      "slug": "for-him",
+      "group": "who",
+      "label": "Him",
+      "face": "darts-180",
+      "title": "Funny hobby gifts for him",
+      "intro": "Shirts and jumpers for the man whose calendar is built around his hobby. Pick the joke he already tells."
+    },
+    {
+      "slug": "for-her",
+      "group": "who",
+      "label": "Her",
+      "face": "cupid-missed",
+      "title": "Funny hobby gifts for her",
+      "intro": "For the woman who lives for the allotment, the sauna or a very happy single life. Cosy jumpers with a joke she'll actually like."
+    },
+    {
+      "slug": "for-grandparents",
+      "group": "who",
+      "label": "Grandparents",
+      "face": "allotment",
+      "title": "Gifts for grandparents and new retirees",
+      "intro": "For grandads and nans with time for their favourite things: the veg plot, the frozen lake, the deck chair."
+    },
+    {
+      "slug": "for-students",
+      "group": "who",
+      "label": "Students",
+      "face": "abi-2027",
+      "title": "Shirts for students and school teams",
+      "intro": "Class of 2027 shirts and team shirts for school clubs. Big, readable designs that look good in group photos."
+    },
+    {
+      "slug": "retirement",
+      "group": "when",
+      "label": "Retirement",
+      "face": "rentner-2027",
+      "title": "Retirement gifts with a sense of humour",
+      "intro": "For the last day at work, the farewell party and the first Monday with nowhere to be."
+    },
+    {
+      "slug": "graduation",
+      "group": "when",
+      "label": "Graduation",
+      "face": "abi-2027",
+      "title": "Graduation and class of 2027 shirts",
+      "intro": "For the last school bell, prom, end of season and every photo that goes in the yearbook."
+    },
+    {
+      "slug": "valentines",
+      "group": "when",
+      "label": "Valentine's",
+      "face": "cupid-missed",
+      "title": "Anti-Valentine's Day outfits",
+      "intro": "14 February, on your own terms. For Galentine's nights, singles parties and anyone Cupid missed.",
+      "date": "2027-02-14"
+    },
+    {
+      "slug": "fathers-day",
+      "group": "when",
+      "label": "Father's Day",
+      "face": "ice-fishing",
+      "title": "Father's Day gifts for hobby dads",
+      "intro": "Germany celebrates on 6 May 2027, the UK and US on 20 June 2027. Order a couple of weeks ahead.",
+      "date": "2027-05-06"
+    },
+    {
+      "slug": "winter",
+      "group": "when",
+      "label": "Winter",
+      "face": "sauna-aufguss",
+      "title": "Warm hobby jumpers for winter",
+      "intro": "Darts season, first ice, sauna evenings and frosty mornings on the plot. Sweatshirts made for the cold months."
     }
   ]
 }
