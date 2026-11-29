@@ -1,16 +1,11 @@
 # Hobby & Humour Tees website
 
-Static site for the Hobby & Humour Tees designs, served by GitHub Pages from `docs/`.
+Static multilingual site (English at /, German at /de/, Italian at /it/), served by GitHub Pages from `docs/` at https://www.hobbyhumourtees.com.
 
-- Content: `src/site.json` (designs, niches, Amazon links, base URL, Pinterest verify code, contact email)
-- Images: `src/images/<design>/` (1.jpg is the main image, artwork.png is the print art)
-- Build: `pip install pillow && python3 build.py` (rewrites `docs/`)
+- `src/site.json`: designs (Amazon link, native-language text, tags), hobbies, gift collections, base URL, Pinterest verify code, legal_name / legal_address / contact_email
+- `src/i18n.json`: translations of designs, hobbies and gift collections
+- `src/guides.json`: gift guide articles (published only in their own language)
+- `src/site.css`, `src/images/<design>/` (1.jpg = main photo, artwork.png = print art)
+- Build: `pip install pillow && python3 build.py`, then commit `docs/`
 
-## Adding an Amazon link
-Set `"amazon"` for the design in `src/site.json`, rebuild, commit.
-
-## Custom domain
-1. Set `"base_url"` in `src/site.json` to `https://www.yourdomain.com`, rebuild (writes `docs/CNAME`), commit.
-2. DNS at the registrar: `CNAME www -> aissamexyz.github.io` and four `A @` records:
-   185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153
-3. GitHub repo Settings > Pages > Custom domain: `www.yourdomain.com`, then tick "Enforce HTTPS".
+Per-store links: add `"amazon_links": {"de": "...", "it": "...", "co.uk": "...", "com": "..."}` to a design; each language version picks its own store and falls back to `amazon`.

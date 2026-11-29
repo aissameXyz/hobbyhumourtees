@@ -1,54 +1,190 @@
 #!/usr/bin/env python3
-"""Builds the static site from src/site.json, src/guides.json and src/images into docs/.
+"""Builds the multilingual static site into docs/.
 
+Sources: src/site.json (designs, niches, gift collections, base url),
+src/i18n.json (translations), src/guides.json (articles), src/site.css,
+src/images/<design>/ (1.jpg main photo, more jpgs, artwork.png).
+
+English lives at the root, German under /de/, Italian under /it/.
 Run:  pip install pillow && python3 build.py
-Change the domain: edit "base_url" in src/site.json (docs/CNAME is written
-automatically when base_url is not a github.io address), then rebuild.
 """
-import json, os, shutil, html, datetime
+import json, os, shutil, html, datetime, copy
 from PIL import Image
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(ROOT, "src")
 OUT = os.path.join(ROOT, "docs")
 cfg = json.load(open(os.path.join(SRC, "site.json"), encoding="utf-8"))
+I18N = json.load(open(os.path.join(SRC, "i18n.json"), encoding="utf-8"))
 guides = json.load(open(os.path.join(SRC, "guides.json"), encoding="utf-8"))
 BASE = cfg["base_url"].rstrip("/")
 BRAND = cfg["brand"]
 PIN = cfg["pinterest"]
 TODAY = datetime.date.today().isoformat()
+YEAR = datetime.date.today().year
 e = html.escape
 
-UI = {
-    "en": {"view": "Get it on {m}", "soon": "Coming soon to {m}", "more": "More {n} designs",
-           "available": "Available as a {p} on {m}.", "home": "Home", "also": "You may also like",
-           "soon_long": "This design is being published on {m}. The link appears here as soon as it is live.",
-           "artwork": "The artwork", "for": "Great for", "read": "Read the guide",
-           "note": "Sold and shipped by Amazon. Sizes, colours and prices are on the product page."},
-    "de": {"view": "Auf {m} ansehen", "soon": "Bald auf {m}", "more": "Mehr {n} Motive",
-           "available": "Erhältlich als {p} auf {m}.", "home": "Startseite", "also": "Das könnte dir auch gefallen",
-           "soon_long": "Dieses Motiv wird gerade auf {m} veröffentlicht. Der Link erscheint hier, sobald es live ist.",
-           "artwork": "Das Motiv", "for": "Passt zu", "read": "Zum Ratgeber",
-           "note": "Verkauf und Versand durch Amazon. Größen, Farben und Preise stehen auf der Produktseite."},
-    "it": {"view": "Vedi su {m}", "soon": "Presto su {m}", "more": "Altre grafiche {n}",
-           "available": "Disponibile come {p} su {m}.", "home": "Home", "also": "Potrebbe piacerti anche",
-           "soon_long": "Questa grafica è in pubblicazione su {m}. Il link apparirà qui appena sarà online.",
-           "artwork": "La grafica", "for": "Ideale per", "read": "Leggi la guida",
-           "note": "Venduto e spedito da Amazon. Taglie, colori e prezzi sono sulla pagina del prodotto."},
-}
-def ui(lang): return UI.get(lang.split("-")[0], UI["en"])
-LOCALE = {"de": "de_DE", "it": "it_IT", "en": "en_US", "en-GB": "en_GB", "en-US": "en_US"}
+LANGS = ["en", "de", "it"]
+PREFIX = {"en": "", "de": "de/", "it": "it/"}
+LOCALE = {"en": "en_GB", "de": "de_DE", "it": "it_IT"}
+STORE_PREF = {"en": ["co.uk", "com"], "de": ["de"], "it": ["it"]}
 
-niches = {n["slug"]: n for n in cfg["niches"]}
-designs = cfg["designs"]
-by_img = {d["img"]: d for d in designs}
-by_slug = {d["slug"]: d for d in designs}
-gifts = cfg.get("gifts", [])
-gift_by = {g["slug"]: g for g in gifts}
+T = {
+ "en": dict(view="Get it on {m}", soon="Coming soon to {m}", more="More {n} designs", also="You may also like",
+   available="Available as a {p} on {m}.", home="Home", artwork="The artwork", forr="Great for", read="Read the guide",
+   soon_long="This design is being published on {m}. The link appears here as soon as it is live.",
+   note="Sold and shipped by Amazon. Sizes, colours and prices are on the product page.",
+   abroad="This design is sold on {m}. Amazon ships many items abroad: check delivery to your country at checkout.",
+   nav_gifts="Gift finder", nav_designs="Designs", nav_guides="Guides", nav_about="About",
+   hero_h1="Wear the hobby. <em>Get the laugh.</em>",
+   hero_p="Original funny shirts and jumpers for darts nights, airsoft weekends, the allotment, the sauna, the ice shack, the last school bell and the first day of retirement.",
+   cta_gift="Find a gift", cta_all="See all designs", sticker="10 designs<br>4 countries",
+   finder_k="Gift finder", finder_h="Who's it for?", finder_p="Pick the person. We'll show the jokes they'll actually wear.",
+   occasion_h="Or pick the occasion", design1="design", designs="designs",
+   season_k="Coming up", season_h="In season now", season_p="Order a couple of weeks ahead. Amazon prints each one on demand.",
+   coll_k="The collection", coll_h="All designs", coll_p="Hover (or tap) a photo to see the artwork.",
+   hob_k="Browse", hob_h="By hobby", guides_k="Guides", guides_h="Gift guides", guides_p="Honest, useful ideas for the hobbies we design for.",
+   pin_h="New designs land on Pinterest first", pin_p="Follow along for new hobbies, seasonal drops and the photos behind each design.", pin_b="Follow on Pinterest",
+   more_gifts="More gift ideas", indays="In {d} days",
+   s_val=("14 Feb 2027", "Anti-Valentine's", "For everyone Cupid missed."), s_grad=("Spring 2027", "Abi & graduation", "The last school bell is coming."),
+   s_ret=("All year", "Retirement 2027", "For the last day at work."), s_win=("Now", "Winter hobbies", "Darts season, first ice, sauna nights."),
+   title_home=f"{BRAND} | Funny hobby shirts and gift ideas",
+   desc_home="Funny shirts and jumpers for darts, airsoft, allotment, ice fishing, sauna, retirement and graduation. Find a gift by person or occasion.",
+   bar="This page is also available in English.", bar_go="Switch to English",
+   notfound="Page not found", notfound_p="That page has wandered off to the allotment.", back="Back to all designs"),
+ "de": dict(view="Auf {m} ansehen", soon="Bald auf {m}", more="Mehr {n} Motive", also="Das könnte dir auch gefallen",
+   available="Erhältlich als {p} auf {m}.", home="Startseite", artwork="Das Motiv", forr="Passt zu", read="Zum Ratgeber",
+   soon_long="Dieses Motiv wird gerade auf {m} veröffentlicht. Der Link erscheint hier, sobald es live ist.",
+   note="Verkauf und Versand durch Amazon. Größen, Farben und Preise stehen auf der Produktseite.",
+   abroad="Dieses Motiv gibt es auf {m}. Amazon liefert viele Artikel ins Ausland: Prüfe die Lieferung an der Kasse.",
+   nav_gifts="Geschenkfinder", nav_designs="Motive", nav_guides="Ratgeber", nav_about="Über uns",
+   hero_h1="Trag dein Hobby. <em>Ernte die Lacher.</em>",
+   hero_p="Originelle, lustige Shirts und Pullover für Dartsabende, Airsoft Wochenenden, den Schrebergarten, die Sauna, das Eisangeln, die letzte Schulglocke und den ersten Tag der Rente.",
+   cta_gift="Geschenk finden", cta_all="Alle Motive", sticker="10 Motive<br>4 Länder",
+   finder_k="Geschenkfinder", finder_h="Für wen ist es?", finder_p="Wähle die Person. Wir zeigen die Sprüche, die sie wirklich tragen würde.",
+   occasion_h="Oder wähle den Anlass", design1="Motiv", designs="Motive",
+   season_k="Demnächst", season_h="Gerade gefragt", season_p="Bestelle ein, zwei Wochen vorher. Amazon druckt jedes Stück auf Bestellung.",
+   coll_k="Die Kollektion", coll_h="Alle Motive", coll_p="Fahre über ein Foto (oder tippe), um das Motiv zu sehen.",
+   hob_k="Entdecken", hob_h="Nach Hobby", guides_k="Ratgeber", guides_h="Geschenk-Ratgeber", guides_p="Ehrliche, nützliche Ideen für die Hobbys, für die wir gestalten.",
+   pin_h="Neue Motive gibt es zuerst auf Pinterest", pin_p="Folge uns für neue Hobbys, saisonale Motive und die Fotos hinter jedem Design.", pin_b="Auf Pinterest folgen",
+   more_gifts="Mehr Geschenkideen", indays="Noch {d} Tage",
+   s_val=("14. Feb 2027", "Anti-Valentinstag", "Für alle, die Amor verfehlt hat."), s_grad=("Frühjahr 2027", "Abi 2027", "Die letzte Schulglocke kommt."),
+   s_ret=("Ganzjährig", "Rentner 2027", "Für den letzten Arbeitstag."), s_win=("Jetzt", "Winter Hobbys", "Darts-Saison, erstes Eis, Saunaabende."),
+   title_home=f"{BRAND} | Lustige Hobby Shirts und Geschenkideen",
+   desc_home="Lustige Shirts und Pullover für Darts, Airsoft, Garten, Eisangeln, Sauna, Rente 2027 und Abi 2027. Finde ein Geschenk nach Person oder Anlass.",
+   bar="Diese Seite gibt es auch auf Deutsch.", bar_go="Auf Deutsch ansehen",
+   notfound="Seite nicht gefunden", notfound_p="Diese Seite ist wohl im Schrebergarten.", back="Zu allen Motiven"),
+ "it": dict(view="Vedi su {m}", soon="Presto su {m}", more="Altre grafiche {n}", also="Potrebbe piacerti anche",
+   available="Disponibile come {p} su {m}.", home="Home", artwork="La grafica", forr="Ideale per", read="Leggi la guida",
+   soon_long="Questa grafica è in pubblicazione su {m}. Il link apparirà qui appena sarà online.",
+   note="Venduto e spedito da Amazon. Taglie, colori e prezzi sono sulla pagina del prodotto.",
+   abroad="Questa grafica è in vendita su {m}. Amazon spedisce molti articoli all'estero: controlla la consegna al checkout.",
+   nav_gifts="Trova regali", nav_designs="Grafiche", nav_guides="Guide", nav_about="Chi siamo",
+   hero_h1="Indossa il tuo hobby. <em>Strappa una risata.</em>",
+   hero_p="Magliette e felpe originali e divertenti per le serate di freccette, il softair del weekend, l'orto, la sauna, la pesca sul ghiaccio, l'ultima campanella e il primo giorno di pensione.",
+   cta_gift="Trova un regalo", cta_all="Tutte le grafiche", sticker="10 grafiche<br>4 paesi",
+   finder_k="Trova regali", finder_h="Per chi è?", finder_p="Scegli la persona. Ti mostriamo le battute che indosserebbe davvero.",
+   occasion_h="Oppure scegli l'occasione", design1="grafica", designs="grafiche",
+   season_k="In arrivo", season_h="Di stagione", season_p="Ordina con un paio di settimane di anticipo. Amazon stampa ogni pezzo su richiesta.",
+   coll_k="La collezione", coll_h="Tutte le grafiche", coll_p="Passa sopra (o tocca) una foto per vedere la grafica.",
+   hob_k="Esplora", hob_h="Per hobby", guides_k="Guide", guides_h="Guide ai regali", guides_p="Idee oneste e utili per gli hobby che disegniamo.",
+   pin_h="Le nuove grafiche arrivano prima su Pinterest", pin_p="Seguici per nuovi hobby, uscite stagionali e le foto dietro ogni grafica.", pin_b="Seguici su Pinterest",
+   more_gifts="Altre idee regalo", indays="Tra {d} giorni",
+   s_val=("14 feb 2027", "Anti San Valentino", "Per tutti quelli che Cupido ha mancato."), s_grad=("Primavera 2027", "Maturità 2027", "Sta per suonare l'ultima campanella."),
+   s_ret=("Tutto l'anno", "Pensione 2027", "Per l'ultimo giorno di lavoro."), s_win=("Adesso", "Hobby invernali", "Freccette, primo ghiaccio, serate in sauna."),
+   title_home=f"{BRAND} | Magliette divertenti per hobby e idee regalo",
+   desc_home="Magliette e felpe divertenti per freccette, softair, orto, pesca sul ghiaccio, sauna, pensione e maturità. Trova un regalo per persona o occasione.",
+   bar="Questa pagina è disponibile anche in italiano.", bar_go="Vai alla versione italiana",
+   notfound="Pagina non trovata", notfound_p="Questa pagina è andata nell'orto.", back="Torna alle grafiche"),
+}
+
+ABOUT = {
+ "en": ("About", "Jokes from inside the hobby.", f"{BRAND} makes funny, original designs for the hobbies and life moments big brands skip.",
+   ["The darts league, the allotment, the ice shack, the sauna, the airsoft field, the last day of school and the first day of retirement. Every design starts from a real hobby and the jokes people in that hobby actually make.",
+    "We write each design for its own country and language, so a German sauna joke stays German and a British allotment joke stays British."],
+   "How it works", "The shirts and jumpers are printed on demand and sold and shipped by Amazon through its Merch on Demand programme. Each design page links straight to the right Amazon store, where you choose the size and colour. Prices, delivery and returns are handled by Amazon.",
+   "Follow along", "New designs land on Pinterest first.",
+   "About {b}: original funny designs for niche hobbies, printed on demand and sold through Amazon."),
+ "de": ("Über uns", "Witze direkt aus dem Hobby.", f"{BRAND} gestaltet lustige, originelle Motive für Hobbys und Lebensmomente, die große Marken übersehen.",
+   ["Die Dartsliga, der Schrebergarten, die Eisangel-Hütte, die Sauna, das Airsoft Feld, der letzte Schultag und der erste Tag der Rente. Jedes Motiv beginnt bei einem echten Hobby und den Witzen, die dort wirklich erzählt werden.",
+    "Wir schreiben jedes Motiv für sein Land und seine Sprache: Ein deutscher Sauna-Witz bleibt deutsch, ein britischer Garten-Witz bleibt britisch."],
+   "So funktioniert es", "Die Shirts und Pullover werden auf Bestellung gedruckt und von Amazon über das Programm Merch on Demand verkauft und versendet. Jede Motivseite führt direkt zum passenden Amazon Shop, wo du Größe und Farbe wählst. Preise, Lieferung und Rückgabe übernimmt Amazon.",
+   "Folge uns", "Neue Motive gibt es zuerst auf Pinterest.",
+   "Über {b}: originelle, lustige Motive für Nischen-Hobbys, auf Bestellung gedruckt und über Amazon verkauft."),
+ "it": ("Chi siamo", "Battute nate dentro l'hobby.", f"{BRAND} crea grafiche originali e divertenti per gli hobby e i momenti di vita che i grandi marchi ignorano.",
+   ["Il campionato di freccette, l'orto, il capanno sul ghiaccio, la sauna, il campo di softair, l'ultimo giorno di scuola e il primo giorno di pensione. Ogni grafica nasce da un hobby vero e dalle battute che chi lo pratica fa davvero.",
+    "Scriviamo ogni grafica per il suo paese e la sua lingua: una battuta tedesca sulla sauna resta tedesca, una battuta inglese sull'orto resta inglese."],
+   "Come funziona", "Magliette e felpe sono stampate su richiesta, vendute e spedite da Amazon tramite il programma Merch on Demand. Ogni pagina porta direttamente al negozio Amazon giusto, dove scegli taglia e colore. Prezzi, consegna e resi sono gestiti da Amazon.",
+   "Seguici", "Le nuove grafiche arrivano prima su Pinterest.",
+   "Chi è {b}: grafiche originali e divertenti per hobby di nicchia, stampate su richiesta e vendute su Amazon."),
+}
+
+LEGAL = {
+ "en": dict(t="Imprint & privacy", imp="Imprint", resp="Responsible for the content of this website:", label=f"{BRAND} is a design label. Products are sold and shipped by Amazon, which is the seller of record and is responsible for orders, payment, delivery and returns.",
+   priv="Privacy", p1="This website does not use cookies, analytics, advertising trackers or contact forms, and it does not collect personal data from you. It only remembers your language choice in your own browser if you close the language bar.",
+   host="Hosting.", p2="The site is hosted on GitHub Pages (GitHub, Inc., USA). When you open a page, GitHub processes technical data such as your IP address in server logs to deliver the site and keep it secure.", gh="GitHub Privacy Statement",
+   links="Links to Amazon and Pinterest.", p3="Buttons on this site link to Amazon product pages and to Pinterest. Once you follow a link, the privacy policy of that site applies. The links are plain links, not affiliate links.",
+   rights="Your rights.", p4="If you have a question about your data, write to the email address above.", tm="Trademarks",
+   p5=f"Amazon is a trademark of Amazon.com, Inc. or its affiliates. {BRAND} is not affiliated with or endorsed by Amazon or Pinterest. All designs on this site are original artwork.", upd="Last updated", name="[Full name]", addr="[Postal address, Morocco]", mail="[contact email to be added]"),
+ "de": dict(t="Impressum & Datenschutz", imp="Impressum", resp="Verantwortlich für den Inhalt dieser Website:", label=f"{BRAND} ist ein Design-Label. Die Produkte werden von Amazon verkauft und versendet. Amazon ist Verkäufer und für Bestellung, Zahlung, Lieferung und Rückgabe zuständig.",
+   priv="Datenschutz", p1="Diese Website verwendet keine Cookies, keine Analyse- oder Werbe-Tracker und keine Kontaktformulare und erhebt keine personenbezogenen Daten von dir. Sie speichert nur deine Sprachwahl in deinem eigenen Browser, wenn du die Sprachleiste schließt.",
+   host="Hosting.", p2="Die Website wird bei GitHub Pages (GitHub, Inc., USA) gehostet. Beim Aufruf einer Seite verarbeitet GitHub technische Daten wie deine IP-Adresse in Server-Logs, um die Seite auszuliefern und abzusichern.", gh="Datenschutzerklärung von GitHub",
+   links="Links zu Amazon und Pinterest.", p3="Schaltflächen auf dieser Website verlinken auf Amazon Produktseiten und auf Pinterest. Sobald du einem Link folgst, gilt die Datenschutzerklärung der jeweiligen Seite. Es handelt sich um einfache Links, keine Affiliate-Links.",
+   rights="Deine Rechte.", p4="Bei Fragen zu deinen Daten schreib an die oben genannte E-Mail-Adresse.", tm="Marken",
+   p5=f"Amazon ist eine Marke von Amazon.com, Inc. oder verbundenen Unternehmen. {BRAND} steht in keiner Verbindung zu Amazon oder Pinterest und wird von ihnen nicht unterstützt. Alle Motive auf dieser Website sind eigene Originalentwürfe.", upd="Stand", name="[Vollständiger Name]", addr="[Postanschrift, Marokko]", mail="[Kontakt-E-Mail folgt]"),
+ "it": dict(t="Note legali e privacy", imp="Note legali", resp="Responsabile dei contenuti di questo sito:", label=f"{BRAND} è un marchio di design. I prodotti sono venduti e spediti da Amazon, che è il venditore ed è responsabile di ordini, pagamenti, consegne e resi.",
+   priv="Privacy", p1="Questo sito non usa cookie, strumenti di analisi, tracker pubblicitari o moduli di contatto e non raccoglie i tuoi dati personali. Ricorda solo la tua scelta di lingua nel tuo browser se chiudi la barra della lingua.",
+   host="Hosting.", p2="Il sito è ospitato su GitHub Pages (GitHub, Inc., USA). Quando apri una pagina, GitHub tratta dati tecnici come il tuo indirizzo IP nei log del server per fornire il sito e proteggerlo.", gh="Informativa privacy di GitHub",
+   links="Link ad Amazon e Pinterest.", p3="I pulsanti di questo sito portano alle pagine prodotto di Amazon e a Pinterest. Quando segui un link, si applica l'informativa privacy di quel sito. Sono link semplici, non link di affiliazione.",
+   rights="I tuoi diritti.", p4="Per domande sui tuoi dati scrivi all'indirizzo email indicato sopra.", tm="Marchi",
+   p5=f"Amazon è un marchio di Amazon.com, Inc. o delle sue affiliate. {BRAND} non è affiliato né approvato da Amazon o Pinterest. Tutte le grafiche di questo sito sono opere originali.", upd="Ultimo aggiornamento", name="[Nome e cognome]", addr="[Indirizzo postale, Marocco]", mail="[email di contatto da aggiungere]"),
+}
+
+MARKETS = {"amazon.co.uk": "Amazon.co.uk", "amazon.com": "Amazon.com", "amazon.de": "Amazon.de", "amazon.it": "Amazon.it", "amazon.fr": "Amazon.fr", "amazon.es": "Amazon.es"}
+
+base_designs = cfg["designs"]
+by_img = {d["img"]: d for d in base_designs}
+gifts_base = cfg.get("gifts", [])
+
+def lbase(l): return l.split("-")[0]
+
+def localize(lang):
+    """Return designs, niches, gifts with text in `lang` (falling back to the native text)."""
+    ds = []
+    for d in base_designs:
+        x = copy.deepcopy(d)
+        tr = I18N["designs"].get(d["slug"], {}).get(lang)
+        if lbase(d["lang"]) != lang and tr:
+            x.update(tr)
+        x["_imgs"], x["_art"] = d["_imgs"], d["_art"]
+        # pick store for this language
+        links = dict(d.get("amazon_links", {}))
+        url, market = d["amazon"], d["market"]
+        for s in STORE_PREF[lang]:
+            if s in links:
+                url, market = links[s], "Amazon." + s
+                break
+        x["_url"], x["_market"] = url, market
+        ds.append(x)
+    ns = []
+    for n in cfg["niches"]:
+        x = copy.deepcopy(n)
+        tr = I18N["niches"].get(n["slug"], {}).get(lang)
+        if tr and (lbase(n["lang"]) != lang or lang == "en"):
+            x.update(tr)
+        x["_lang"] = lang if (lbase(n["lang"]) == lang or tr) else n["lang"]
+        ns.append(x)
+    gs = []
+    for g in gifts_base:
+        x = copy.deepcopy(g)
+        tr = I18N["gifts"].get(g["slug"], {}).get(lang)
+        if tr: x.update(tr)
+        gs.append(x)
+    return ds, ns, gs
 
 # ---------------------------------------------------------------- images
 def build_images():
-    for d in designs:
+    for d in base_designs:
         src = os.path.join(SRC, "images", d["img"])
         dst = os.path.join(OUT, "img", d["slug"])
         os.makedirs(dst, exist_ok=True)
@@ -61,7 +197,7 @@ def build_images():
             im.resize((480, int(h * 480 / w)), Image.LANCZOS).save(os.path.join(dst, f"{n}-sm.webp"), quality=78, method=6)
             im.save(os.path.join(dst, f"{n}.jpg"), quality=84, optimize=True, progressive=True)
             d["_imgs"].append((n, w, h))
-            if n == "1":  # round face crop for the gift finder
+            if n == "1":
                 W, H = im.size
                 face = im.crop((int(W * .25), int(H * .01), int(W * .75), int(H * .01 + W * .5)))
                 face.resize((240, 240), Image.LANCZOS).save(os.path.join(dst, "face.webp"), quality=80, method=6)
@@ -73,7 +209,6 @@ def build_images():
     bdir = os.path.join(OUT, "img", "brand"); os.makedirs(bdir, exist_ok=True)
     for s in (32, 180, 192, 512):
         logo.resize((s, s), Image.LANCZOS).save(os.path.join(bdir, f"logo-{s}.png"), optimize=True)
-    # wide share image: three lifestyle photos on plum
     og = Image.new("RGB", (1200, 630), (66, 3, 64))
     x = 30
     for slug in ("darts-180", "rentner-2027", "cupid-missed", "abi-2027"):
@@ -81,179 +216,37 @@ def build_images():
         og.paste(t, (x, 30)); x += 290
     og.save(os.path.join(bdir, "share.jpg"), quality=84)
 
-# ---------------------------------------------------------------- styles
-CSS = """
-:root{--plum:#42033f;--plum-2:#6a1463;--wine:#7a1747;--sun:#fdd835;--sun-soft:#fff3b0;--cream:#fbf5ea;--ink:#1f0d1d;--muted:#6f5f6c;--line:#eadfcd;--r:18px}
-*{box-sizing:border-box}html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
-body{margin:0;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--cream)}
-img{max-width:100%;height:auto;display:block}
-a{color:var(--plum-2)}
-.wrap{max-width:1180px;margin:0 auto;padding:0 16px}
-h1,h2,h3{line-height:1.08;letter-spacing:-.025em;font-weight:900}
-.eyebrow{display:inline-block;font-size:.75rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--wine)}
-/* header */
-header.top{background:var(--plum);color:#fff;position:sticky;top:0;z-index:20}
-header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:60px;flex-wrap:wrap}
-.logo{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:900;letter-spacing:-.01em}
-.logo img{width:36px;height:36px;border-radius:50%}
-nav.main{display:flex;gap:18px;flex-wrap:wrap}
-nav.main a{color:#fff;text-decoration:none;font-weight:700;font-size:.92rem;opacity:.88}
-nav.main a:hover{opacity:1;color:var(--sun)}
-/* buttons */
-.btn{display:inline-flex;align-items:center;gap:8px;background:var(--sun);color:var(--plum);font-weight:900;padding:13px 22px;border-radius:999px;text-decoration:none;border:2px solid var(--sun);transition:transform .15s,box-shadow .15s}
-.btn:hover{transform:translateY(-2px);box-shadow:0 6px 0 rgba(0,0,0,.18)}
-.btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
-.btn.dark{background:var(--plum);border-color:var(--plum);color:#fff}
-.btn.off{background:#efe5d3;border-color:#efe5d3;color:var(--muted);cursor:default;transform:none;box-shadow:none}
-/* hero */
-.hero{background:var(--plum);color:#fff;overflow:hidden;position:relative}
-.hero:before{content:"";position:absolute;left:0;top:0;bottom:0;width:22px;background:var(--sun)}
-.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:24px;align-items:center;padding-top:48px;padding-bottom:64px}
-.hero h1{font-size:clamp(2.5rem,7vw,5.2rem);margin:12px 0 18px}
-.hero h1 em{font-style:normal;color:var(--sun);display:inline-block;transform:rotate(-2deg)}
-.hero p{font-size:1.15rem;max-width:32em;margin:0 0 26px;opacity:.92}
-.hero .eyebrow{color:var(--sun)}
-.stack{position:relative;height:520px}
-.stack a{position:absolute;width:56%;border-radius:20px;overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.45);border:6px solid #fff;transition:transform .25s}
-.stack a:nth-child(1){left:0;top:40px;transform:rotate(-7deg)}
-.stack a:nth-child(2){left:22%;top:0;transform:rotate(2deg);z-index:2}
-.stack a:nth-child(3){right:0;top:70px;transform:rotate(8deg)}
-.stack a:hover{transform:rotate(0) scale(1.04);z-index:3}
-.sticker{position:absolute;z-index:4;background:var(--sun);color:var(--plum);font-weight:900;border-radius:50%;width:118px;height:118px;display:grid;place-items:center;text-align:center;font-size:.92rem;line-height:1.1;transform:rotate(-12deg);box-shadow:0 8px 0 rgba(0,0,0,.25);right:6%;bottom:10px;padding:10px}
-/* marquee */
-.marquee{background:var(--sun);color:var(--plum);overflow:hidden;white-space:nowrap;border-block:3px solid var(--plum)}
-.marquee div{display:inline-block;padding:12px 0;font-weight:900;font-size:1.25rem;letter-spacing:.02em;animation:scroll 38s linear infinite}
-.marquee span{margin:0 18px}
-@keyframes scroll{to{transform:translateX(-50%)}}
-@media (prefers-reduced-motion:reduce){.marquee div{animation:none}}
-/* sections */
-section.band{padding:64px 0}
-section.band.alt{background:#fff}
-.head{display:flex;justify-content:space-between;align-items:end;gap:16px;margin-bottom:24px;flex-wrap:wrap}
-.head h2{font-size:clamp(1.9rem,4.5vw,3rem);margin:6px 0 0}
-.head p{margin:0;color:var(--muted);max-width:34em}
-/* gift finder */
-.finder{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:18px}
-.chip{display:flex;flex-direction:column;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:800;text-align:center}
-.chip img{width:116px;height:116px;border-radius:50%;object-fit:cover;border:5px solid var(--sun);transition:transform .2s,border-color .2s;background:var(--plum)}
-.chip:hover img{transform:scale(1.07) rotate(-4deg);border-color:var(--plum)}
-.chip small{display:block;font-weight:600;color:var(--muted);font-size:.8rem}
-.tabs{display:flex;gap:8px;margin-bottom:22px;flex-wrap:wrap}
-.tabs b{font-size:.85rem;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin-right:6px;align-self:center}
-/* seasonal */
-.seasons{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
-.season{position:relative;border-radius:var(--r);overflow:hidden;min-height:330px;color:#fff;text-decoration:none;display:flex;align-items:flex-end;background:var(--plum)}
-.season img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .4s}
-.season:hover img{transform:scale(1.05)}
-.season:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(31,13,29,0) 35%,rgba(31,13,29,.88))}
-.season div{position:relative;z-index:1;padding:20px}
-.season h3{font-size:1.55rem;margin:4px 0 2px}
-.season p{margin:0;opacity:.9;font-size:.92rem}
-.pill{display:inline-block;background:var(--sun);color:var(--plum);font-weight:900;font-size:.75rem;padding:4px 10px;border-radius:999px;letter-spacing:.04em}
-/* design cards */
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:22px}
-.card{position:relative;text-decoration:none;color:inherit;display:flex;flex-direction:column}
-.card .ph{position:relative;aspect-ratio:2/3;border-radius:var(--r);overflow:hidden;background:var(--plum)}
-.card .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .3s,transform .4s}
-.card .ph img.art{object-fit:contain;padding:14%;opacity:0;background:#1d1a1f}
-.card:hover .ph img.art{opacity:1}
-.card:hover .ph img:first-child{transform:scale(1.04)}
-.card .mk{position:absolute;top:12px;left:12px;z-index:2;background:#fff;color:var(--plum);font-size:.72rem;font-weight:900;padding:5px 10px;border-radius:999px;letter-spacing:.03em}
-.card .mk.soon{background:var(--sun)}
-.card .quip{margin:14px 0 2px;font-weight:900;font-size:1.08rem;line-height:1.25;letter-spacing:-.01em}
-.card .nm{color:var(--muted);font-size:.88rem}
-/* hobbies */
-.hobbies{display:flex;gap:14px;overflow-x:auto;padding-bottom:10px;scroll-snap-type:x mandatory}
-.hobby{flex:0 0 180px;scroll-snap-align:start;position:relative;border-radius:var(--r);overflow:hidden;aspect-ratio:3/4;text-decoration:none;color:#fff;background:var(--plum)}
-.hobby img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top}
-.hobby span{position:absolute;left:0;right:0;bottom:0;padding:40px 14px 14px;background:linear-gradient(180deg,transparent,rgba(31,13,29,.9));font-weight:900;font-size:1.1rem;line-height:1.15}
-/* guides */
-.guides{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px}
-.gcard{display:grid;grid-template-columns:110px 1fr;gap:16px;align-items:center;background:var(--cream);border-radius:var(--r);padding:14px;text-decoration:none;color:inherit;border:1px solid var(--line);transition:transform .15s}
-.gcard:hover{transform:translateY(-3px)}
-.gcard img{width:110px;height:140px;object-fit:cover;object-position:top;border-radius:12px}
-.gcard h3{font-size:1.12rem;margin:4px 0 0;letter-spacing:-.01em}
-/* pinterest band */
-.pinband{background:var(--wine);color:#fff;text-align:center;padding:56px 16px}
-.pinband h2{font-size:clamp(1.8rem,4vw,2.6rem);margin:0 0 10px}
-.pinband p{margin:0 auto 22px;max-width:34em;opacity:.9}
-/* page header */
-.phead{background:var(--plum);color:#fff;padding:40px 0 44px;position:relative}
-.phead:before{content:"";position:absolute;left:0;top:0;bottom:0;width:14px;background:var(--sun)}
-.phead h1{font-size:clamp(2rem,5.5vw,3.6rem);margin:8px 0 12px;max-width:16em}
-.phead p{max-width:40em;margin:0;opacity:.9;font-size:1.08rem}
-.phead .eyebrow{color:var(--sun)}
-.crumbs{font-size:.85rem;opacity:.8;margin-bottom:8px}.crumbs a{color:#fff}
-main{padding:44px 0 64px}
-/* product */
-.prod{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:start}
-.gal .main{border-radius:22px;overflow:hidden;aspect-ratio:2/3;background:var(--plum)}
-.gal .main img{width:100%;height:100%;object-fit:cover}
-.thumbs{display:flex;gap:10px;margin-top:12px;flex-wrap:wrap}
-.thumbs button{padding:0;border:3px solid transparent;border-radius:12px;overflow:hidden;width:74px;cursor:pointer;background:none}
-.thumbs button[aria-current=true]{border-color:var(--sun)}
-.info .quipbig{font-size:clamp(1.9rem,4.5vw,2.8rem);line-height:1.1;letter-spacing:-.02em;margin:10px 0 8px}
-.info h1.nm{font-size:1.1rem;font-weight:700;color:var(--muted);letter-spacing:0;margin:0 0 18px}
-.info .cta{margin:24px 0 8px}
-.info small.note{display:block;color:var(--muted);font-size:.82rem;margin-top:10px}
-.tags{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 0;padding:0;list-style:none;align-items:center}
-.tags a{display:inline-block;background:#fff;border:2px solid var(--plum);color:var(--plum);font-weight:800;font-size:.85rem;padding:6px 12px;border-radius:999px;text-decoration:none}
-.tags a:hover{background:var(--plum);color:#fff}
-.art{margin-top:28px;background:#1d1a1f;border-radius:var(--r);padding:24px;text-align:center}
-.art h2{color:#fff;font-size:.78rem;text-transform:uppercase;letter-spacing:.12em;margin:0 0 12px;font-weight:800}
-.art img{margin:0 auto;max-height:340px;width:auto}
-.prose{max-width:720px}.prose h2{font-size:1.8rem;margin:1.8em 0 .4em}.prose h3{font-size:1.25rem;margin:1.5em 0 .3em;letter-spacing:-.01em}
-.prose p,.prose li{font-size:1.06rem}
-.inline-design{display:grid;grid-template-columns:120px 1fr;gap:18px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:14px;margin:22px 0;text-decoration:none;color:inherit}
-.inline-design img{width:120px;height:180px;object-fit:cover;object-position:top;border-radius:12px}
-.inline-design b{font-size:1.15rem;display:block;line-height:1.2}
-.inline-design span.go{display:inline-block;margin-top:8px;font-weight:800;color:var(--wine)}
-.fill{background:var(--sun-soft);padding:0 4px;border-radius:4px}
-.count{font-weight:900;color:var(--sun)}
-.hero .wrap,.phead .wrap{padding-left:44px}
-footer{background:var(--ink);color:#d9c9d6;padding:36px 0;font-size:.88rem}
-footer .wrap{display:flex;justify-content:space-between;gap:12px 16px;flex-wrap:wrap}
-footer .fn{flex-basis:100%;order:-1;font-size:.84rem;line-height:2}
-footer a{color:#fff}
-@media (max-width:820px){
- .hero .wrap{grid-template-columns:1fr;padding-top:32px;padding-bottom:40px}
- .hero:before,.phead:before{width:10px}.hero .wrap,.phead .wrap{padding-left:26px}
- .stack{height:360px;order:-1}
- .sticker{width:92px;height:92px;font-size:.78rem}
- .prod{grid-template-columns:1fr;gap:26px}
- .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
- .card .quip{font-size:.95rem}
- section.band{padding:44px 0}
- .finder{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
- .chip img{width:92px;height:92px}
- nav.main{gap:12px}nav.main a{font-size:.85rem}
- .hobby{flex-basis:150px}
-}
-"""
+# ---------------------------------------------------------------- page shell
+PAGES = {}   # key -> {lang: (path, html_without_alternates)}
 
-# ---------------------------------------------------------------- layout
-def page(path, title, desc, body, lang="en", og_img=None, og_type="website", extra_head="", jsonld=None):
+def url_of(path):
+    return BASE + "/" + (path[:-10] if path.endswith("index.html") else path)
+
+def page(key, lang, path, title, desc, body, og_img=None, og_type="website", extra_head="", jsonld=None, html_lang=None):
     depth = path.count("/")
     r = "../" * depth
-    url = BASE + "/" + (path[:-10] if path.endswith("index.html") else path)
+    lp = r + PREFIX[lang]
+    t = T[lang]
+    url = url_of(path)
     og_img = og_img or (BASE + "/img/brand/share.jpg")
     verify = cfg.get("pinterest_domain_verify")
     lds = jsonld if isinstance(jsonld, list) else ([jsonld] if jsonld else [])
     head = f"""<!doctype html>
-<html lang="{lang}">
+<html lang="{html_lang or lang}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(title)}</title>
 <meta name="description" content="{e(desc)}">
 <link rel="canonical" href="{url}">
+@@ALTERNATES@@
 <meta property="og:site_name" content="{e(BRAND)}">
 <meta property="og:type" content="{og_type}">
 <meta property="og:title" content="{e(title)}">
 <meta property="og:description" content="{e(desc)}">
 <meta property="og:url" content="{url}">
 <meta property="og:image" content="{og_img}">
-<meta property="og:locale" content="{LOCALE.get(lang, 'en_US')}">
+<meta property="og:locale" content="{LOCALE[lang]}">
 <meta name="twitter:card" content="summary_large_image">
 {('<meta name="p:domain_verify" content="' + e(verify) + '">') if verify else ''}
 <meta name="theme-color" content="#42033f">
@@ -264,195 +257,227 @@ def page(path, title, desc, body, lang="en", og_img=None, og_type="website", ext
 {''.join('<script type="application/ld+json">' + json.dumps(j, ensure_ascii=False) + '</script>' for j in lds)}
 </head>
 <body>
+<div class="langbar" id="langbar"><div class="wrap"><span id="langmsg"></span><a id="langgo" href="#"></a><button type="button" id="langx" aria-label="Close">&times;</button></div></div>
 <header class="top"><div class="wrap">
-<a class="logo" href="{r}"><img src="{r}img/brand/logo-192.png" alt="" width="36" height="36">{e(BRAND)}</a>
-<nav class="main" aria-label="Main"><a href="{r}#gifts">Gift finder</a><a href="{r}#designs">Designs</a><a href="{r}#guides">Guides</a><a href="{r}about/">About</a></nav>
+<a class="logo" href="{lp}"><img src="{r}img/brand/logo-192.png" alt="" width="36" height="36">{e(BRAND)}</a>
+<nav class="main" aria-label="Main"><a href="{lp}#gifts">{t['nav_gifts']}</a><a href="{lp}#designs">{t['nav_designs']}</a><a href="{lp}#guides">{t['nav_guides']}</a><a href="{lp}about/">{t['nav_about']}</a>@@SWITCH@@</nav>
 </div></header>
 """
-    nl = " &middot; ".join(f'<a href="{r}niches/{n["slug"]}/">{e(n["name"])}</a>' for n in cfg["niches"])
-    gl = " &middot; ".join(f'<a href="{r}gifts/{g["slug"]}/">{e(g["title"])}</a>' for g in gifts)
+    ds, ns, gs = localize(lang)
+    nl = " &middot; ".join(f'<a href="{lp}niches/{n["slug"]}/">{e(n["name"])}</a>' for n in ns)
+    gl = " &middot; ".join(f'<a href="{lp}gifts/{g["slug"]}/">{e(g["title"])}</a>' for g in gs)
+    legal_t = LEGAL[lang]["t"]
     foot = f"""<footer><div class="wrap">
 <div class="fn">{nl}<br>{gl}</div>
-<div>&copy; {datetime.date.today().year} {e(BRAND)}. Original designs, printed on demand and sold through Amazon.</div>
-<div><a href="{r}about/">About</a> &middot; <a href="{r}legal/">Imprint &amp; privacy</a> &middot; <a href="{PIN}" rel="me noopener">Pinterest</a></div>
+<div>&copy; {YEAR} {e(BRAND)}.</div>
+<div><a href="{lp}about/">{ABOUT[lang][0]}</a> &middot; <a href="{lp}legal/">{e(legal_t)}</a> &middot; <a href="{PIN}" rel="me noopener">Pinterest</a></div>
 </div></footer>
+@@LANGJS@@
 </body></html>
 """
-    full = os.path.join(OUT, path)
-    os.makedirs(os.path.dirname(full), exist_ok=True)
-    open(full, "w", encoding="utf-8").write(head + body.replace("{R}", r) + foot)
+    html_ = head + body.replace("{R}", r).replace("{L}", lp) + foot
+    PAGES.setdefault(key, {})[lang] = (path, html_)
     return url
 
-def marker(d):
-    u = ui(d["lang"])
-    if d["amazon"]:
-        return f'<span class="mk">{e(d["market"])}</span>'
-    return f'<span class="mk soon">{e(u["soon"].format(m=d["market"]))}</span>'
+def finalize():
+    urls = []
+    for key, variants in PAGES.items():
+        alts = {l: url_of(p) for l, (p, _) in variants.items()}
+        for lang, (path, h) in variants.items():
+            depth = path.count("/"); r = "../" * depth
+            alt_tags = ""
+            if len(alts) > 1:
+                alt_tags = "\n".join(f'<link rel="alternate" hreflang="{l}" href="{u}">' for l, u in alts.items())
+                if "en" in alts: alt_tags += f'\n<link rel="alternate" hreflang="x-default" href="{alts["en"]}">'
+            sw = '<span class="lang">' + "".join(
+                f'<a href="{r + variants[l][0][:-10] if variants.get(l) else r + PREFIX[l]}" hreflang="{l}" lang="{l}"{" aria-current=page" if l == lang else ""}>{l.upper()}</a>'
+                for l in LANGS) + "</span>"
+            targets = {l: (r + variants[l][0][:-10]) if l in variants else (r + PREFIX[l]) for l in LANGS}
+            js = ("<script>(function(){var cur=%s,t=%s,m=%s;try{if(localStorage.getItem('hht-lang-dismiss'))return}catch(e){}"
+                  "var p=(navigator.languages||[navigator.language||'en']).map(function(x){return (x||'').slice(0,2).toLowerCase()});"
+                  "var w=null;for(var i=0;i<p.length;i++){if(t[p[i]]){w=p[i];break}}if(!w||w===cur)return;"
+                  "var b=document.getElementById('langbar');document.getElementById('langmsg').textContent=m[w][0];var a=document.getElementById('langgo');a.textContent=m[w][1]+' →';a.href=t[w];"
+                  "b.className='langbar show';document.getElementById('langx').onclick=function(){b.className='langbar';try{localStorage.setItem('hht-lang-dismiss','1')}catch(e){}};})();</script>") % (
+                json.dumps(lang), json.dumps(targets), json.dumps({l: [T[l]["bar"], T[l]["bar_go"]] for l in LANGS}, ensure_ascii=False))
+            h = h.replace("@@ALTERNATES@@", alt_tags).replace("@@SWITCH@@", sw).replace("@@LANGJS@@", js)
+            full = os.path.join(OUT, path)
+            os.makedirs(os.path.dirname(full), exist_ok=True)
+            open(full, "w", encoding="utf-8").write(h)
+            if key != "404":
+                urls.append((url_of(path), key, alts))
+    return urls
 
-def card(d, lazy=True):
+# ---------------------------------------------------------------- components
+def marker(d, lang):
+    if d["_url"]:
+        return f'<span class="mk">{e(d["_market"])}</span>'
+    return f'<span class="mk soon">{e(T[lang]["soon"].format(m=d["_market"]))}</span>'
+
+def card(d, lang, lazy=True):
     ld = ' loading="lazy"' if lazy else ''
-    return f"""<a class="card" href="{{R}}designs/{d['slug']}/" lang="{d['lang']}">
-<div class="ph">{marker(d)}<img src="{{R}}img/{d['slug']}/1-sm.webp" alt="{e(d.get('alt') or d['name'])}" width="480" height="720"{ld}><img class="art" src="{{R}}img/{d['slug']}/artwork.webp" alt="" width="{d['_art'][0]}" height="{d['_art'][1]}" loading="lazy"></div>
+    return f"""<a class="card" href="{{L}}designs/{d['slug']}/">
+<div class="ph">{marker(d, lang)}<img src="{{R}}img/{d['slug']}/1-sm.webp" alt="{e(d.get('alt') or d['name'])}" width="480" height="720"{ld}><img class="art" src="{{R}}img/{d['slug']}/artwork.webp" alt="" width="{d['_art'][0]}" height="{d['_art'][1]}" loading="lazy"></div>
 <div class="quip">{e(d.get('quip') or d['name'])}</div><div class="nm">{e(d['name'])} &middot; {e(d['product'])}</div></a>"""
 
-def inline_design(d):
-    u = ui(d["lang"])
-    go = u["view"].format(m=d["market"]) if d["amazon"] else u["soon"].format(m=d["market"])
-    return f"""<a class="inline-design" href="{{R}}designs/{d['slug']}/"><img src="{{R}}img/{d['slug']}/1-sm.webp" alt="{e(d.get('alt') or d['name'])}" width="120" height="180" loading="lazy"><span><b>{e(d['name'])}</b>{e(d['summary'])}<br><span class="go">&rarr; {e(go)}</span></span></a>"""
+def inline_design(d, lang):
+    t = T[lang]
+    go = t["view"].format(m=d["_market"]) if d["_url"] else t["soon"].format(m=d["_market"])
+    return f"""<a class="inline-design" href="{{L}}designs/{d['slug']}/"><img src="{{R}}img/{d['slug']}/1-sm.webp" alt="{e(d.get('alt') or d['name'])}" width="120" height="180" loading="lazy"><span><b>{e(d['name'])}</b>{e(d['summary'])}<br><span class="go">&rarr; {e(go)}</span></span></a>"""
 
 def crumbs(items):
     return {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": n, "item": u} for i, (n, u) in enumerate(items)]}
-def itemlist(ds):
+def itemlist(ds, lang):
     return {"@context": "https://schema.org", "@type": "ItemList", "itemListElement": [
-        {"@type": "ListItem", "position": i + 1, "url": f"{BASE}/designs/{d['slug']}/", "name": d["name"]} for i, d in enumerate(ds)]}
-def in_gift(g): return [d for d in designs if g["slug"] in d.get("tags", [])]
-def live_first(ds): return [d for d in ds if d["amazon"]] + [d for d in ds if not d["amazon"]]
-def niche_designs(ns): return [d for d in designs if d["niche"] == ns]
+        {"@type": "ListItem", "position": i + 1, "url": f"{BASE}/{PREFIX[lang]}designs/{d['slug']}/", "name": d["name"]} for i, d in enumerate(ds)]}
+def live_first(ds): return [d for d in ds if d["_url"]] + [d for d in ds if not d["_url"]]
 
-# ---------------------------------------------------------------- pages
-def build_pages():
-    urls = []
+# ---------------------------------------------------------------- pages per language
+def build_lang(lang):
+    t = T[lang]; P = PREFIX[lang]; HOME = f"{BASE}/{P}"
+    ds, ns, gs = localize(lang)
+    dby = {d["slug"]: d for d in ds}; dimg = {d["img"]: d for d in ds}; gby = {g["slug"]: g for g in gs}; nby = {n["slug"]: n for n in ns}
+    in_gift = lambda g: [d for d in ds if g["slug"] in d.get("tags", [])]
+    niche_ds = lambda s: [d for d in ds if d["niche"] == s]
+    lp_guides = [g for g in guides]
+
     # ---------- home
     words = ["DARTS", "AIRSOFT", "ALLOTMENT", "SAUNA", "ICE FISHING", "ABI 2027", "RENTE 2027", "MOCK TRIAL", "CUPID MISSED"]
     mq = "".join(f"<span>{w}</span><span>&#10022;</span>" for w in words) * 2
-    stack = "".join(f'<a href="{{R}}designs/{by_img[s]["slug"]}/"><img src="{{R}}img/{by_img[s]["slug"]}/1-sm.webp" alt="{e(by_img[s]["alt"])}" width="480" height="720"{" fetchpriority=\"high\"" if i==1 else ""}></a>' for i, s in enumerate(["rentner-2027", "darts-180", "cupid-missed"]))
+    stack = "".join(f'<a href="{{L}}designs/{dimg[s]["slug"]}/"><img src="{{R}}img/{dimg[s]["slug"]}/1-sm.webp" alt="{e(dimg[s]["alt"])}" width="480" height="720"{" fetchpriority=\"high\"" if i == 1 else ""}></a>' for i, s in enumerate(["rentner-2027", "darts-180", "cupid-missed"]))
     def chips(group):
         out = []
-        for g in gifts:
+        for g in gs:
             if g["group"] != group: continue
-            f = by_img[g["face"]]["slug"]
-            out.append(f'<a class="chip" href="{{R}}gifts/{g["slug"]}/"><img src="{{R}}img/{f}/face.webp" alt="" width="116" height="116" loading="lazy"><span>{e(g["label"])}<small>{len(in_gift(g))} design{"s" if len(in_gift(g)) != 1 else ""}</small></span></a>')
+            f = dimg[g["face"]]["slug"]; c = len(in_gift(g))
+            out.append(f'<a class="chip" href="{{L}}gifts/{g["slug"]}/"><img src="{{R}}img/{f}/face.webp" alt="" width="116" height="116" loading="lazy"><span>{e(g["label"])}<small>{c} {t["design1"] if c == 1 else t["designs"]}</small></span></a>')
         return "".join(out)
-    seasons = [
-        ("valentines", "cupid-missed", "14 Feb 2027", "Anti-Valentine's", "For everyone Cupid missed.", "2027-02-14"),
-        ("graduation", "abi-2027", "Spring 2027", "Abi & graduation", "The last school bell is coming.", None),
-        ("retirement", "rentner-2027", "All year", "Rente 2027", "For the last day at work.", None),
-        ("winter", "ice-fishing", "Now", "Winter hobbies", "Darts season, first ice, sauna nights.", None),
-    ]
-    sea = "".join(f"""<a class="season" href="{{R}}gifts/{g}/"><img src="{{R}}img/{by_img[img]['slug']}/1-sm.webp" alt="" width="480" height="720" loading="lazy"><div><span class="pill"{f' data-date="{dt}"' if dt else ''}>{e(when)}</span><h3>{e(t)}</h3><p>{e(p)}</p></div></a>""" for g, img, when, t, p, dt in seasons)
-    hob = "".join(f'<a class="hobby" href="{{R}}niches/{n["slug"]}/"><img src="{{R}}img/{niche_designs(n["slug"])[0]["slug"]}/1-sm.webp" alt="" width="480" height="720" loading="lazy"><span>{e(n["name"])}</span></a>' for n in cfg["niches"])
-    gds = "".join(f'<a class="gcard" href="{{R}}guides/{g["slug"]}/" lang="{g["lang"]}"><img src="{{R}}img/{by_img[g["cover"]]["slug"]}/1-sm.webp" alt="" width="110" height="140" loading="lazy"><span><span class="eyebrow">{e(g["kicker"])}</span><h3>{e(g["title"])}</h3></span></a>' for g in guides)
+    seasons = [("valentines", "cupid-missed", t["s_val"], "2027-02-14"), ("graduation", "abi-2027", t["s_grad"], None),
+               ("retirement", "rentner-2027", t["s_ret"], None), ("winter", "ice-fishing", t["s_win"], None)]
+    sea = "".join(f"""<a class="season" href="{{L}}gifts/{g}/"><img src="{{R}}img/{dimg[img]['slug']}/1-sm.webp" alt="" width="480" height="720" loading="lazy"><div><span class="pill"{f' data-date="{dt}"' if dt else ''}>{e(s[0])}</span><h3>{e(s[1])}</h3><p>{e(s[2])}</p></div></a>""" for g, img, s, dt in seasons)
+    hob = "".join(f'<a class="hobby" href="{{L}}niches/{n["slug"]}/"><img src="{{R}}img/{niche_ds(n["slug"])[0]["slug"]}/1-sm.webp" alt="" width="480" height="720" loading="lazy"><span>{e(n["name"])}</span></a>' for n in ns)
+    gds = "".join(f'<a class="gcard" href="{{R}}{PREFIX[lbase(g["lang"])]}guides/{g["slug"]}/" lang="{g["lang"]}"><img src="{{R}}img/{dimg[g["cover"]]["slug"]}/1-sm.webp" alt="" width="110" height="140" loading="lazy"><span><span class="eyebrow">{e(g["kicker"])}<span class="gl">{lbase(g["lang"]).upper()}</span></span><h3>{e(g["title"])}</h3></span></a>' for g in sorted(lp_guides, key=lambda g: lbase(g["lang"]) != lang))
+    days = json.dumps(t["indays"])
     body = f"""<section class="hero"><div class="wrap">
-<div><span class="eyebrow">Hobby &amp; Humour Tees</span>
-<h1>Wear the hobby. <em>Get the laugh.</em></h1>
-<p>Original funny shirts and jumpers for darts nights, airsoft weekends, the allotment, the sauna, the ice shack, the last school bell and the first day of retirement.</p>
-<a class="btn" href="#gifts">Find a gift</a> <a class="btn ghost" href="#designs">See all designs</a></div>
-<div class="stack">{stack}<span class="sticker">10 designs<br>4 countries</span></div>
+<div><span class="eyebrow">{e(BRAND)}</span>
+<h1>{t['hero_h1']}</h1>
+<p>{e(t['hero_p'])}</p>
+<a class="btn" href="#gifts">{e(t['cta_gift'])}</a> <a class="btn ghost" href="#designs">{e(t['cta_all'])}</a></div>
+<div class="stack">{stack}<span class="sticker">{t['sticker']}</span></div>
 </div></section>
 <div class="marquee" aria-hidden="true"><div>{mq}</div></div>
 <section class="band" id="gifts"><div class="wrap">
-<div class="head"><div><span class="eyebrow">Gift finder</span><h2>Who's it for?</h2></div><p>Pick the person. We'll show the jokes they'll actually wear.</p></div>
+<div class="head"><div><span class="eyebrow">{e(t['finder_k'])}</span><h2>{e(t['finder_h'])}</h2></div><p>{e(t['finder_p'])}</p></div>
 <div class="finder">{chips("who")}</div>
-<div class="head" style="margin-top:44px"><div><h2 style="font-size:1.6rem">Or pick the occasion</h2></div></div>
+<div class="head" style="margin-top:44px"><div><h2 style="font-size:1.6rem">{e(t['occasion_h'])}</h2></div></div>
 <div class="finder">{chips("when")}</div>
 </div></section>
 <section class="band alt"><div class="wrap">
-<div class="head"><div><span class="eyebrow">Coming up</span><h2>In season now</h2></div><p>Order a couple of weeks ahead. Amazon prints each one on demand.</p></div>
+<div class="head"><div><span class="eyebrow">{e(t['season_k'])}</span><h2>{e(t['season_h'])}</h2></div><p>{e(t['season_p'])}</p></div>
 <div class="seasons">{sea}</div>
 </div></section>
 <section class="band" id="designs"><div class="wrap">
-<div class="head"><div><span class="eyebrow">The collection</span><h2>All designs</h2></div><p>Hover (or tap) a photo to see the artwork.</p></div>
-<div class="grid">{''.join(card(d) for d in live_first(designs))}</div>
+<div class="head"><div><span class="eyebrow">{e(t['coll_k'])}</span><h2>{e(t['coll_h'])}</h2></div><p>{e(t['coll_p'])}</p></div>
+<div class="grid">{''.join(card(d, lang) for d in live_first(ds))}</div>
 </div></section>
 <section class="band alt"><div class="wrap">
-<div class="head"><div><span class="eyebrow">Browse</span><h2>By hobby</h2></div></div>
+<div class="head"><div><span class="eyebrow">{e(t['hob_k'])}</span><h2>{e(t['hob_h'])}</h2></div></div>
 <div class="hobbies">{hob}</div>
 </div></section>
 <section class="band" id="guides"><div class="wrap">
-<div class="head"><div><span class="eyebrow">Ratgeber &middot; Guides</span><h2>Gift guides</h2></div><p>Honest, useful ideas for the hobbies we design for.</p></div>
+<div class="head"><div><span class="eyebrow">{e(t['guides_k'])}</span><h2>{e(t['guides_h'])}</h2></div><p>{e(t['guides_p'])}</p></div>
 <div class="guides">{gds}</div>
 </div></section>
-<section class="pinband"><h2>New designs land on Pinterest first</h2><p>Follow along for new hobbies, seasonal drops and the photos behind each design.</p><a class="btn" href="{PIN}" rel="me noopener">Follow on Pinterest</a></section>
-<script>document.querySelectorAll('[data-date]').forEach(el=>{{const d=Math.ceil((new Date(el.dataset.date)-new Date())/864e5);if(d>0&&d<120)el.textContent='In '+d+' days';}});</script>"""
-    ld = [{"@context": "https://schema.org", "@type": "Organization", "name": BRAND, "url": BASE + "/",
-           "logo": BASE + "/img/brand/logo-512.png", "sameAs": [PIN]},
-          {"@context": "https://schema.org", "@type": "WebSite", "name": BRAND, "url": BASE + "/"},
-          itemlist(live_first(designs))]
-    urls.append(page("index.html", f"{BRAND} | Funny hobby shirts and gift ideas",
-                     "Funny shirts and jumpers for darts, airsoft, allotment, ice fishing, sauna, retirement and graduation. Find a gift by person or occasion.",
-                     body, jsonld=ld, extra_head='<link rel="preload" as="image" href="img/im-only-here-for-the-180s/1-sm.webp">'))
+<section class="pinband"><h2>{e(t['pin_h'])}</h2><p>{e(t['pin_p'])}</p><a class="btn" href="{PIN}" rel="me noopener">{e(t['pin_b'])}</a></section>
+<script>document.querySelectorAll('[data-date]').forEach(function(el){{var d=Math.ceil((new Date(el.dataset.date)-new Date())/864e5);if(d>0&&d<120)el.textContent={days}.replace('{{d}}',d);}});</script>"""
+    ld = [{"@context": "https://schema.org", "@type": "Organization", "name": BRAND, "url": BASE + "/", "logo": BASE + "/img/brand/logo-512.png", "sameAs": [PIN]},
+          {"@context": "https://schema.org", "@type": "WebSite", "name": BRAND, "url": HOME, "inLanguage": lang},
+          itemlist(live_first(ds), lang)]
+    page("home", lang, f"{P}index.html", t["title_home"], t["desc_home"], body, jsonld=ld,
+         extra_head=f'<link rel="preload" as="image" href="{"../" * P.count("/")}img/im-only-here-for-the-180s/1-sm.webp">')
 
     # ---------- niches
-    for n in cfg["niches"]:
-        ds = niche_designs(n["slug"])
-        u = ui(n["lang"])
-        body = f"""<div class="phead"><div class="wrap"><div class="crumbs"><a href="{{R}}">{e(u['home'])}</a> / {e(n['name'])}</div>
+    for n in ns:
+        nd = niche_ds(n["slug"])
+        body = f"""<div class="phead"><div class="wrap"><div class="crumbs"><a href="{{L}}">{e(t['home'])}</a> / {e(n['name'])}</div>
 <span class="eyebrow">{e(n['name'])}</span><h1>{e(n['title'])}</h1><p>{e(n['intro'])}</p></div></div>
-<main><div class="wrap">
-<div class="grid">{''.join(card(d, lazy=False) for d in ds)}</div>
-<div class="prose" style="margin-top:36px"><p>{e(n.get('more', ''))}</p></div>
-</div></main>"""
-        ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": n["title"], "inLanguage": n["lang"],
-               "breadcrumb": crumbs([("Home", BASE + "/"), (n["name"], f"{BASE}/niches/{n['slug']}/")])}, itemlist(ds)]
-        urls.append(page(f"niches/{n['slug']}/index.html", n.get("seo_title") or f"{n['title']} | {BRAND}",
-                         n.get("seo_desc") or n["intro"][:158], body, lang=n["lang"],
-                         og_img=f"{BASE}/img/{ds[0]['slug']}/1.jpg", jsonld=ld))
+<main><div class="wrap"><div class="grid">{''.join(card(d, lang, lazy=False) for d in nd)}</div>
+<div class="prose" style="margin-top:36px"><p>{e(n.get('more', ''))}</p></div></div></main>"""
+        u = f"{HOME}niches/{n['slug']}/"
+        ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": n["title"], "inLanguage": lang,
+               "breadcrumb": crumbs([(t["home"], HOME), (n["name"], u)])}, itemlist(nd, lang)]
+        page(f"niche:{n['slug']}", lang, f"{P}niches/{n['slug']}/index.html", n.get("seo_title") or f"{n['title']} | {BRAND}",
+             n.get("seo_desc") or n["intro"][:158], body, og_img=f"{BASE}/img/{nd[0]['slug']}/1.jpg", jsonld=ld)
 
     # ---------- gift collections
-    for g in gifts:
-        ds = live_first(in_gift(g))
-        dt = f' data-date="{g["date"]}"' if g.get("date") else ""
-        body = f"""<div class="phead"><div class="wrap"><div class="crumbs"><a href="{{R}}">Home</a> / <a href="{{R}}#gifts">Gift finder</a> / {e(g['label'])}</div>
-<span class="eyebrow"{dt}>Gift finder</span><h1>{e(g['title'])}</h1><p>{e(g['intro'])}</p></div></div>
-<main><div class="wrap"><div class="grid">{''.join(card(d, lazy=False) for d in ds)}</div>
-<p style="margin-top:36px"><a class="btn dark" href="{{R}}#gifts">&larr; More gift ideas</a></p></div></main>"""
-        ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": g["title"],
-               "breadcrumb": crumbs([("Home", BASE + "/"), (g["label"], f"{BASE}/gifts/{g['slug']}/")])}, itemlist(ds)]
-        urls.append(page(f"gifts/{g['slug']}/index.html", f"{g['title']} | {BRAND}", g["intro"][:158], body,
-                         og_img=f"{BASE}/img/{ds[0]['slug']}/1.jpg", jsonld=ld))
+    for g in gs:
+        gd = live_first(in_gift(g))
+        body = f"""<div class="phead"><div class="wrap"><div class="crumbs"><a href="{{L}}">{e(t['home'])}</a> / <a href="{{L}}#gifts">{e(t['finder_k'])}</a> / {e(g['label'])}</div>
+<span class="eyebrow">{e(t['finder_k'])}</span><h1>{e(g['title'])}</h1><p>{e(g['intro'])}</p></div></div>
+<main><div class="wrap"><div class="grid">{''.join(card(d, lang, lazy=False) for d in gd)}</div>
+<p style="margin-top:36px"><a class="btn dark" href="{{L}}#gifts">&larr; {e(t['more_gifts'])}</a></p></div></main>"""
+        u = f"{HOME}gifts/{g['slug']}/"
+        ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": g["title"], "inLanguage": lang,
+               "breadcrumb": crumbs([(t["home"], HOME), (g["label"], u)])}, itemlist(gd, lang)]
+        page(f"gift:{g['slug']}", lang, f"{P}gifts/{g['slug']}/index.html", f"{g['title']} | {BRAND}", g["intro"][:158], body,
+             og_img=f"{BASE}/img/{gd[0]['slug']}/1.jpg", jsonld=ld)
 
     # ---------- designs
-    for d in designs:
-        u = ui(d["lang"]); n = niches[d["niche"]]
+    for d in ds:
+        n = nby[d["niche"]]
         imgs = d["_imgs"]
-        thumbs = "".join(f"""<button type="button" data-src="{{R}}img/{d['slug']}/{i[0]}.webp" aria-current="{'true' if k == 0 else 'false'}" aria-label="Image {k + 1}"><img src="{{R}}img/{d['slug']}/{i[0]}-sm.webp" alt="" width="74" height="111" loading="lazy"></button>""" for k, i in enumerate(imgs)) if len(imgs) > 1 else ""
-        if d["amazon"]:
-            cta = f"""<p>{e(u['available'].format(p=d['product'], m=d['market']))}</p>
-<div class="cta"><a class="btn" href="{e(d['amazon'])}" rel="nofollow noopener" target="_blank">{e(u['view'].format(m=d['market']))} &rarr;</a></div>
-<small class="note">{e(u['note'])}</small>"""
+        thumbs = "".join(f"""<button type="button" data-src="{{R}}img/{d['slug']}/{i[0]}.webp" aria-current="{'true' if k == 0 else 'false'}" aria-label="{k + 1}"><img src="{{R}}img/{d['slug']}/{i[0]}-sm.webp" alt="" width="74" height="111" loading="lazy"></button>""" for k, i in enumerate(imgs)) if len(imgs) > 1 else ""
+        if d["_url"]:
+            abroad = ""
+            store = d["_market"].split("Amazon.")[-1]
+            if store not in STORE_PREF[lang]:
+                abroad = f'<small class="note">{e(t["abroad"].format(m=d["_market"]))}</small>'
+            cta = f"""<p>{e(t['available'].format(p=d['product'], m=d['_market']))}</p>
+<div class="cta"><a class="btn" href="{e(d['_url'])}" rel="nofollow noopener" target="_blank">{e(t['view'].format(m=d['_market']))} &rarr;</a></div>
+<small class="note">{e(t['note'])}</small>{abroad}"""
         else:
-            cta = f"""<p>{e(u['soon_long'].format(m=d['market']))}</p>
-<div class="cta"><span class="btn off" aria-disabled="true">{e(u['soon'].format(m=d['market']))}</span></div>"""
-        tl = [f'<li><a href="{{R}}gifts/{t}/">{e(gift_by[t]["label"])}</a></li>' for t in d.get("tags", []) if t in gift_by]
-        tags = f'<ul class="tags"><li><b>{e(u["for"])}:</b></li>{"".join(tl)}</ul>' if tl else ""
+            cta = f"""<p>{e(t['soon_long'].format(m=d['_market']))}</p>
+<div class="cta"><span class="btn off" aria-disabled="true">{e(t['soon'].format(m=d['_market']))}</span></div>"""
+        tl = [f'<li><a href="{{L}}gifts/{x}/">{e(gby[x]["label"])}</a></li>' for x in d.get("tags", []) if x in gby]
+        tags = f'<ul class="tags"><li><b>{e(t["forr"])}:</b></li>{"".join(tl)}</ul>' if tl else ""
         gl = [g for g in guides if d["slug"] in g["designs"]]
-        guide_link = "".join(f'<p style="margin-top:18px"><a href="{{R}}guides/{g["slug"]}/"><b>{e(u["read"])}:</b> {e(g["title"])}</a></p>' for g in gl)
-        others = [x for x in designs if x["niche"] == d["niche"] and x is not d]
+        guide_link = "".join(f'<p style="margin-top:18px"><a href="{{R}}{PREFIX[lbase(g["lang"])]}guides/{g["slug"]}/"><b>{e(t["read"])}:</b> {e(g["title"])}</a></p>' for g in gl)
+        others = [x for x in ds if x["niche"] == d["niche"] and x is not d]
         if others:
-            htitle, rest = u["more"].format(n=n["name"]), others
+            htitle, rest = t["more"].format(n=n["name"]), others
         else:
-            rest = [x for x in designs if x is not d and x["lang"].split("-")[0] == d["lang"].split("-")[0]]
-            rest += [x for x in designs if x is not d and x not in rest]
-            htitle, rest = u["also"], rest[:4]
-        more = f"""<section class="band alt" style="margin-top:56px"><div class="wrap"><div class="head"><h2>{e(htitle)}</h2></div><div class="grid">{''.join(card(x) for x in rest)}</div></div></section>"""
+            rest = [x for x in ds if x is not d and lbase(x["lang"]) == lbase(d["lang"])]
+            rest += [x for x in ds if x is not d and x not in rest]
+            htitle, rest = t["also"], rest[:4]
+        more = f"""<section class="band alt" style="margin-top:56px"><div class="wrap"><div class="head"><h2>{e(htitle)}</h2></div><div class="grid">{''.join(card(x, lang) for x in rest)}</div></div></section>"""
         body = f"""<main><div class="wrap">
-<div class="crumbs" style="opacity:1;color:var(--muted)"><a style="color:var(--muted)" href="{{R}}">{e(u['home'])}</a> / <a style="color:var(--muted)" href="{{R}}niches/{n['slug']}/">{e(n['name'])}</a> / {e(d['name'])}</div>
+<div class="crumbs" style="opacity:1;color:var(--muted)"><a style="color:var(--muted)" href="{{L}}">{e(t['home'])}</a> / <a style="color:var(--muted)" href="{{L}}niches/{n['slug']}/">{e(n['name'])}</a> / {e(d['name'])}</div>
 <div class="prod">
 <div class="gal"><div class="main"><img id="mainimg" src="{{R}}img/{d['slug']}/1.webp" alt="{e(d.get('alt') or d['name'])}" width="800" height="1200" fetchpriority="high"></div><div class="thumbs">{thumbs}</div></div>
 <div class="info"><span class="eyebrow">{e(n['name'])} &middot; {e(d['product'])}</span>
 <p class="quipbig"><b>{e(d.get('quip') or d['summary'])}</b></p>
-<h1 class="nm">{e(d['name'])}</h1>
+<h1 class="nm" lang="{d['lang']}">{e(d['name'])}</h1>
 {''.join(f'<p>{e(p)}</p>' for p in d['body'])}
 {cta}
 {tags}
 {guide_link}
-<div class="art"><h2>{e(u['artwork'])}</h2><img src="{{R}}img/{d['slug']}/artwork.webp" alt="{e(d['name'])} artwork" width="{d['_art'][0]}" height="{d['_art'][1]}" loading="lazy"></div>
+<div class="art"><h2>{e(t['artwork'])}</h2><img src="{{R}}img/{d['slug']}/artwork.webp" alt="{e(d['name'])}" width="{d['_art'][0]}" height="{d['_art'][1]}" loading="lazy"></div>
 </div></div></div></main>
 {more}
-<script>document.querySelectorAll('.thumbs button').forEach(b=>b.addEventListener('click',()=>{{document.getElementById('mainimg').src=b.dataset.src;document.querySelectorAll('.thumbs button').forEach(x=>x.setAttribute('aria-current',x===b));}}));</script>"""
+<script>document.querySelectorAll('.thumbs button').forEach(function(b){{b.addEventListener('click',function(){{document.getElementById('mainimg').src=b.dataset.src;document.querySelectorAll('.thumbs button').forEach(function(x){{x.setAttribute('aria-current',x===b)}})}})}});</script>"""
         desc = d.get("seo_desc") or (d["summary"] + " " + d["body"][0])[:158]
-        url = f"{BASE}/designs/{d['slug']}/"
-        ld = {"@context": "https://schema.org", "@type": "WebPage", "name": d["name"], "inLanguage": d["lang"],
-              "description": desc, "primaryImageOfPage": f"{BASE}/img/{d['slug']}/1.jpg",
-              "breadcrumb": crumbs([("Home", BASE + "/"), (n["name"], f"{BASE}/niches/{n['slug']}/"), (d["name"], url)])}
+        u = f"{HOME}designs/{d['slug']}/"
+        ld = {"@context": "https://schema.org", "@type": "WebPage", "name": d["name"], "inLanguage": lang, "description": desc,
+              "primaryImageOfPage": f"{BASE}/img/{d['slug']}/1.jpg",
+              "breadcrumb": crumbs([(t["home"], HOME), (n["name"], f"{HOME}niches/{n['slug']}/"), (d["name"], u)])}
+        rr = "../" * (P.count("/") + 2)
         extra = (f'<meta property="article:published_time" content="{TODAY}">\n<meta property="article:section" content="{e(n["name"])}">'
-                 f'\n<link rel="preload" as="image" href="../../img/{d["slug"]}/1.webp" fetchpriority="high">')
-        urls.append(page(f"designs/{d['slug']}/index.html", d.get("seo_title") or f"{d['name']} {d['product']} | {BRAND}", desc, body,
-                         lang=d["lang"], og_img=f"{BASE}/img/{d['slug']}/1.jpg", og_type="article", extra_head=extra, jsonld=ld))
+                 f'\n<link rel="preload" as="image" href="{rr}img/{d["slug"]}/1.webp" fetchpriority="high">')
+        page(f"design:{d['slug']}", lang, f"{P}designs/{d['slug']}/index.html", d.get("seo_title") or f"{d['name']} {d['product']} | {BRAND}",
+             desc, body, og_img=f"{BASE}/img/{d['slug']}/1.jpg", og_type="article", extra_head=extra, jsonld=ld)
 
-    # ---------- guides
+    # ---------- guides written in this language
     for g in guides:
-        u = ui(g["lang"])
+        if lbase(g["lang"]) != lang: continue
         parts = []
         for b in g["blocks"]:
             k, v = b[0], b[1]
@@ -460,70 +485,66 @@ def build_pages():
             elif k == "h2": parts.append(f"<h2>{e(v)}</h2>")
             elif k == "h3": parts.append(f"<h3>{e(v)}</h3>")
             elif k == "ul": parts.append("<ul>" + "".join(f"<li>{e(x)}</li>" for x in v) + "</ul>")
-            elif k == "design": parts.append(inline_design(by_slug[v]))
-        cover = by_img[g["cover"]]
-        body = f"""<div class="phead"><div class="wrap"><div class="crumbs"><a href="{{R}}">{e(u['home'])}</a> / <a href="{{R}}#guides">Guides</a></div>
+            elif k == "design": parts.append(inline_design(dby[v], lang))
+        cover = dimg[g["cover"]]
+        body = f"""<div class="phead"><div class="wrap"><div class="crumbs"><a href="{{L}}">{e(t['home'])}</a> / <a href="{{L}}#guides">{e(t['guides_k'])}</a></div>
 <span class="eyebrow">{e(g['kicker'])}</span><h1>{e(g['title'])}</h1></div></div>
 <main><div class="wrap prose">{''.join(parts)}</div></main>"""
-        url = f"{BASE}/guides/{g['slug']}/"
-        ld = [{"@context": "https://schema.org", "@type": "Article", "headline": g["title"], "inLanguage": g["lang"],
-               "description": g["desc"], "image": f"{BASE}/img/{cover['slug']}/1.jpg", "datePublished": TODAY,
-               "author": {"@type": "Organization", "name": BRAND}, "publisher": {"@type": "Organization", "name": BRAND, "logo": {"@type": "ImageObject", "url": BASE + "/img/brand/logo-512.png"}},
-               "mainEntityOfPage": url},
-              {"@context": "https://schema.org", **crumbs([("Home", BASE + "/"), (g["title"], url)])}]
-        extra = f'<meta property="article:published_time" content="{TODAY}">'
-        urls.append(page(f"guides/{g['slug']}/index.html", g["title"], g["desc"], body, lang=g["lang"],
-                         og_img=f"{BASE}/img/{cover['slug']}/1.jpg", og_type="article", extra_head=extra, jsonld=ld))
+        u = f"{HOME}guides/{g['slug']}/"
+        ld = [{"@context": "https://schema.org", "@type": "Article", "headline": g["title"], "inLanguage": g["lang"], "description": g["desc"],
+               "image": f"{BASE}/img/{cover['slug']}/1.jpg", "datePublished": g.get("date", TODAY),
+               "author": {"@type": "Organization", "name": BRAND},
+               "publisher": {"@type": "Organization", "name": BRAND, "logo": {"@type": "ImageObject", "url": BASE + "/img/brand/logo-512.png"}},
+               "mainEntityOfPage": u},
+              {"@context": "https://schema.org", **crumbs([(t["home"], HOME), (g["title"], u)])}]
+        page(f"guide:{g['slug']}", lang, f"{P}guides/{g['slug']}/index.html", g["title"], g["desc"], body,
+             og_img=f"{BASE}/img/{cover['slug']}/1.jpg", og_type="article", html_lang=g["lang"],
+             extra_head=f'<meta property="article:published_time" content="{g.get("date", TODAY)}">', jsonld=ld)
 
     # ---------- about
-    body = f"""<div class="phead"><div class="wrap"><span class="eyebrow">About</span><h1>Jokes from inside the hobby.</h1><p>{e(BRAND)} makes funny, original designs for the hobbies and life moments big brands skip.</p></div></div>
-<main><div class="wrap prose">
-<p>The darts league, the allotment, the ice shack, the sauna, the airsoft field, the last day of school and the first day of retirement. Every design starts from a real hobby and the jokes people in that hobby actually make.</p>
-<p>We write each design for its own country and language, so a German sauna joke stays German and a British allotment joke stays British.</p>
-<h2>How it works</h2>
-<p>The shirts and jumpers are printed on demand and sold and shipped by Amazon through its Merch on Demand programme. Each design page links straight to the right Amazon store, where you choose the size and colour. Prices, delivery and returns are handled by Amazon.</p>
-<h2>Follow along</h2>
-<p>New designs land on <a href="{PIN}" rel="me noopener">Pinterest</a> first.</p>
-</div></main>"""
-    urls.append(page("about/index.html", f"About | {BRAND}", f"About {BRAND}: original funny designs for niche hobbies, printed on demand and sold through Amazon.", body))
+    a = ABOUT[lang]
+    body = f"""<div class="phead"><div class="wrap"><span class="eyebrow">{e(a[0])}</span><h1>{e(a[1])}</h1><p>{e(a[2])}</p></div></div>
+<main><div class="wrap prose">{''.join(f'<p>{e(p)}</p>' for p in a[3])}
+<h2>{e(a[4])}</h2><p>{e(a[5])}</p><h2>{e(a[6])}</h2><p><a href="{PIN}" rel="me noopener">{e(a[7])}</a></p></div></main>"""
+    page("about", lang, f"{P}about/index.html", f"{a[0]} | {BRAND}", a[8].format(b=BRAND), body)
 
     # ---------- legal
+    L = LEGAL[lang]
     email = cfg.get("contact_email") or ""
-    em = f'<a href="mailto:{e(email)}">{e(email)}</a>' if email else '<span class="fill">[contact email to be added]</span>'
-    body = f"""<div class="phead"><div class="wrap"><h1>Imprint &amp; privacy</h1></div></div>
+    em = f'<a href="mailto:{e(email)}">{e(email)}</a>' if email else f'<span class="fill">{e(L["mail"])}</span>'
+    nm = e(cfg.get("legal_name") or "") or f'<span class="fill">{e(L["name"])}</span>'
+    ad = e(cfg.get("legal_address") or "") or f'<span class="fill">{e(L["addr"])}</span>'
+    body = f"""<div class="phead"><div class="wrap"><h1>{e(L['t'])}</h1></div></div>
 <main><div class="wrap prose">
-<h2>Imprint / Impressum</h2>
-<p>Responsible for the content of this website:<br>
-<span class="fill">[Full name]</span><br>
-<span class="fill">[Postal address, Morocco]</span><br>
-Email: {em}</p>
-<p>{e(BRAND)} is a design label. Products are sold and shipped by Amazon, which is the seller of record and is responsible for orders, payment, delivery and returns.</p>
-<h2>Privacy</h2>
-<p>This website does not use cookies, analytics, advertising trackers or contact forms, and it does not collect personal data from you.</p>
-<p><b>Hosting.</b> The site is hosted on GitHub Pages (GitHub, Inc., USA). When you open a page, GitHub processes technical data such as your IP address in server logs to deliver the site and keep it secure. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub Privacy Statement</a>.</p>
-<p><b>Links to Amazon and Pinterest.</b> Buttons on this site link to Amazon product pages and to Pinterest. Once you follow a link, the privacy policy of that site applies. The links are plain links, not affiliate links.</p>
-<p><b>Your rights.</b> If you have a question about your data, write to the email address above.</p>
-<h2>Trademarks</h2>
-<p>Amazon is a trademark of Amazon.com, Inc. or its affiliates. {e(BRAND)} is not affiliated with or endorsed by Amazon or Pinterest. All designs on this site are original artwork.</p>
-<p><small>Last updated {TODAY}.</small></p>
+<h2>{e(L['imp'])}</h2><p>{e(L['resp'])}<br>{nm}<br>{ad}<br>Email: {em}</p><p>{e(L['label'])}</p>
+<h2>{e(L['priv'])}</h2><p>{e(L['p1'])}</p>
+<p><b>{e(L['host'])}</b> {e(L['p2'])} <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">{e(L['gh'])}</a>.</p>
+<p><b>{e(L['links'])}</b> {e(L['p3'])}</p><p><b>{e(L['rights'])}</b> {e(L['p4'])}</p>
+<h2>{e(L['tm'])}</h2><p>{e(L['p5'])}</p><p><small>{e(L['upd'])}: {TODAY}</small></p>
 </div></main>"""
-    urls.append(page("legal/index.html", f"Imprint & privacy | {BRAND}", f"Imprint and privacy information for {BRAND}.", body))
-    page("404.html", f"Page not found | {BRAND}", "This page does not exist.",
-         f"""<div class="phead"><div class="wrap"><h1>Page not found</h1><p>That page has wandered off to the allotment.</p></div></div><main><div class="wrap"><a class="btn dark" href="{BASE}/">Back to all designs</a></div></main>""")
-    return urls
+    page("legal", lang, f"{P}legal/index.html", f"{L['t']} | {BRAND}", f"{L['t']}: {BRAND}.", body)
+
+    # ---------- 404 (English only, at root)
+    if lang == "en":
+        page("404", "en", "404.html", f"{t['notfound']} | {BRAND}", t["notfound_p"],
+             f"""<div class="phead"><div class="wrap"><h1>{e(t['notfound'])}</h1><p>{e(t['notfound_p'])}</p></div></div><main><div class="wrap"><a class="btn dark" href="{BASE}/">{e(t['back'])}</a></div></main>""")
 
 def main():
     if os.path.exists(OUT): shutil.rmtree(OUT)
     os.makedirs(os.path.join(OUT, "assets"))
-    open(os.path.join(OUT, "assets", "site.css"), "w").write(CSS.strip())
+    shutil.copy(os.path.join(SRC, "site.css"), os.path.join(OUT, "assets", "site.css"))
     build_images()
-    urls = build_pages()
-    sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">']
-    bys = {f"{BASE}/designs/{d['slug']}/": d for d in designs}
-    for u in urls:
-        d = bys.get(u)
-        imgs = "".join(f"<image:image><image:loc>{BASE}/img/{d['slug']}/{i[0]}.jpg</image:loc></image:image>" for i in d["_imgs"]) if d else ""
-        sm.append(f"<url><loc>{u}</loc><lastmod>{TODAY}</lastmod>{imgs}</url>")
+    for l in LANGS: build_lang(l)
+    urls = finalize()
+    sm = ['<?xml version="1.0" encoding="UTF-8"?>',
+          '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">']
+    for u, key, alts in urls:
+        imgs = ""
+        if key.startswith("design:"):
+            d = next(x for x in base_designs if x["slug"] == key[7:])
+            imgs = "".join(f"<image:image><image:loc>{BASE}/img/{d['slug']}/{i[0]}.jpg</image:loc></image:image>" for i in d["_imgs"])
+        al = "".join(f'<xhtml:link rel="alternate" hreflang="{l}" href="{a}"/>' for l, a in alts.items()) if len(alts) > 1 else ""
+        sm.append(f"<url><loc>{u}</loc><lastmod>{TODAY}</lastmod>{al}{imgs}</url>")
     sm.append("</urlset>")
     open(os.path.join(OUT, "sitemap.xml"), "w").write("\n".join(sm) + "\n")
     open(os.path.join(OUT, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n")

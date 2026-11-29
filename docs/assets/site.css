@@ -144,3 +144,12 @@ footer a{color:#fff}
  nav.main{gap:12px}nav.main a{font-size:.85rem}
  .hobby{flex-basis:150px}
 }
+.lang{display:flex;gap:4px;margin-left:8px}
+.lang a{color:#fff;opacity:.7;font-weight:800;font-size:.8rem;text-decoration:none;padding:3px 7px;border-radius:6px}
+.lang a[aria-current=page]{opacity:1;background:rgba(255,255,255,.16)}
+.langbar{display:none;background:var(--sun);color:var(--plum);font-weight:700;font-size:.92rem}
+.langbar.show{display:block}
+.langbar .wrap{display:flex;gap:12px;align-items:center;justify-content:center;min-height:44px;flex-wrap:wrap;text-align:center}
+.langbar a{color:var(--plum);font-weight:900}
+.langbar button{background:none;border:0;color:var(--plum);font-size:1.2rem;cursor:pointer;line-height:1}
+.gl{display:inline-block;font-size:.66rem;font-weight:900;background:var(--plum);color:#fff;border-radius:4px;padding:1px 5px;margin-left:6px;vertical-align:middle}
