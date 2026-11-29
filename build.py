@@ -35,7 +35,7 @@ T = {
    soon_long="This design is being published on {m}. The link appears here as soon as it is live.",
    note="Sold and shipped by Amazon. Sizes, colours and prices are on the product page.",
    abroad="This design is sold on {m}. Amazon ships many items abroad: check delivery to your country at checkout.",
-   nav_gifts="Gift finder", nav_designs="Designs", nav_guides="Guides", nav_about="About",
+   nav_gifts="Gift finder", nav_designs="Designs", nav_guides="Blog", nav_about="About",
    hero_h1="Wear the hobby. <em>Get the laugh.</em>",
    hero_p="Original funny shirts and jumpers for darts nights, airsoft weekends, the allotment, the sauna, the ice shack, the last school bell and the first day of retirement.",
    cta_gift="Find a gift", cta_all="See all designs", sticker="10 designs<br>4 countries",
@@ -43,7 +43,7 @@ T = {
    occasion_h="Or pick the occasion", design1="design", designs="designs",
    season_k="Coming up", season_h="In season now", season_p="Order a couple of weeks ahead. Amazon prints each one on demand.",
    coll_k="The collection", coll_h="All designs", coll_p="Hover (or tap) a photo to see the artwork.",
-   hob_k="Browse", hob_h="By hobby", guides_k="Guides", guides_h="Gift guides", guides_p="Honest, useful ideas for the hobbies we design for.",
+   hob_k="Browse", hob_h="By hobby", guides_k="Blog", guides_h="From the blog", guides_p="Hobby tips and honest gift ideas for the hobbies we design for.", cat_gifts="Gifts", cat_hobbies="Hobbies", other_lang="In other languages", blog_title="Blog: hobby tips and gift ideas", blog_desc="Hobby tips and honest gift ideas: darts, allotment, sauna, airsoft, retirement and graduation.", all_posts="All posts", more_posts="More from the blog",
    pin_h="New designs land on Pinterest first", pin_p="Follow along for new hobbies, seasonal drops and the photos behind each design.", pin_b="Follow on Pinterest",
    more_gifts="More gift ideas", indays="In {d} days",
    s_val=("14 Feb 2027", "Anti-Valentine's", "For everyone Cupid missed."), s_grad=("Spring 2027", "Abi & graduation", "The last school bell is coming."),
@@ -57,7 +57,7 @@ T = {
    soon_long="Dieses Motiv wird gerade auf {m} veröffentlicht. Der Link erscheint hier, sobald es live ist.",
    note="Verkauf und Versand durch Amazon. Größen, Farben und Preise stehen auf der Produktseite.",
    abroad="Dieses Motiv gibt es auf {m}. Amazon liefert viele Artikel ins Ausland: Prüfe die Lieferung an der Kasse.",
-   nav_gifts="Geschenkfinder", nav_designs="Motive", nav_guides="Ratgeber", nav_about="Über uns",
+   nav_gifts="Geschenkfinder", nav_designs="Motive", nav_guides="Blog", nav_about="Über uns",
    hero_h1="Trag dein Hobby. <em>Ernte die Lacher.</em>",
    hero_p="Originelle, lustige Shirts und Pullover für Dartsabende, Airsoft Wochenenden, den Schrebergarten, die Sauna, das Eisangeln, die letzte Schulglocke und den ersten Tag der Rente.",
    cta_gift="Geschenk finden", cta_all="Alle Motive", sticker="10 Motive<br>4 Länder",
@@ -65,7 +65,7 @@ T = {
    occasion_h="Oder wähle den Anlass", design1="Motiv", designs="Motive",
    season_k="Demnächst", season_h="Gerade gefragt", season_p="Bestelle ein, zwei Wochen vorher. Amazon druckt jedes Stück auf Bestellung.",
    coll_k="Die Kollektion", coll_h="Alle Motive", coll_p="Fahre über ein Foto (oder tippe), um das Motiv zu sehen.",
-   hob_k="Entdecken", hob_h="Nach Hobby", guides_k="Ratgeber", guides_h="Geschenk-Ratgeber", guides_p="Ehrliche, nützliche Ideen für die Hobbys, für die wir gestalten.",
+   hob_k="Entdecken", hob_h="Nach Hobby", guides_k="Blog", guides_h="Aus dem Blog", guides_p="Hobby-Tipps und ehrliche Geschenkideen für die Hobbys, für die wir gestalten.", cat_gifts="Geschenke", cat_hobbies="Hobbys", other_lang="In anderen Sprachen", blog_title="Blog: Hobby-Tipps und Geschenkideen", blog_desc="Hobby-Tipps und ehrliche Geschenkideen: Sauna, Darts, Garten, Airsoft, Rente und Abi.", all_posts="Alle Beiträge", more_posts="Mehr aus dem Blog",
    pin_h="Neue Motive gibt es zuerst auf Pinterest", pin_p="Folge uns für neue Hobbys, saisonale Motive und die Fotos hinter jedem Design.", pin_b="Auf Pinterest folgen",
    more_gifts="Mehr Geschenkideen", indays="Noch {d} Tage",
    s_val=("14. Feb 2027", "Anti-Valentinstag", "Für alle, die Amor verfehlt hat."), s_grad=("Frühjahr 2027", "Abi 2027", "Die letzte Schulglocke kommt."),
@@ -79,7 +79,7 @@ T = {
    soon_long="Questa grafica è in pubblicazione su {m}. Il link apparirà qui appena sarà online.",
    note="Venduto e spedito da Amazon. Taglie, colori e prezzi sono sulla pagina del prodotto.",
    abroad="Questa grafica è in vendita su {m}. Amazon spedisce molti articoli all'estero: controlla la consegna al checkout.",
-   nav_gifts="Trova regali", nav_designs="Grafiche", nav_guides="Guide", nav_about="Chi siamo",
+   nav_gifts="Trova regali", nav_designs="Grafiche", nav_guides="Blog", nav_about="Chi siamo",
    hero_h1="Indossa il tuo hobby. <em>Strappa una risata.</em>",
    hero_p="Magliette e felpe originali e divertenti per le serate di freccette, il softair del weekend, l'orto, la sauna, la pesca sul ghiaccio, l'ultima campanella e il primo giorno di pensione.",
    cta_gift="Trova un regalo", cta_all="Tutte le grafiche", sticker="10 grafiche<br>4 paesi",
@@ -87,7 +87,7 @@ T = {
    occasion_h="Oppure scegli l'occasione", design1="grafica", designs="grafiche",
    season_k="In arrivo", season_h="Di stagione", season_p="Ordina con un paio di settimane di anticipo. Amazon stampa ogni pezzo su richiesta.",
    coll_k="La collezione", coll_h="Tutte le grafiche", coll_p="Passa sopra (o tocca) una foto per vedere la grafica.",
-   hob_k="Esplora", hob_h="Per hobby", guides_k="Guide", guides_h="Guide ai regali", guides_p="Idee oneste e utili per gli hobby che disegniamo.",
+   hob_k="Esplora", hob_h="Per hobby", guides_k="Blog", guides_h="Dal blog", guides_p="Consigli sugli hobby e idee regalo oneste per gli hobby che disegniamo.", cat_gifts="Regali", cat_hobbies="Hobby", other_lang="In altre lingue", blog_title="Blog: consigli sugli hobby e idee regalo", blog_desc="Consigli sugli hobby e idee regalo: softair, freccette, orto, sauna, pensione e maturità.", all_posts="Tutti gli articoli", more_posts="Altro dal blog",
    pin_h="Le nuove grafiche arrivano prima su Pinterest", pin_p="Seguici per nuovi hobby, uscite stagionali e le foto dietro ogni grafica.", pin_b="Seguici su Pinterest",
    more_gifts="Altre idee regalo", indays="Tra {d} giorni",
    s_val=("14 feb 2027", "Anti San Valentino", "Per tutti quelli che Cupido ha mancato."), s_grad=("Primavera 2027", "Maturità 2027", "Sta per suonare l'ultima campanella."),
@@ -260,7 +260,7 @@ def page(key, lang, path, title, desc, body, og_img=None, og_type="website", ext
 <div class="langbar" id="langbar"><div class="wrap"><span id="langmsg"></span><a id="langgo" href="#"></a><button type="button" id="langx" aria-label="Close">&times;</button></div></div>
 <header class="top"><div class="wrap">
 <a class="logo" href="{lp}"><img src="{r}img/brand/logo-192.png" alt="" width="36" height="36">{e(BRAND)}</a>
-<nav class="main" aria-label="Main"><a href="{lp}#gifts">{t['nav_gifts']}</a><a href="{lp}#designs">{t['nav_designs']}</a><a href="{lp}#guides">{t['nav_guides']}</a><a href="{lp}about/">{t['nav_about']}</a>@@SWITCH@@</nav>
+<nav class="main" aria-label="Main"><a href="{lp}#gifts">{t['nav_gifts']}</a><a href="{lp}#designs">{t['nav_designs']}</a><a href="{lp}blog/">{t['nav_guides']}</a><a href="{lp}about/">{t['nav_about']}</a>@@SWITCH@@</nav>
 </div></header>
 """
     ds, ns, gs = localize(lang)
@@ -339,6 +339,8 @@ def build_lang(lang):
     in_gift = lambda g: [d for d in ds if g["slug"] in d.get("tags", [])]
     niche_ds = lambda s: [d for d in ds if d["niche"] == s]
     lp_guides = [g for g in guides]
+    def gcard(g):
+        return f'<a class="gcard" href="{{R}}{PREFIX[lbase(g["lang"])]}blog/{g["slug"]}/" lang="{g["lang"]}"><img src="{{R}}img/{dimg[g["cover"]]["slug"]}/1-sm.webp" alt="" width="110" height="140" loading="lazy"><span><span class="eyebrow">{e(t["cat_" + g.get("cat", "gifts")])}<span class="gl">{lbase(g["lang"]).upper()}</span></span><h3>{e(g["title"])}</h3></span></a>'
 
     # ---------- home
     words = ["DARTS", "AIRSOFT", "ALLOTMENT", "SAUNA", "ICE FISHING", "ABI 2027", "RENTE 2027", "MOCK TRIAL", "CUPID MISSED"]
@@ -355,7 +357,7 @@ def build_lang(lang):
                ("retirement", "rentner-2027", t["s_ret"], None), ("winter", "ice-fishing", t["s_win"], None)]
     sea = "".join(f"""<a class="season" href="{{L}}gifts/{g}/"><img src="{{R}}img/{dimg[img]['slug']}/1-sm.webp" alt="" width="480" height="720" loading="lazy"><div><span class="pill"{f' data-date="{dt}"' if dt else ''}>{e(s[0])}</span><h3>{e(s[1])}</h3><p>{e(s[2])}</p></div></a>""" for g, img, s, dt in seasons)
     hob = "".join(f'<a class="hobby" href="{{L}}niches/{n["slug"]}/"><img src="{{R}}img/{niche_ds(n["slug"])[0]["slug"]}/1-sm.webp" alt="" width="480" height="720" loading="lazy"><span>{e(n["name"])}</span></a>' for n in ns)
-    gds = "".join(f'<a class="gcard" href="{{R}}{PREFIX[lbase(g["lang"])]}guides/{g["slug"]}/" lang="{g["lang"]}"><img src="{{R}}img/{dimg[g["cover"]]["slug"]}/1-sm.webp" alt="" width="110" height="140" loading="lazy"><span><span class="eyebrow">{e(g["kicker"])}<span class="gl">{lbase(g["lang"]).upper()}</span></span><h3>{e(g["title"])}</h3></span></a>' for g in sorted(lp_guides, key=lambda g: lbase(g["lang"]) != lang))
+    gds = "".join(gcard(g) for g in sorted(lp_guides, key=lambda g: lbase(g["lang"]) != lang)[:6])
     days = json.dumps(t["indays"])
     body = f"""<section class="hero"><div class="wrap">
 <div><span class="eyebrow">{e(BRAND)}</span>
@@ -386,6 +388,7 @@ def build_lang(lang):
 <section class="band" id="guides"><div class="wrap">
 <div class="head"><div><span class="eyebrow">{e(t['guides_k'])}</span><h2>{e(t['guides_h'])}</h2></div><p>{e(t['guides_p'])}</p></div>
 <div class="guides">{gds}</div>
+<p style="margin-top:24px"><a class="btn dark" href="{{L}}blog/">{e(t['all_posts'])} &rarr;</a></p>
 </div></section>
 <section class="pinband"><h2>{e(t['pin_h'])}</h2><p>{e(t['pin_p'])}</p><a class="btn" href="{PIN}" rel="me noopener">{e(t['pin_b'])}</a></section>
 <script>document.querySelectorAll('[data-date]').forEach(function(el){{var d=Math.ceil((new Date(el.dataset.date)-new Date())/864e5);if(d>0&&d<120)el.textContent={days}.replace('{{d}}',d);}});</script>"""
@@ -440,7 +443,7 @@ def build_lang(lang):
         tl = [f'<li><a href="{{L}}gifts/{x}/">{e(gby[x]["label"])}</a></li>' for x in d.get("tags", []) if x in gby]
         tags = f'<ul class="tags"><li><b>{e(t["forr"])}:</b></li>{"".join(tl)}</ul>' if tl else ""
         gl = [g for g in guides if d["slug"] in g["designs"]]
-        guide_link = "".join(f'<p style="margin-top:18px"><a href="{{R}}{PREFIX[lbase(g["lang"])]}guides/{g["slug"]}/"><b>{e(t["read"])}:</b> {e(g["title"])}</a></p>' for g in gl)
+        guide_link = "".join(f'<p style="margin-top:18px"><a href="{{R}}{PREFIX[lbase(g["lang"])]}blog/{g["slug"]}/"><b>{e(t["read"])}:</b> {e(g["title"])}</a></p>' for g in gl)
         others = [x for x in ds if x["niche"] == d["niche"] and x is not d]
         if others:
             htitle, rest = t["more"].format(n=n["name"]), others
@@ -487,19 +490,32 @@ def build_lang(lang):
             elif k == "ul": parts.append("<ul>" + "".join(f"<li>{e(x)}</li>" for x in v) + "</ul>")
             elif k == "design": parts.append(inline_design(dby[v], lang))
         cover = dimg[g["cover"]]
-        body = f"""<div class="phead"><div class="wrap"><div class="crumbs"><a href="{{L}}">{e(t['home'])}</a> / <a href="{{L}}#guides">{e(t['guides_k'])}</a></div>
-<span class="eyebrow">{e(g['kicker'])}</span><h1>{e(g['title'])}</h1></div></div>
-<main><div class="wrap prose">{''.join(parts)}</div></main>"""
-        u = f"{HOME}guides/{g['slug']}/"
-        ld = [{"@context": "https://schema.org", "@type": "Article", "headline": g["title"], "inLanguage": g["lang"], "description": g["desc"],
+        body = f"""<div class="phead"><div class="wrap"><div class="crumbs"><a href="{{L}}">{e(t['home'])}</a> / <a href="{{L}}blog/">Blog</a></div>
+<span class="eyebrow">{e(g['kicker'])} &middot; {e(t['cat_' + g.get('cat', 'gifts')])}</span><h1>{e(g['title'])}</h1></div></div>
+<main><div class="wrap prose">{''.join(parts)}</div>
+<div class="wrap" style="margin-top:48px"><div class="head"><h2>{e(t['more_posts'])}</h2></div><div class="guides">{''.join(gcard(x) for x in sorted([x for x in guides if x is not g], key=lambda x: lbase(x['lang']) != lang)[:3])}</div></div></main>"""
+        u = f"{HOME}blog/{g['slug']}/"
+        ld = [{"@context": "https://schema.org", "@type": "BlogPosting", "headline": g["title"], "inLanguage": g["lang"], "description": g["desc"],
                "image": f"{BASE}/img/{cover['slug']}/1.jpg", "datePublished": g.get("date", TODAY),
                "author": {"@type": "Organization", "name": BRAND},
                "publisher": {"@type": "Organization", "name": BRAND, "logo": {"@type": "ImageObject", "url": BASE + "/img/brand/logo-512.png"}},
                "mainEntityOfPage": u},
               {"@context": "https://schema.org", **crumbs([(t["home"], HOME), (g["title"], u)])}]
-        page(f"guide:{g['slug']}", lang, f"{P}guides/{g['slug']}/index.html", g["title"], g["desc"], body,
+        page(f"guide:{g['slug']}", lang, f"{P}blog/{g['slug']}/index.html", g["title"], g["desc"], body,
              og_img=f"{BASE}/img/{cover['slug']}/1.jpg", og_type="article", html_lang=g["lang"],
              extra_head=f'<meta property="article:published_time" content="{g.get("date", TODAY)}">', jsonld=ld)
+
+    # ---------- blog index
+    def sec(title, posts):
+        return f'<h2 style="font-size:1.7rem;margin:36px 0 16px">{e(title)}</h2><div class="guides">{"".join(gcard(x) for x in posts)}</div>' if posts else ""
+    own = [x for x in guides if lbase(x["lang"]) == lang]
+    oth = [x for x in guides if lbase(x["lang"]) != lang]
+    body = f"""<div class="phead"><div class="wrap"><div class="crumbs"><a href="{{L}}">{e(t['home'])}</a> / Blog</div>
+<span class="eyebrow">Blog</span><h1>{e(t['blog_title'])}</h1><p>{e(t['guides_p'])}</p></div></div>
+<main><div class="wrap">{sec(t['cat_hobbies'], [x for x in own if x.get('cat') == 'hobbies'])}{sec(t['cat_gifts'], [x for x in own if x.get('cat') != 'hobbies'])}{sec(t['other_lang'], oth)}</div></main>"""
+    ld = [{"@context": "https://schema.org", "@type": "Blog", "name": f"{BRAND} Blog", "inLanguage": lang, "url": f"{HOME}blog/",
+           "blogPost": [{"@type": "BlogPosting", "headline": x["title"], "url": f"{BASE}/{PREFIX[lbase(x['lang'])]}blog/{x['slug']}/", "inLanguage": x["lang"]} for x in guides]}]
+    page("blog", lang, f"{P}blog/index.html", f"{t['blog_title']} | {BRAND}", t["blog_desc"], body, jsonld=ld)
 
     # ---------- about
     a = ABOUT[lang]

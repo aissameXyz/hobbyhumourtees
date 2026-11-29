@@ -83,7 +83,7 @@ section.band.alt{background:#fff}
 .hobby img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top}
 .hobby span{position:absolute;left:0;right:0;bottom:0;padding:40px 14px 14px;background:linear-gradient(180deg,transparent,rgba(31,13,29,.9));font-weight:900;font-size:1.1rem;line-height:1.15}
 /* guides */
-.guides{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px}
+.guides{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:22px}
 .gcard{display:grid;grid-template-columns:110px 1fr;gap:16px;align-items:center;background:var(--cream);border-radius:var(--r);padding:14px;text-decoration:none;color:inherit;border:1px solid var(--line);transition:transform .15s}
 .gcard:hover{transform:translateY(-3px)}
 .gcard img{width:110px;height:140px;object-fit:cover;object-position:top;border-radius:12px}

@@ -7,32 +7,117 @@
     "title": "Geschenke zum Ruhestand 2027: 8 Ideen, die wirklich ankommen",
     "desc": "Geschenkideen zum Ruhestand 2027 für Kollegen, Papa, Mama, Opa oder Oma: persönlich, mit Humor und ohne Staubfänger. Mit Tipps für die Abschiedsfeier.",
     "blocks": [
-      ["p", "Der letzte Arbeitstag ist ein großer Moment. Nach Jahrzehnten im Job beginnt eine Zeit ohne Wecker, ohne Meetings und ohne Montagmorgen. Ein gutes Abschiedsgeschenk sagt genau das: Wir freuen uns mit dir. Hier sind Ideen, die nicht im Schrank verschwinden."],
-      ["h2", "Was ein gutes Ruhestandsgeschenk ausmacht"],
-      ["ul", ["Es passt zu dem, was die Person jetzt endlich tun will: Garten, Reisen, Sport, Enkel.", "Es ist persönlich. Eine Erinnerung an die gemeinsame Zeit wiegt mehr als ein teures Gerät.", "Es darf lustig sein. Ruhestand ist ein Grund zum Feiern, kein Abschied für immer."]],
-      ["h2", "8 Ideen für den Ruhestand 2027"],
-      ["h3", "1. Ein Pullover mit Augenzwinkern"],
-      ["p", "Ein Shirt oder Pullover mit dem Jahrgang wird bei der Abschiedsfeier sofort angezogen und landet auf jedem Foto. Unser Rentner 2027 Motiv zeigt einen retro Liegestuhl unter der Sonne: mehr muss man über die Pläne nicht sagen."],
-      ["design", "rentner-2027"],
-      ["h3", "2. Ein Erinnerungsbuch der Kollegen"],
-      ["p", "Jede Kollegin und jeder Kollege schreibt eine Seite: eine Anekdote, ein Foto, ein guter Wunsch. Das kostet wenig und wird oft jahrelang aufgehoben."],
-      ["h3", "3. Ein Gutschein für das Lieblingshobby"],
-      ["p", "Ob Golfstunden, Kochkurs, Töpfern oder ein Tag in der Therme: Zeit ist jetzt da, ein Anlass hilft beim Anfangen."],
-      ["h3", "4. Ein Saunatag"],
-      ["p", "Für alle, die den Aufgussplan schon auswendig kennen: ein Tagesticket für die Therme, dazu ein passender Pullover für den Weg dorthin."],
-      ["design", "ich-komme-nur-zum-aufguss"],
-      ["h3", "5. Etwas für Garten und Balkon"],
-      ["p", "Hochbeet, gute Gartenschere, Saatgut-Set oder ein bequemer Liegestuhl. Wer bisher nur am Wochenende im Garten war, hat jetzt die ganze Woche."],
-      ["h3", "6. Ein gemeinsamer Ausflug"],
-      ["p", "Statt eines Geschenks ein Erlebnis mit dem Team: Schifffahrt, Weinprobe oder Wanderung. Der letzte Arbeitstag wird so zu einem Tag, an den sich alle erinnern."],
-      ["h3", "7. Ein Fotobuch der Berufsjahre"],
-      ["p", "Alte Fotos aus dem Archiv, vom ersten Firmenausweis bis zur letzten Weihnachtsfeier. Die Kollegen sammeln, die Familie freut sich."],
-      ["h3", "8. Ein Wochenplan für die Rente"],
-      ["p", "Ein augenzwinkernder Kalender: Montag Garten, Dienstag Garten, Mittwoch Enkel, Donnerstag Garten. Selbst gestaltet und gerahmt ist das ein lustiges Extra zum Hauptgeschenk."],
-      ["h2", "Tipps für die Abschiedsfeier"],
-      ["ul", ["Früh planen: Sammelgeschenke brauchen zwei bis drei Wochen.", "Größe vorher unauffällig herausfinden, wenn Kleidung dabei ist.", "Eine kurze Rede reicht: eine Anekdote, ein Dank, ein guter Wunsch."]]
+      [
+        "p",
+        "Der letzte Arbeitstag ist ein großer Moment. Nach Jahrzehnten im Job beginnt eine Zeit ohne Wecker, ohne Meetings und ohne Montagmorgen. Ein gutes Abschiedsgeschenk sagt genau das: Wir freuen uns mit dir. Hier sind Ideen, die nicht im Schrank verschwinden."
+      ],
+      [
+        "h2",
+        "Was ein gutes Ruhestandsgeschenk ausmacht"
+      ],
+      [
+        "ul",
+        [
+          "Es passt zu dem, was die Person jetzt endlich tun will: Garten, Reisen, Sport, Enkel.",
+          "Es ist persönlich. Eine Erinnerung an die gemeinsame Zeit wiegt mehr als ein teures Gerät.",
+          "Es darf lustig sein. Ruhestand ist ein Grund zum Feiern, kein Abschied für immer."
+        ]
+      ],
+      [
+        "h2",
+        "8 Ideen für den Ruhestand 2027"
+      ],
+      [
+        "h3",
+        "1. Ein Pullover mit Augenzwinkern"
+      ],
+      [
+        "p",
+        "Ein Shirt oder Pullover mit dem Jahrgang wird bei der Abschiedsfeier sofort angezogen und landet auf jedem Foto. Unser Rentner 2027 Motiv zeigt einen retro Liegestuhl unter der Sonne: mehr muss man über die Pläne nicht sagen."
+      ],
+      [
+        "design",
+        "rentner-2027"
+      ],
+      [
+        "h3",
+        "2. Ein Erinnerungsbuch der Kollegen"
+      ],
+      [
+        "p",
+        "Jede Kollegin und jeder Kollege schreibt eine Seite: eine Anekdote, ein Foto, ein guter Wunsch. Das kostet wenig und wird oft jahrelang aufgehoben."
+      ],
+      [
+        "h3",
+        "3. Ein Gutschein für das Lieblingshobby"
+      ],
+      [
+        "p",
+        "Ob Golfstunden, Kochkurs, Töpfern oder ein Tag in der Therme: Zeit ist jetzt da, ein Anlass hilft beim Anfangen."
+      ],
+      [
+        "h3",
+        "4. Ein Saunatag"
+      ],
+      [
+        "p",
+        "Für alle, die den Aufgussplan schon auswendig kennen: ein Tagesticket für die Therme, dazu ein passender Pullover für den Weg dorthin."
+      ],
+      [
+        "design",
+        "ich-komme-nur-zum-aufguss"
+      ],
+      [
+        "h3",
+        "5. Etwas für Garten und Balkon"
+      ],
+      [
+        "p",
+        "Hochbeet, gute Gartenschere, Saatgut-Set oder ein bequemer Liegestuhl. Wer bisher nur am Wochenende im Garten war, hat jetzt die ganze Woche."
+      ],
+      [
+        "h3",
+        "6. Ein gemeinsamer Ausflug"
+      ],
+      [
+        "p",
+        "Statt eines Geschenks ein Erlebnis mit dem Team: Schifffahrt, Weinprobe oder Wanderung. Der letzte Arbeitstag wird so zu einem Tag, an den sich alle erinnern."
+      ],
+      [
+        "h3",
+        "7. Ein Fotobuch der Berufsjahre"
+      ],
+      [
+        "p",
+        "Alte Fotos aus dem Archiv, vom ersten Firmenausweis bis zur letzten Weihnachtsfeier. Die Kollegen sammeln, die Familie freut sich."
+      ],
+      [
+        "h3",
+        "8. Ein Wochenplan für die Rente"
+      ],
+      [
+        "p",
+        "Ein augenzwinkernder Kalender: Montag Garten, Dienstag Garten, Mittwoch Enkel, Donnerstag Garten. Selbst gestaltet und gerahmt ist das ein lustiges Extra zum Hauptgeschenk."
+      ],
+      [
+        "h2",
+        "Tipps für die Abschiedsfeier"
+      ],
+      [
+        "ul",
+        [
+          "Früh planen: Sammelgeschenke brauchen zwei bis drei Wochen.",
+          "Größe vorher unauffällig herausfinden, wenn Kleidung dabei ist.",
+          "Eine kurze Rede reicht: eine Anekdote, ein Dank, ein guter Wunsch."
+        ]
+      ]
     ],
-    "designs": ["rentner-2027", "ich-komme-nur-zum-aufguss"]
+    "designs": [
+      "rentner-2027",
+      "ich-komme-nur-zum-aufguss"
+    ],
+    "cat": "gifts",
+    "date": "2026-11-29"
   },
   {
     "slug": "gifts-for-darts-players",
@@ -42,31 +127,108 @@
     "title": "Gifts for darts players: 8 ideas they'll actually use",
     "desc": "Gift ideas for darts players in the UK: practical kit for the oche, things for league night and a funny darts jumper for the winter season.",
     "blocks": [
-      ["p", "Darts players are easy to spot and surprisingly hard to buy for. Most already own their favourite set and won't swap it for anything. The trick is to buy around the darts: things that make practice, league night and the winter season better."],
-      ["h2", "For the oche at home"],
-      ["h3", "1. A dartboard surround"],
-      ["p", "It protects the wall from the darts that miss the board entirely. Every player has those, whatever they claim."],
-      ["h3", "2. A throw line mat"],
-      ["p", "A proper oche mat marks the regulation distance and saves the carpet. Ideal for a garage or spare room setup."],
-      ["h3", "3. Board lighting"],
-      ["p", "A ring light around the board removes shadows from the darts. It makes practice feel like a match night."],
-      ["h2", "For league night"],
-      ["h3", "4. A hard darts case"],
-      ["p", "Room for a set, spare flights and stems, and a tool for tightening points. Bent flights in a coat pocket are a classic league problem."],
-      ["h3", "5. Spare flights and shafts"],
-      ["p", "They wear out quickly and every player likes a stash. If you don't know their shape, ask their teammates, not them, to keep the surprise."],
-      ["h3", "6. A jumper for the winter season"],
-      ["p", "The big darts season runs through the cold months, so a sweatshirt beats a T-shirt. Ours has a retro dartboard, three darts in the treble twenty and one honest line."],
-      ["design", "im-only-here-for-the-180s"],
-      ["h2", "Experiences"],
-      ["h3", "7. Tickets to a live darts night"],
-      ["p", "Exhibition nights and tournaments tour the UK all year. Fancy dress is optional but common."],
-      ["h3", "8. A coaching session"],
-      ["p", "Many clubs and pubs run sessions with experienced county players. A great gift for someone who wants to move up a division."],
-      ["h2", "Quick tips"],
-      ["ul", ["Never buy a new set of darts unless you know their exact weight and grip.", "Check sizes before buying clothes: darts players often like a looser fit for throwing.", "Order before December if the gift is for the winter season."]]
+      [
+        "p",
+        "Darts players are easy to spot and surprisingly hard to buy for. Most already own their favourite set and won't swap it for anything. The trick is to buy around the darts: things that make practice, league night and the winter season better."
+      ],
+      [
+        "h2",
+        "For the oche at home"
+      ],
+      [
+        "h3",
+        "1. A dartboard surround"
+      ],
+      [
+        "p",
+        "It protects the wall from the darts that miss the board entirely. Every player has those, whatever they claim."
+      ],
+      [
+        "h3",
+        "2. A throw line mat"
+      ],
+      [
+        "p",
+        "A proper oche mat marks the regulation distance and saves the carpet. Ideal for a garage or spare room setup."
+      ],
+      [
+        "h3",
+        "3. Board lighting"
+      ],
+      [
+        "p",
+        "A ring light around the board removes shadows from the darts. It makes practice feel like a match night."
+      ],
+      [
+        "h2",
+        "For league night"
+      ],
+      [
+        "h3",
+        "4. A hard darts case"
+      ],
+      [
+        "p",
+        "Room for a set, spare flights and stems, and a tool for tightening points. Bent flights in a coat pocket are a classic league problem."
+      ],
+      [
+        "h3",
+        "5. Spare flights and shafts"
+      ],
+      [
+        "p",
+        "They wear out quickly and every player likes a stash. If you don't know their shape, ask their teammates, not them, to keep the surprise."
+      ],
+      [
+        "h3",
+        "6. A jumper for the winter season"
+      ],
+      [
+        "p",
+        "The big darts season runs through the cold months, so a sweatshirt beats a T-shirt. Ours has a retro dartboard, three darts in the treble twenty and one honest line."
+      ],
+      [
+        "design",
+        "im-only-here-for-the-180s"
+      ],
+      [
+        "h2",
+        "Experiences"
+      ],
+      [
+        "h3",
+        "7. Tickets to a live darts night"
+      ],
+      [
+        "p",
+        "Exhibition nights and tournaments tour the UK all year. Fancy dress is optional but common."
+      ],
+      [
+        "h3",
+        "8. A coaching session"
+      ],
+      [
+        "p",
+        "Many clubs and pubs run sessions with experienced county players. A great gift for someone who wants to move up a division."
+      ],
+      [
+        "h2",
+        "Quick tips"
+      ],
+      [
+        "ul",
+        [
+          "Never buy a new set of darts unless you know their exact weight and grip.",
+          "Check sizes before buying clothes: darts players often like a looser fit for throwing.",
+          "Order before December if the gift is for the winter season."
+        ]
+      ]
     ],
-    "designs": ["im-only-here-for-the-180s"]
+    "designs": [
+      "im-only-here-for-the-180s"
+    ],
+    "cat": "gifts",
+    "date": "2026-11-29"
   },
   {
     "slug": "abi-2027-shirt-ideen",
@@ -76,25 +238,319 @@
     "title": "Abi 2027 Shirts: Ideen und Tipps für den Abschlussjahrgang",
     "desc": "Abi 2027 Shirts für die ganze Stufe: wann ihr bestellen solltet, welches Motiv auf Fotos wirkt und wie Mottowoche, Abistreich und Abiball zusammenpassen.",
     "blocks": [
-      ["p", "Das Abi-Shirt ist das Kleidungsstück, das man auch nach zehn Jahren nicht wegwirft. Es ist auf jedem Stufenfoto, beim Abistreich und oft noch beim Abiball dabei. Hier ist, worauf ihr achten solltet, damit eure Shirts 2027 sitzen und gut aussehen."],
-      ["h2", "Der Zeitplan für 2027"],
-      ["ul", ["Januar bis Februar: Motiv aussuchen und abstimmen.", "Spätestens 6 Wochen vor der Mottowoche bestellen, damit alle Größen rechtzeitig da sind.", "Frühjahr: Mottowoche, letzter Schultag und Abistreich.", "Sommer: Abiball und Zeugnisvergabe."]],
-      ["h2", "Was ein gutes Abi-Shirt ausmacht"],
-      ["h3", "Lesbar aus der Entfernung"],
-      ["p", "Auf dem Stufenfoto steht ihr in drei Reihen. Große Buchstaben und starke Farben wirken, feine Details gehen unter."],
-      ["h3", "Eine gemeinsame Farbe"],
-      ["p", "Eine Shirtfarbe für alle macht das Foto ruhig. Helle Farben wie Hellblau oder Weiß sehen draußen gut aus, dunkle verzeihen Flecken beim Abistreich."],
-      ["h3", "Ein Motiv statt vieler Namen"],
-      ["p", "Namenslisten auf dem Rücken brauchen viel Abstimmung. Ein klares Motiv mit Jahrgang ist schneller bestellt und jeder kann es einzeln kaufen."],
-      ["design", "abi-2027"],
-      ["h2", "Ideen für das Motiv"],
-      ["ul", ["Die letzte Schulglocke, wie in unserem Abi 2027 Motiv.", "Ein Wortspiel mit eurem Abi-Motto.", "Ein Symbol eurer Schule, ohne Logo oder Wappen, damit es keine Rechteprobleme gibt.", "Die Jahreszahl groß und schlicht."]],
-      ["h2", "Häufige Fragen"],
-      ["h3", "Welche Größe sollen wir bestellen?"],
-      ["p", "Shirts fallen je nach Schnitt unterschiedlich aus. Schaut in die Größentabelle auf der Produktseite und messt ein Shirt, das gut passt."],
-      ["h3", "Können Eltern auch eins tragen?"],
-      ["p", "Klar. Stolze Eltern und Geschwister tragen das Motiv gern zur Zeugnisvergabe."]
+      [
+        "p",
+        "Das Abi-Shirt ist das Kleidungsstück, das man auch nach zehn Jahren nicht wegwirft. Es ist auf jedem Stufenfoto, beim Abistreich und oft noch beim Abiball dabei. Hier ist, worauf ihr achten solltet, damit eure Shirts 2027 sitzen und gut aussehen."
+      ],
+      [
+        "h2",
+        "Der Zeitplan für 2027"
+      ],
+      [
+        "ul",
+        [
+          "Januar bis Februar: Motiv aussuchen und abstimmen.",
+          "Spätestens 6 Wochen vor der Mottowoche bestellen, damit alle Größen rechtzeitig da sind.",
+          "Frühjahr: Mottowoche, letzter Schultag und Abistreich.",
+          "Sommer: Abiball und Zeugnisvergabe."
+        ]
+      ],
+      [
+        "h2",
+        "Was ein gutes Abi-Shirt ausmacht"
+      ],
+      [
+        "h3",
+        "Lesbar aus der Entfernung"
+      ],
+      [
+        "p",
+        "Auf dem Stufenfoto steht ihr in drei Reihen. Große Buchstaben und starke Farben wirken, feine Details gehen unter."
+      ],
+      [
+        "h3",
+        "Eine gemeinsame Farbe"
+      ],
+      [
+        "p",
+        "Eine Shirtfarbe für alle macht das Foto ruhig. Helle Farben wie Hellblau oder Weiß sehen draußen gut aus, dunkle verzeihen Flecken beim Abistreich."
+      ],
+      [
+        "h3",
+        "Ein Motiv statt vieler Namen"
+      ],
+      [
+        "p",
+        "Namenslisten auf dem Rücken brauchen viel Abstimmung. Ein klares Motiv mit Jahrgang ist schneller bestellt und jeder kann es einzeln kaufen."
+      ],
+      [
+        "design",
+        "abi-2027"
+      ],
+      [
+        "h2",
+        "Ideen für das Motiv"
+      ],
+      [
+        "ul",
+        [
+          "Die letzte Schulglocke, wie in unserem Abi 2027 Motiv.",
+          "Ein Wortspiel mit eurem Abi-Motto.",
+          "Ein Symbol eurer Schule, ohne Logo oder Wappen, damit es keine Rechteprobleme gibt.",
+          "Die Jahreszahl groß und schlicht."
+        ]
+      ],
+      [
+        "h2",
+        "Häufige Fragen"
+      ],
+      [
+        "h3",
+        "Welche Größe sollen wir bestellen?"
+      ],
+      [
+        "p",
+        "Shirts fallen je nach Schnitt unterschiedlich aus. Schaut in die Größentabelle auf der Produktseite und messt ein Shirt, das gut passt."
+      ],
+      [
+        "h3",
+        "Können Eltern auch eins tragen?"
+      ],
+      [
+        "p",
+        "Klar. Stolze Eltern und Geschwister tragen das Motiv gern zur Zeugnisvergabe."
+      ]
     ],
-    "designs": ["abi-2027"]
+    "designs": [
+      "abi-2027"
+    ],
+    "cat": "gifts",
+    "date": "2026-11-29"
+  },
+  {
+    "slug": "aufguss-erklaert-sauna-knigge",
+    "lang": "de",
+    "cat": "hobbies",
+    "date": "2026-11-29",
+    "cover": "sauna-aufguss",
+    "kicker": "Sauna",
+    "title": "Aufguss erklärt: Sauna-Knigge für Einsteiger",
+    "desc": "Was beim Sauna-Aufguss passiert, wie lange er dauert und welche Regeln gelten: Handtuch, Ruhe, Abkühlen. Der Sauna-Knigge für Einsteiger.",
+    "designs": [
+      "ich-komme-nur-zum-aufguss"
+    ],
+    "blocks": [
+      [
+        "p",
+        "Der Aufguss ist für viele der Höhepunkt jedes Saunabesuchs. Wer zum ersten Mal dabei ist, fragt sich: Wann darf ich rein, wo setze ich mich hin, und was macht der Saunameister mit dem Handtuch? Hier ist das Wichtigste in Kürze."
+      ],
+      [
+        "h2",
+        "Was beim Aufguss passiert"
+      ],
+      [
+        "p",
+        "Der Saunameister gießt Wasser, oft mit ätherischen Ölen, auf die heißen Steine. Der Dampf erhöht die gefühlte Hitze deutlich. Danach verteilt er die heiße Luft mit einem Handtuch oder Fächer, meist in mehreren Runden. Ein Aufguss dauert in der Regel zehn bis fünfzehn Minuten."
+      ],
+      [
+        "h2",
+        "Die wichtigsten Regeln"
+      ],
+      [
+        "ul",
+        [
+          "Vorher duschen und gut abtrocknen: Trockene Haut schwitzt schneller.",
+          "Pünktlich sein. Kurz vor Beginn wird die Tür geschlossen, danach kommt niemand mehr hinein.",
+          "Komplett auf dem Handtuch sitzen oder liegen, auch mit den Füßen. Kein Schweiß aufs Holz.",
+          "Ruhe während des Aufgusses. Gespräche stören, und viele kommen genau für die Stille.",
+          "Wer es nicht mehr aushält, darf jederzeit gehen. Ein kurzes Nicken zum Saunameister reicht."
+        ]
+      ],
+      [
+        "h2",
+        "Oben oder unten sitzen?"
+      ],
+      [
+        "p",
+        "Oben ist es am heißesten. Als Einsteiger setzt du dich besser auf die mittlere oder untere Bank. Beim nächsten Aufguss kannst du eine Stufe höher gehen."
+      ],
+      [
+        "h2",
+        "Danach: abkühlen und ruhen"
+      ],
+      [
+        "p",
+        "Nach dem Aufguss erst an die frische Luft, dann kalt abduschen oder ins Tauchbecken. Anschließend mindestens so lange ruhen, wie du in der Sauna warst, und viel Wasser trinken. Die meisten machen zwei oder drei Gänge pro Besuch."
+      ],
+      [
+        "h2",
+        "Wann du lieber verzichtest"
+      ],
+      [
+        "p",
+        "Bei Fieber, Erkältung, Kreislaufproblemen oder nach Alkohol gehört man nicht in die Sauna. Wer gesundheitliche Fragen hat, spricht vorher mit seinem Arzt."
+      ],
+      [
+        "design",
+        "ich-komme-nur-zum-aufguss"
+      ],
+      [
+        "p",
+        "Und wer den Aufgussplan schon auswendig kennt, darf das auch zeigen."
+      ]
+    ]
+  },
+  {
+    "slug": "softair-per-principianti-attrezzatura",
+    "lang": "it",
+    "cat": "hobbies",
+    "date": "2026-11-29",
+    "cover": "airsoft-weekend",
+    "kicker": "Softair",
+    "title": "Softair per principianti: cosa serve per la prima partita",
+    "desc": "Vuoi iniziare a giocare a softair? Protezioni, abbigliamento e cosa portare al campo per la prima partita, più qualche consiglio per scegliere l'associazione giusta.",
+    "designs": [
+      "my-weekend-plan-airsoft",
+      "airsoft-papa"
+    ],
+    "blocks": [
+      [
+        "p",
+        "Il softair è un gioco di squadra all'aperto basato su strategia, movimento e lealtà. Per la prima partita non serve comprare tutto: molti campi e associazioni noleggiano l'attrezzatura. Ecco cosa conta davvero all'inizio."
+      ],
+      [
+        "h2",
+        "1. Le protezioni: non si gioca senza"
+      ],
+      [
+        "ul",
+        [
+          "Occhiali o maschera certificati che coprono bene gli occhi: è la regola numero uno di ogni campo.",
+          "Protezione per il viso o almeno per denti e bocca, molto consigliata.",
+          "Guanti leggeri per proteggere le mani."
+        ]
+      ],
+      [
+        "h2",
+        "2. Abbigliamento comodo"
+      ],
+      [
+        "p",
+        "Pantaloni resistenti, maniche lunghe e strati da togliere e rimettere. In inverno fa freddo durante le pause, in estate si suda molto. Colori scuri o mimetici aiutano, ma per la prima volta vanno bene anche vestiti da escursione."
+      ],
+      [
+        "h2",
+        "3. Scarpe adatte"
+      ],
+      [
+        "p",
+        "Scarpe da trekking o anfibi con caviglia alta e buona suola. I campi sono spesso nel bosco, con fango, radici e pendenze."
+      ],
+      [
+        "h2",
+        "4. Cosa mettere nello zaino"
+      ],
+      [
+        "ul",
+        [
+          "Acqua e qualcosa da mangiare per la pausa.",
+          "Un cambio di vestiti e un sacchetto per gli scarponi infangati.",
+          "Un thermos di caffè caldo nei mesi freddi.",
+          "Un documento: molte associazioni lo chiedono per il tesseramento."
+        ]
+      ],
+      [
+        "h2",
+        "5. Scegliere il campo giusto"
+      ],
+      [
+        "p",
+        "Cerca un'associazione che organizzi giornate per principianti. Leggi il regolamento del campo prima di andare, chiedi cosa si può noleggiare e informati sulle regole per il trasporto e l'uso delle repliche. Il gioco si basa sulla lealtà: chi viene colpito lo dichiara."
+      ],
+      [
+        "h2",
+        "E dopo la partita?"
+      ],
+      [
+        "p",
+        "Per molte squadre il vero rito è la pizza tutti insieme. È lì che si raccontano le azioni migliori e si organizza il weekend successivo."
+      ],
+      [
+        "design",
+        "my-weekend-plan-airsoft"
+      ]
+    ]
+  },
+  {
+    "slug": "allotment-jobs-winter",
+    "lang": "en-GB",
+    "cat": "hobbies",
+    "date": "2026-11-29",
+    "cover": "allotment",
+    "kicker": "Allotment",
+    "title": "Allotment jobs for winter: a December to February checklist",
+    "desc": "What to do on your allotment in December, January and February: harvesting, winter pruning, planning, chitting potatoes and getting beds ready for spring.",
+    "designs": [
+      "my-allotment-is-where-im-happiest"
+    ],
+    "blocks": [
+      [
+        "p",
+        "Winter is the quiet season on the plot, but it is also when next year's harvest is won. A few hours a month now saves weekends of catching up in spring. Here is a simple checklist."
+      ],
+      [
+        "h2",
+        "December"
+      ],
+      [
+        "ul",
+        [
+          "Harvest leeks, parsnips, Brussels sprouts, kale and winter cabbages as you need them. Parsnips taste sweeter after a frost.",
+          "Clear finished crops and add healthy plant material to the compost.",
+          "Spread compost or well-rotted manure on empty beds and let the worms work it in.",
+          "Clean, sharpen and oil tools before storing them.",
+          "Check netting over brassicas after storms: pigeons get hungry in winter."
+        ]
+      ],
+      [
+        "h2",
+        "January"
+      ],
+      [
+        "ul",
+        [
+          "Plan next year's crop rotation and sketch the plot. Note what did well and what didn't.",
+          "Order seeds and seed potatoes before favourite varieties sell out.",
+          "Winter-prune apple and pear trees while they are dormant, on a dry day without frost.",
+          "Check stored onions, squash and potatoes, and remove anything going soft."
+        ]
+      ],
+      [
+        "h2",
+        "February"
+      ],
+      [
+        "ul",
+        [
+          "Chit seed potatoes in a cool, light spot, eyes facing up.",
+          "Cover a couple of beds with fleece or sheeting to warm the soil for early sowings.",
+          "Sow broad beans and early peas in modules under cover.",
+          "Force rhubarb by covering a crown with a bucket or forcing pot.",
+          "Repair paths, raised beds and the shed roof before the busy season."
+        ]
+      ],
+      [
+        "h2",
+        "Don't forget the kettle"
+      ],
+      [
+        "p",
+        "Winter work goes better in short bursts. Do one job, have a cup of tea on the bench, do another. The plot will still be there tomorrow."
+      ],
+      [
+        "design",
+        "my-allotment-is-where-im-happiest"
+      ]
+    ]
   }
 ]
