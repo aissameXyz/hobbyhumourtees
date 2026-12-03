@@ -1,0 +1,183 @@
+{
+ "_doc": "Topic hub data per hobby (niche). 'wiki' = English Wikipedia page of the hobby entity, used as schema.org sameAs. 'faq' = real questions shown on the hobby page and marked up as FAQPage. Keep answers true: no invented reviews, ratings, prices or sizes.",
+ "darts": {
+  "wiki": "https://en.wikipedia.org/wiki/Darts",
+  "faq": {
+   "en": [
+    ["What is a good gift for a darts player who already has darts?", "Something they will wear on league night. A funny darts jumper is cheap, fits every player whatever their average, and gets a laugh at the oche. Our guide to gifts for darts players lists more ideas, from new flights to a surround for the board."],
+    ["Where can I buy the I'm Only Here For The 180s jumper?", "It is a sweatshirt sold and shipped by Amazon on Amazon.co.uk. Click through from the design page, then pick the size and colour there."],
+    ["Is a darts jumper warm enough for winter league nights?", "Yes. That is why it is a sweatshirt rather than a T-shirt: darts season runs through the winter, and pub back rooms are not always heated."]
+   ],
+   "de": [
+    ["Was schenkt man einem Dartsspieler, der schon Darts hat?", "Etwas, das er am Ligaabend trägt. Ein lustiger Darts Pullover passt zu jedem Spieler, egal wie hoch der Average ist, und sorgt am Oche für Lacher."],
+    ["Wo gibt es den Pullover I'm Only Here For The 180s?", "Er wird auf Amazon.co.uk verkauft und von Amazon versendet. Amazon liefert viele Artikel auch nach Deutschland: Prüfe die Lieferung an der Kasse."],
+    ["Warum ein Pullover und kein T-Shirt?", "Die Darts-Saison ist Wintersaison. Ein Sweatshirt hält am Ligaabend in der Kneipe warm."]
+   ],
+   "it": [
+    ["Cosa regalare a chi gioca a freccette e ha già le sue freccette?", "Qualcosa da indossare la sera del campionato. Una felpa divertente sulle freccette va bene per ogni giocatore e strappa una risata davanti al bersaglio."],
+    ["Dove si compra la felpa I'm Only Here For The 180s?", "È venduta e spedita da Amazon su Amazon.co.uk. Amazon spedisce molti articoli anche in Italia: controlla la consegna al checkout."],
+    ["Perché una felpa e non una maglietta?", "La stagione delle freccette è in inverno. Una felpa tiene caldo nelle serate al pub."]
+   ]
+  }
+ },
+ "airsoft": {
+  "wiki": "https://en.wikipedia.org/wiki/Airsoft",
+  "faq": {
+   "en": [
+    ["Are there weapons printed on your airsoft shirts?", "No. Our airsoft designs are about everything around the game: muddy boots, coffee between rounds and pizza with the team. They are fine to wear off the field too."],
+    ["Which airsoft shirts do you have and where are they sold?", "My Weekend Plan: Airsoft. Mud. Pizza. Repeat. is a T-shirt on Amazon.it, and Airsoft Papa is a T-shirt on Amazon.de. Both are sold and shipped by Amazon."],
+    ["Is an airsoft shirt a good Father's Day gift?", "Yes, for a dad who spends his Sundays at the field. Airsoft Papa was made for exactly that. Germany celebrates Father's Day on 6 May 2027, the UK and US on 20 June 2027."]
+   ],
+   "de": [
+    ["Sind auf euren Airsoft Shirts Waffen abgebildet?", "Nein. Unsere Airsoft Motive drehen sich um alles rund ums Spiel: Matsch an den Stiefeln, Kaffee zwischen den Runden und Pizza mit dem Team. Man kann sie auch abseits des Spielfelds tragen."],
+    ["Welche Airsoft Shirts gibt es und wo?", "Airsoft Papa ist ein T-Shirt auf Amazon.de, My Weekend Plan: Airsoft. Mud. Pizza. Repeat. ein T-Shirt auf Amazon.it. Beide werden von Amazon verkauft und versendet."],
+    ["Ist ein Airsoft Shirt ein gutes Geschenk zum Vatertag?", "Ja, für jeden Papa, der seine Sonntage auf dem Spielfeld verbringt. Vatertag ist 2027 am 6. Mai: Bestelle ein, zwei Wochen vorher."]
+   ],
+   "it": [
+    ["Sulle vostre magliette softair ci sono armi?", "No. Le nostre grafiche raccontano tutto quello che c'è intorno al gioco: fango sugli scarponi, caffè tra un round e l'altro e pizza con la squadra. Si possono indossare anche fuori dal campo."],
+    ["Quali magliette softair avete e dove si comprano?", "My Weekend Plan: Airsoft. Mud. Pizza. Repeat. è una maglietta su Amazon.it, Airsoft Papa una maglietta su Amazon.de. Entrambe sono vendute e spedite da Amazon."],
+    ["È un buon regalo per la festa del papà?", "Sì, per un papà che passa la domenica al campo. In Italia la festa del papà è il 19 marzo: ordina con un paio di settimane di anticipo."]
+   ]
+  }
+ },
+ "gardening": {
+  "wiki": "https://en.wikipedia.org/wiki/Allotment_(gardening)",
+  "faq": {
+   "en": [
+    ["What do you buy someone who has an allotment?", "Practical things they will use on the plot, like good gloves, a kneeler, seeds or a flask, and something fun they will wear to it. Our allotment gift guide goes through ideas at every budget."],
+    ["Where can I buy the My Allotment Is Where I'm Happiest jumper?", "It is a sweatshirt sold and shipped by Amazon on Amazon.co.uk. Choose the size and colour on the Amazon page."],
+    ["Is it warm enough for winter on the plot?", "It is a sweatshirt, made for cold mornings digging and turning the compost. Layer it over a long-sleeve top in deep winter."]
+   ],
+   "de": [
+    ["Was schenkt man jemandem mit Schrebergarten?", "Etwas Praktisches für die Parzelle, etwa gute Handschuhe, Saatgut oder eine Thermoskanne, und etwas Lustiges zum Anziehen für die Gartenarbeit."],
+    ["Wo gibt es den Pullover My Allotment Is Where I'm Happiest?", "Er wird auf Amazon.co.uk verkauft und von Amazon versendet. Amazon liefert viele Artikel auch nach Deutschland: Prüfe die Lieferung an der Kasse."],
+    ["Was ist ein Allotment?", "So heißt in Großbritannien eine gepachtete Gartenparzelle, ähnlich wie ein Kleingarten oder Schrebergarten in Deutschland."]
+   ],
+   "it": [
+    ["Cosa regalare a chi ha un orto?", "Qualcosa di pratico da usare nell'orto, come guanti buoni, semi o un thermos, e qualcosa di divertente da indossare mentre lavora la terra."],
+    ["Dove si compra la felpa My Allotment Is Where I'm Happiest?", "È venduta e spedita da Amazon su Amazon.co.uk. Amazon spedisce molti articoli anche in Italia: controlla la consegna al checkout."],
+    ["Cos'è un allotment?", "Nel Regno Unito è un appezzamento di terra in affitto per coltivare ortaggi, simile a un orto urbano o comunale in Italia."]
+   ]
+  }
+ },
+ "ice-fishing": {
+  "wiki": "https://en.wikipedia.org/wiki/Ice_fishing",
+  "faq": {
+   "en": [
+    ["What is a good gift for an ice fisherman?", "Warm layers, a sharp auger blade, tip-ups, a good flask, or a sweatshirt he will actually wear in the shanty. Our ice fishing gift guide has more ideas for every budget."],
+    ["Where can I buy the I'd Rather Be Ice Fishing sweatshirt?", "It is sold and shipped by Amazon on Amazon.com. Choose the size and colour on the Amazon page."],
+    ["What is a tip-up?", "A simple rig set over a hole in the ice. When a fish takes the bait, a flag springs up, and someone runs across the ice. That flag is the one on our design."]
+   ],
+   "de": [
+    ["Was schenkt man einem Eisangler?", "Warme Kleidung, Tip-ups, eine gute Thermoskanne oder ein Sweatshirt, das er in der Eisangel-Hütte auch wirklich trägt."],
+    ["Wo gibt es das Sweatshirt I'd Rather Be Ice Fishing?", "Es wird auf Amazon.com verkauft und von Amazon versendet. Prüfe an der Kasse, ob es in dein Land geliefert wird."],
+    ["Was ist ein Tip-up?", "Eine einfache Angelvorrichtung über dem Eisloch. Beißt ein Fisch, schnellt eine Fahne nach oben. Genau diese Fahne zeigt unser Motiv."]
+   ],
+   "it": [
+    ["Cosa regalare a chi pesca sul ghiaccio?", "Abbigliamento caldo, tip-up, un buon thermos o una felpa da indossare davvero nel capanno sul lago ghiacciato."],
+    ["Dove si compra la felpa I'd Rather Be Ice Fishing?", "È venduta e spedita da Amazon su Amazon.com. Controlla al checkout se viene spedita nel tuo paese."],
+    ["Cos'è un tip-up?", "Un semplice attrezzo piazzato sopra il buco nel ghiaccio. Quando un pesce abbocca, scatta una bandierina. È proprio quella della nostra grafica."]
+   ]
+  }
+ },
+ "sauna": {
+  "wiki": "https://en.wikipedia.org/wiki/Sauna",
+  "faq": {
+   "en": [
+    ["What is an Aufguss?", "The German sauna ritual where a sauna master pours water, often with essential oils, onto the hot stones and fans the steam through the room with a towel. Regulars plan their evening around the Aufguss schedule."],
+    ["Where can I buy the Ich komme nur zum Aufguss sweatshirt?", "It is sold and shipped by Amazon on Amazon.de. Amazon ships many items abroad: check delivery to your country at checkout."],
+    ["Is a sauna sweatshirt a good gift?", "For anyone who knows the Aufguss times by heart, yes. Our German guide to gifts for sauna lovers has more ideas, from sauna hats to essential oils."]
+   ],
+   "de": [
+    ["Was ist ein Aufguss?", "Beim Aufguss gießt der Saunameister Wasser, oft mit ätherischen Ölen, auf die heißen Steine und verteilt den Dampf mit dem Handtuch. Unser Ratgeber zum Aufguss erklärt Ablauf und Sauna Knigge."],
+    ["Wo gibt es das Sweatshirt Ich komme nur zum Aufguss?", "Es wird auf Amazon.de verkauft und von Amazon versendet. Größe und Farbe wählst du auf der Amazon Seite."],
+    ["Was schenkt man Saunagängern?", "Saunahut, Saunatuch, Aufgussöle oder ein lustiger Pullover für den Weg in die Therme. Mehr Ideen stehen in unserem Ratgeber Geschenke für Saunagänger."]
+   ],
+   "it": [
+    ["Cos'è l'Aufguss?", "È il rituale della sauna tedesca: il maestro di sauna versa acqua, spesso con oli essenziali, sulle pietre calde e distribuisce il vapore agitando un asciugamano."],
+    ["Dove si compra la felpa Ich komme nur zum Aufguss?", "È venduta e spedita da Amazon su Amazon.de. Amazon spedisce molti articoli anche in Italia: controlla la consegna al checkout."],
+    ["Cosa significa Ich komme nur zum Aufguss?", "Vuol dire \"vengo solo per l'Aufguss\": la battuta di chi va in sauna soltanto per il rituale del vapore."]
+   ]
+  }
+ },
+ "retirement": {
+  "wiki": "https://en.wikipedia.org/wiki/Retirement",
+  "faq": {
+   "en": [
+    ["What does Rentner 2027 mean?", "Rentner is German for pensioner. Rentner 2027 is for anyone who retires in 2027, with a retro deck chair and sun for the first day of doing nothing."],
+    ["Where can I buy the Rentner 2027 sweatshirt?", "It is sold and shipped by Amazon on Amazon.de. Amazon ships many items abroad: check delivery to your country at checkout."],
+    ["Is it a good leaving gift for a colleague?", "Yes. It works for the farewell party at the office and is something they will keep wearing afterwards."]
+   ],
+   "de": [
+    ["Was schenkt man zum Ruhestand?", "Etwas, das zum neuen Alltag passt: Zeit fürs Hobby, Ausflüge oder ein lustiger Pullover für den ersten Tag als Rentner. Unser Ratgeber Geschenke zum Ruhestand hat viele Ideen."],
+    ["Wo gibt es den Pullover Rentner 2027?", "Er wird auf Amazon.de verkauft und von Amazon versendet. Größe und Farbe wählst du auf der Amazon Seite."],
+    ["Passt das Motiv zur Abschiedsfeier im Büro?", "Ja. Der Liegestuhl in der Sonne sagt alles, und das Motiv ist ein Geschenk, das auch nach der Feier getragen wird."]
+   ],
+   "it": [
+    ["Cosa significa Rentner 2027?", "Rentner in tedesco vuol dire pensionato. Rentner 2027 è per chi va in pensione nel 2027."],
+    ["Dove si compra la felpa Rentner 2027?", "È venduta e spedita da Amazon su Amazon.de. Amazon spedisce molti articoli anche in Italia: controlla la consegna al checkout."],
+    ["È un buon regalo per un collega che va in pensione?", "Sì, per la festa d'addio in ufficio e per tutti i giorni liberi che seguono."]
+   ]
+  }
+ },
+ "graduation": {
+  "wiki": "https://en.wikipedia.org/wiki/Abitur",
+  "faq": {
+   "en": [
+    ["What is the Abi?", "Abi is short for Abitur, the German school-leaving exam taken at the end of secondary school. The class of 2027 celebrates with a motto week, the Abistreich prank and the Abiball."],
+    ["Where can I buy the Abi 2027 shirt?", "It is a T-shirt sold and shipped by Amazon on Amazon.de. Choose the size and colour on the Amazon page."],
+    ["Can a whole year group order the same shirt?", "Yes. Everyone orders their own size from the same Amazon page, so the whole year can match for photos."]
+   ],
+   "de": [
+    ["Wann braucht man ein Abi Shirt?", "Für die Mottowoche, den Abistreich, den letzten Schultag und die Jahrgangsfotos. Unser Ratgeber zu Abi 2027 Shirts hat Ideen für den ganzen Jahrgang."],
+    ["Wo gibt es das Abi 2027 Shirt?", "Es ist ein T-Shirt auf Amazon.de, verkauft und versendet von Amazon. Größe und Farbe wählst du auf der Amazon Seite."],
+    ["Kann die ganze Stufe dasselbe Shirt bestellen?", "Ja. Jeder bestellt seine eigene Größe auf derselben Amazon Seite, so tritt der Jahrgang im gleichen Look auf."]
+   ],
+   "it": [
+    ["Cos'è l'Abi?", "Abi è l'abbreviazione di Abitur, l'esame di fine scuola superiore in Germania, simile alla maturità italiana."],
+    ["Dove si compra la maglietta Abi 2027?", "È venduta e spedita da Amazon su Amazon.de. Amazon spedisce molti articoli anche in Italia: controlla la consegna al checkout."],
+    ["Può ordinarla tutta la classe?", "Sì. Ognuno ordina la sua taglia dalla stessa pagina Amazon, così tutta la classe è coordinata per le foto."]
+   ]
+  }
+ },
+ "mock-trial": {
+  "wiki": "https://en.wikipedia.org/wiki/Mock_trial",
+  "faq": {
+   "en": [
+    ["What is mock trial?", "A competition where high school or college teams argue a fictional case in a courtroom setting, with students playing attorneys and witnesses in front of real judges and scorers."],
+    ["Where can I buy the Objection! I'm In Mock Trial shirt?", "It is a T-shirt sold and shipped by Amazon on Amazon.com. Choose the size and colour on the Amazon page."],
+    ["Can a whole mock trial team wear it?", "Yes. Each team member orders their own size from the same page, which makes it an easy team shirt for invitationals and end-of-season photos."]
+   ],
+   "de": [
+    ["Was ist Mock Trial?", "Ein Wettbewerb, vor allem in den USA, bei dem Schul- und Uni-Teams einen erfundenen Fall vor Gericht verhandeln. Die Schüler spielen Anwälte und Zeugen."],
+    ["Wo gibt es das Shirt Objection! I'm In Mock Trial?", "Es ist ein T-Shirt auf Amazon.com, verkauft und versendet von Amazon. Prüfe an der Kasse, ob es in dein Land geliefert wird."],
+    ["Kann das ganze Team es tragen?", "Ja. Jeder bestellt seine eigene Größe auf derselben Seite."]
+   ],
+   "it": [
+    ["Cos'è il mock trial?", "Una competizione, molto diffusa negli Stati Uniti, in cui squadre di studenti discutono un caso inventato in un'aula di tribunale, nei ruoli di avvocati e testimoni."],
+    ["Dove si compra la maglietta Objection! I'm In Mock Trial?", "È venduta e spedita da Amazon su Amazon.com. Controlla al checkout se viene spedita nel tuo paese."],
+    ["Può indossarla tutta la squadra?", "Sì. Ognuno ordina la sua taglia dalla stessa pagina."]
+   ]
+  }
+ },
+ "anti-valentines": {
+  "wiki": "https://en.wikipedia.org/wiki/Valentine%27s_Day",
+  "faq": {
+   "en": [
+    ["What do you wear on an anti-Valentine's night?", "Something comfortable with a joke on it. Cupid Missed is a cosy sweatshirt for Galentine's, singles parties and a night in on 14 February."],
+    ["Where can I buy the Cupid Missed jumper?", "It is a sweatshirt sold and shipped by Amazon on Amazon.co.uk. Choose the size and colour on the Amazon page."],
+    ["When should I order for Valentine's Day?", "A couple of weeks before 14 February. Amazon prints each piece on demand, so leave time for printing and delivery."]
+   ],
+   "de": [
+    ["Was zieht man zum Anti-Valentinstag an?", "Etwas Gemütliches mit einem Augenzwinkern. Cupid Missed ist ein Sweatshirt für Galentine's, Single-Partys und einen Abend auf dem Sofa am 14. Februar."],
+    ["Wo gibt es den Pullover Cupid Missed?", "Er wird auf Amazon.co.uk verkauft und von Amazon versendet. Amazon liefert viele Artikel auch nach Deutschland: Prüfe die Lieferung an der Kasse."],
+    ["Wann sollte ich für den Valentinstag bestellen?", "Ein, zwei Wochen vor dem 14. Februar. Amazon druckt jedes Stück auf Bestellung."]
+   ],
+   "it": [
+    ["Cosa indossare per un anti San Valentino?", "Qualcosa di comodo e ironico. Cupid Missed è una felpa per le serate tra amiche, le feste per single e il divano il 14 febbraio."],
+    ["Dove si compra la felpa Cupid Missed?", "È venduta e spedita da Amazon su Amazon.co.uk. Amazon spedisce molti articoli anche in Italia: controlla la consegna al checkout."],
+    ["Quando ordinare per San Valentino?", "Un paio di settimane prima del 14 febbraio. Amazon stampa ogni pezzo su richiesta."]
+   ]
+  }
+ }
+}
