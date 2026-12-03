@@ -1,5 +1,698 @@
 [
   {
+    "slug": "christmas-gifts-for-hobby-lovers",
+    "lang": "en-GB",
+    "cat": "gifts",
+    "date": "2026-12-03",
+    "cover": "allotment",
+    "kicker": "Christmas gift guide",
+    "title": "Christmas gifts for people with a hobby: darts, allotment and ice fishing",
+    "desc": "Christmas gift ideas for the person who already has a hobby: darts players, allotment gardeners and ice anglers. Practical kit, experiences and a funny jumper for each.",
+    "designs": [
+      "im-only-here-for-the-180s",
+      "my-allotment-is-where-im-happiest",
+      "id-rather-be-ice-fishing"
+    ],
+    "blocks": [
+      [
+        "p",
+        "The easiest person to buy for at Christmas is the one with a hobby. You already know what they love; you just need something that fits around it. Here are our favourite ideas for three hobbies that peak in winter, with a longer guide for each if you want more."
+      ],
+      [
+        "h2",
+        "For the darts player"
+      ],
+      [
+        "p",
+        "Winter is darts season: league nights, the big televised tournaments and the odd exhibition night. Buy around the darts rather than the darts themselves, because most players are fussy about weight and grip."
+      ],
+      [
+        "ul",
+        [
+          "A hard case for their set, flights and spare points.",
+          "A board surround or a proper throw line mat for practice at home.",
+          "Tickets to a live darts night near you.",
+          "A warm jumper for the pub: ours has three darts in the treble twenty."
+        ]
+      ],
+      [
+        "design",
+        "im-only-here-for-the-180s"
+      ],
+      [
+        "a",
+        [
+          "blog/gifts-for-darts-players/",
+          "More ideas: gifts for darts players"
+        ]
+      ],
+      [
+        "h2",
+        "For the allotment gardener"
+      ],
+      [
+        "p",
+        "The plot is quiet in December, which makes Christmas the perfect time to stock up for spring."
+      ],
+      [
+        "ul",
+        [
+          "Good leather gardening gloves that still let them tie in a string.",
+          "A seed tin with dividers to sort next year's packets.",
+          "A sturdy flask for winter digging sessions.",
+          "A cosy sweatshirt for cold mornings at the plot."
+        ]
+      ],
+      [
+        "design",
+        "my-allotment-is-where-im-happiest"
+      ],
+      [
+        "a",
+        [
+          "blog/gifts-for-allotment-gardeners/",
+          "More ideas: gifts for allotment gardeners"
+        ]
+      ],
+      [
+        "h2",
+        "For the ice angler"
+      ],
+      [
+        "p",
+        "If someone you love spends winter weekends on a frozen lake, they need warmth more than anything else."
+      ],
+      [
+        "ul",
+        [
+          "Heated gloves or ice cleats for their boots.",
+          "A good bucket seat or a sled to haul gear.",
+          "A new tip-up or a jigging rod in their favourite length.",
+          "A hoodie for the ice shack with a line they'll agree with."
+        ]
+      ],
+      [
+        "design",
+        "id-rather-be-ice-fishing"
+      ],
+      [
+        "a",
+        [
+          "blog/ice-fishing-gifts/",
+          "More ideas: ice fishing gifts"
+        ]
+      ],
+      [
+        "h2",
+        "Three tips for hobby gifts"
+      ],
+      [
+        "ul",
+        [
+          "Ask a friend from their club or league what they're missing. They always know.",
+          "Experiences work well: a coaching session, a guided trip or tickets to an event.",
+          "Order clothing early in December so it arrives in time for Christmas."
+        ]
+      ]
+    ]
+  },
+  {
+    "slug": "gifts-for-allotment-gardeners",
+    "lang": "en-GB",
+    "cat": "gifts",
+    "date": "2026-12-03",
+    "cover": "allotment",
+    "kicker": "Gift guide",
+    "title": "Gifts for allotment gardeners: 8 ideas for the plot",
+    "desc": "Gift ideas for allotment holders in the UK: useful tools, things for the shed, a cosy allotment sweatshirt and ideas for gardeners who have everything.",
+    "designs": [
+      "my-allotment-is-where-im-happiest"
+    ],
+    "blocks": [
+      [
+        "p",
+        "Allotment holders are lovely to buy for, as long as you avoid the gadgets they'll never use. The best gifts are the things that wear out, get lost in the shed or make a cold morning at the plot more pleasant."
+      ],
+      [
+        "h2",
+        "For the plot"
+      ],
+      [
+        "h3",
+        "1. Proper gardening gloves"
+      ],
+      [
+        "p",
+        "Every allotmenteer has a drawer of gloves with holes in them. A pair of good leather or nitrile gloves is always welcome, and you can't buy too many."
+      ],
+      [
+        "h3",
+        "2. A hand tool that lasts"
+      ],
+      [
+        "p",
+        "A stainless steel trowel or a hori hori knife with a wooden handle will outlive the cheap ones by years. Look for a solid tang and a comfortable grip."
+      ],
+      [
+        "h3",
+        "3. A seed tin"
+      ],
+      [
+        "p",
+        "Somewhere to sort next year's seed packets by month. Add a few packets of unusual heritage varieties and you have a gift that lasts all season."
+      ],
+      [
+        "h2",
+        "For the shed"
+      ],
+      [
+        "h3",
+        "4. A flask and a tin mug"
+      ],
+      [
+        "p",
+        "The tea break is half the reason people take on an allotment. A flask that keeps tea hot until lunch is a small luxury in January."
+      ],
+      [
+        "h3",
+        "5. A rain gauge or a max-min thermometer"
+      ],
+      [
+        "p",
+        "Gardeners love knowing exactly how cold it got last night. It also helps decide when it's safe to plant out."
+      ],
+      [
+        "h3",
+        "6. A sweatshirt for cold mornings"
+      ],
+      [
+        "p",
+        "The plot is chilly from November to March, and nobody wants to dig in their best jumper. Ours has a hand-drawn veg plot and a line every plot holder will recognise."
+      ],
+      [
+        "design",
+        "my-allotment-is-where-im-happiest"
+      ],
+      [
+        "h2",
+        "For the gardener who has everything"
+      ],
+      [
+        "h3",
+        "7. A garden visit or a course"
+      ],
+      [
+        "p",
+        "Tickets to a famous kitchen garden, or a short course on pruning fruit trees, grafting or beekeeping."
+      ],
+      [
+        "h3",
+        "8. A gift voucher for the local nursery"
+      ],
+      [
+        "p",
+        "Not the most exciting gift, but it gets spent in spring on exactly what they wanted. Tuck it inside a packet of seeds to make it feel less like a voucher."
+      ],
+      [
+        "h2",
+        "Quick tips"
+      ],
+      [
+        "ul",
+        [
+          "Check whether they already have a favourite brand of tools before buying new ones.",
+          "Consumables (twine, labels, gloves, seeds) are never wasted.",
+          "Order clothes early in December if they're for Christmas."
+        ]
+      ],
+      [
+        "a",
+        [
+          "blog/allotment-jobs-winter/",
+          "Something to do at the plot this winter: our allotment jobs checklist"
+        ]
+      ]
+    ]
+  },
+  {
+    "slug": "ice-fishing-gifts",
+    "lang": "en-US",
+    "cat": "gifts",
+    "date": "2026-12-03",
+    "cover": "ice-fishing",
+    "kicker": "Gift guide",
+    "title": "Ice fishing gifts: 8 ideas for the angler who lives on the ice",
+    "desc": "Ice fishing gift ideas for dads, grandpas and anyone who spends winter on a frozen lake: gear that keeps them warm, tackle they'll use and a funny ice fishing hoodie.",
+    "designs": [
+      "id-rather-be-ice-fishing"
+    ],
+    "blocks": [
+      [
+        "p",
+        "Ice anglers already own the auger, the shanty and a tackle box full of jigs. The best gifts keep them warm, fix the small annoyances of a day on the ice or simply make them laugh in the shack."
+      ],
+      [
+        "h2",
+        "Keep them warm"
+      ],
+      [
+        "h3",
+        "1. Heated gloves or hand warmers"
+      ],
+      [
+        "p",
+        "Re-baiting a hook with wet fingers at minus 10 is the worst part of the day. Rechargeable hand warmers or heated gloves fix that."
+      ],
+      [
+        "h3",
+        "2. Ice cleats"
+      ],
+      [
+        "p",
+        "Slip-on cleats for their boots make walking on glare ice much safer. Cheap, practical and often forgotten."
+      ],
+      [
+        "h3",
+        "3. A hoodie for the shack"
+      ],
+      [
+        "p",
+        "Something warm to layer under the bibs, with a joke they'll agree with. Ours has a tip-up flag going up and one simple line."
+      ],
+      [
+        "design",
+        "id-rather-be-ice-fishing"
+      ],
+      [
+        "h2",
+        "Gear they'll actually use"
+      ],
+      [
+        "h3",
+        "4. Tip-ups"
+      ],
+      [
+        "p",
+        "Most anglers want one more. Look for models with a covered spool so the line doesn't freeze."
+      ],
+      [
+        "h3",
+        "5. A jigging rod"
+      ],
+      [
+        "p",
+        "Short, sensitive rods for panfish or walleye. Ask a fishing buddy which species they target before you choose."
+      ],
+      [
+        "h3",
+        "6. A bucket seat or a sled"
+      ],
+      [
+        "p",
+        "A padded bucket seat stores tackle and saves their back. A sled makes hauling gear across the lake much easier."
+      ],
+      [
+        "h2",
+        "Experiences"
+      ],
+      [
+        "h3",
+        "7. A guided trip"
+      ],
+      [
+        "p",
+        "A day with a guide on a new lake, often with a heated shack included. Great for learning new spots and techniques."
+      ],
+      [
+        "h3",
+        "8. A fishing license and a lake map"
+      ],
+      [
+        "p",
+        "Pay for next season's license and add a contour map of their favourite lake. Simple, useful and very personal."
+      ],
+      [
+        "h2",
+        "Quick tips"
+      ],
+      [
+        "ul",
+        [
+          "Safety gear (ice picks, a spud bar, a throw rope) is always a good addition.",
+          "Check sizes: ice anglers wear clothes over thick layers, so a size up is often better.",
+          "Order before mid-December if it's a Christmas gift."
+        ]
+      ]
+    ]
+  },
+  {
+    "slug": "geschenke-fuer-saunagaenger",
+    "lang": "de",
+    "cat": "gifts",
+    "date": "2026-12-03",
+    "cover": "sauna-aufguss",
+    "kicker": "Geschenkideen",
+    "title": "Geschenke für Saunagänger: 8 Ideen für Aufguss-Fans",
+    "desc": "Geschenkideen für Sauna-Fans: Saunatuch, Kilt, Aufgussdüfte, Saunahut, Thermengutschein und ein lustiger Aufguss-Pullover für die Wintersaison.",
+    "designs": [
+      "ich-komme-nur-zum-aufguss"
+    ],
+    "blocks": [
+      [
+        "p",
+        "Wer regelmäßig in die Sauna geht, hat feste Rituale: das richtige Handtuch, der Lieblingsplatz oben links und natürlich der Aufguss um 19 Uhr. Gute Geschenke passen genau in diese Rituale."
+      ],
+      [
+        "h2",
+        "Für die Sauna"
+      ],
+      [
+        "h3",
+        "1. Ein großes Saunatuch"
+      ],
+      [
+        "p",
+        "Lang genug, dass man ganz darauf liegen kann, ohne dass Füße oder Kopf das Holz berühren. Gute Saunatücher sind aus dickem Baumwollfrottee und halten jahrelang."
+      ],
+      [
+        "h3",
+        "2. Ein Saunakilt"
+      ],
+      [
+        "p",
+        "Praktisch für den Weg zwischen Sauna, Tauchbecken und Ruheraum. Mit Klettverschluss oder Druckknöpfen, für Frauen und Männer erhältlich."
+      ],
+      [
+        "h3",
+        "3. Ein Saunahut aus Filz"
+      ],
+      [
+        "p",
+        "Sieht lustig aus, schützt aber wirklich den Kopf vor der Hitze. In Finnland gehört er zur Grundausstattung."
+      ],
+      [
+        "h2",
+        "Für zu Hause"
+      ],
+      [
+        "h3",
+        "4. Aufgussdüfte"
+      ],
+      [
+        "p",
+        "Wer eine eigene Sauna hat, freut sich über ein Set mit Saunaduftölen: Eukalyptus, Minze, Zirbe oder etwas Ausgefalleneres für den Winter."
+      ],
+      [
+        "h3",
+        "5. Ein Sauna-Pullover für danach"
+      ],
+      [
+        "p",
+        "Nach der Sauna will man es warm und gemütlich. Unser Sweatshirt sagt ehrlich, worum es eigentlich geht."
+      ],
+      [
+        "design",
+        "ich-komme-nur-zum-aufguss"
+      ],
+      [
+        "h3",
+        "6. Ein Saunabuch oder eine Sanduhr"
+      ],
+      [
+        "p",
+        "Eine Sauna-Sanduhr für 15 Minuten ist ein klassisches kleines Geschenk. Für Fans der Saunakultur gibt es schöne Bildbände über finnische Saunen."
+      ],
+      [
+        "h2",
+        "Erlebnisse"
+      ],
+      [
+        "h3",
+        "7. Ein Gutschein für eine Therme"
+      ],
+      [
+        "p",
+        "Ein Tag in einer großen Saunalandschaft mit Event-Aufgüssen ist für viele das schönste Geschenk. Am besten gleich zu zweit."
+      ],
+      [
+        "h3",
+        "8. Ein Wellness-Wochenende"
+      ],
+      [
+        "p",
+        "Für besondere Anlässe: ein Hotel mit eigener Saunawelt, idealerweise mit Blick auf Berge oder See."
+      ],
+      [
+        "h2",
+        "Kurze Tipps"
+      ],
+      [
+        "ul",
+        [
+          "Saunatücher lieber eine Nummer größer kaufen.",
+          "Bei Duftölen auf echte Saunaaufguss-Konzentrate achten, nicht auf Raumdüfte.",
+          "Kleidung früh im Dezember bestellen, wenn sie zu Weihnachten ankommen soll."
+        ]
+      ],
+      [
+        "a",
+        [
+          "blog/aufguss-erklaert-sauna-knigge/",
+          "Neu in der Sauna? Lies unseren Sauna-Knigge: Aufguss erklärt"
+        ]
+      ]
+    ]
+  },
+  {
+    "slug": "geschenke-fuer-airsoft-spieler",
+    "lang": "de",
+    "cat": "gifts",
+    "date": "2026-12-03",
+    "cover": "airsoft-papa",
+    "kicker": "Geschenkideen",
+    "title": "Geschenke für Airsoft-Spieler: 8 Ideen für Papa und Teamkollegen",
+    "desc": "Geschenkideen für Airsoft-Spieler: Schutzausrüstung, Zubehör fürs Spielfeld, ein Spieltag als Gutschein und ein lustiges Airsoft-Shirt für Papa.",
+    "designs": [
+      "airsoft-papa"
+    ],
+    "blocks": [
+      [
+        "p",
+        "Airsoft-Spieler wissen meistens genau, welche Replika sie wollen, und die sollte man ihnen lieber selbst aussuchen lassen. Viel sicherer sind Geschenke rund ums Spiel: Schutz, Zubehör und Dinge für den langen Tag auf dem Feld."
+      ],
+      [
+        "h2",
+        "Schutz geht vor"
+      ],
+      [
+        "h3",
+        "1. Eine gute Schutzbrille"
+      ],
+      [
+        "p",
+        "Eine zertifizierte Brille, die nicht beschlägt, ist das wichtigste Teil der Ausrüstung. Viele Spieler freuen sich über ein zweites, besseres Modell."
+      ],
+      [
+        "h3",
+        "2. Eine Gittermaske für das Gesicht"
+      ],
+      [
+        "p",
+        "Schützt Zähne und Gesicht, besonders bei Indoor-Spielen auf kurzer Distanz."
+      ],
+      [
+        "h3",
+        "3. Taktische Handschuhe"
+      ],
+      [
+        "p",
+        "Treffer auf die Finger tun weh. Gute Handschuhe schützen und lassen trotzdem genug Gefühl für den Abzug."
+      ],
+      [
+        "h2",
+        "Für den Spieltag"
+      ],
+      [
+        "h3",
+        "4. Ein Trinkrucksack"
+      ],
+      [
+        "p",
+        "Ein Spieltag dauert oft von morgens bis zum Nachmittag. Mit einer Trinkblase im Rucksack muss niemand zurück zur Safezone."
+      ],
+      [
+        "h3",
+        "5. Eine Transporttasche"
+      ],
+      [
+        "p",
+        "Eine gepolsterte Tasche für die Replika ist für Transport und Aufbewahrung Pflicht. Unauffällig und abschließbar ist ideal."
+      ],
+      [
+        "h3",
+        "6. Ein Shirt für Airsoft-Papas"
+      ],
+      [
+        "p",
+        "Für den Vater, der am Wochenende lieber auf dem Feld steht als im Baumarkt. Unser Shirt sagt es klar und ehrlich."
+      ],
+      [
+        "design",
+        "airsoft-papa"
+      ],
+      [
+        "h2",
+        "Erlebnisse"
+      ],
+      [
+        "h3",
+        "7. Ein Gutschein für einen Spieltag"
+      ],
+      [
+        "p",
+        "Viele Spielfelder verkaufen Gutscheine, oft mit Leihausrüstung. Ideal auch für ein gemeinsames Spiel mit den erwachsenen Kindern."
+      ],
+      [
+        "h3",
+        "8. Ein Event-Ticket"
+      ],
+      [
+        "p",
+        "Große Szenario-Events laufen über ein ganzes Wochenende. Ein Ticket ist ein Geschenk, über das noch lange geredet wird."
+      ],
+      [
+        "h2",
+        "Kurze Tipps"
+      ],
+      [
+        "ul",
+        [
+          "Keine Replika auf Verdacht kaufen: Spieler haben feste Vorlieben, und für den Kauf gelten Altersgrenzen.",
+          "Bei Brillen auf eine Prüfnorm achten.",
+          "Kleidung früh im Dezember bestellen, wenn sie zu Weihnachten ankommen soll."
+        ]
+      ]
+    ]
+  },
+  {
+    "slug": "regali-per-giocatori-di-softair",
+    "lang": "it",
+    "cat": "gifts",
+    "date": "2026-12-03",
+    "cover": "airsoft-weekend",
+    "kicker": "Idee regalo",
+    "title": "Regali per chi gioca a softair: 8 idee per Natale",
+    "desc": "Idee regalo per giocatori di softair: protezioni, accessori per la giornata al campo, un buono per una partita e una felpa divertente per il weekend.",
+    "designs": [
+      "my-weekend-plan-airsoft"
+    ],
+    "blocks": [
+      [
+        "p",
+        "Chi gioca a softair sa esattamente quale replica vuole, e conviene lasciarla scegliere a lui. I regali più sicuri sono quelli intorno al gioco: protezioni, accessori e cose che rendono più piacevole una lunga domenica al campo."
+      ],
+      [
+        "h2",
+        "Prima di tutto le protezioni"
+      ],
+      [
+        "h3",
+        "1. Occhiali protettivi di qualità"
+      ],
+      [
+        "p",
+        "Occhiali certificati che non si appannano sono il pezzo più importante dell'attrezzatura. Un secondo paio migliore è sempre ben accetto."
+      ],
+      [
+        "h3",
+        "2. Una maschera a rete"
+      ],
+      [
+        "p",
+        "Protegge denti e viso, soprattutto nelle partite indoor a breve distanza."
+      ],
+      [
+        "h3",
+        "3. Guanti tattici"
+      ],
+      [
+        "p",
+        "I colpi sulle dita fanno male. Dei buoni guanti proteggono senza togliere sensibilità."
+      ],
+      [
+        "h2",
+        "Per la giornata al campo"
+      ],
+      [
+        "h3",
+        "4. Uno zaino idrico"
+      ],
+      [
+        "p",
+        "Una partita può durare tutta la mattina. Con una sacca idrica nello zaino non serve tornare alla safe zone per bere."
+      ],
+      [
+        "h3",
+        "5. Una custodia imbottita"
+      ],
+      [
+        "p",
+        "Indispensabile per trasportare e conservare la replica. Meglio se discreta e con lucchetto."
+      ],
+      [
+        "h3",
+        "6. Una felpa per il weekend"
+      ],
+      [
+        "p",
+        "Per chi ha il calendario organizzato intorno alle partite. La nostra mostra il piano del weekend, senza troppi giri di parole."
+      ],
+      [
+        "design",
+        "my-weekend-plan-airsoft"
+      ],
+      [
+        "h2",
+        "Esperienze"
+      ],
+      [
+        "h3",
+        "7. Un buono per una partita"
+      ],
+      [
+        "p",
+        "Molti campi e associazioni vendono buoni, spesso con noleggio dell'attrezzatura incluso. Perfetto anche per provare insieme."
+      ],
+      [
+        "h3",
+        "8. Un evento milsim"
+      ],
+      [
+        "p",
+        "Gli eventi di più giorni sono il sogno di molti giocatori. Un biglietto è un regalo di cui si parlerà a lungo."
+      ],
+      [
+        "h2",
+        "Consigli rapidi"
+      ],
+      [
+        "ul",
+        [
+          "Non comprare una replica a sorpresa: ognuno ha le sue preferenze e ci sono limiti di età per l'acquisto.",
+          "Per gli occhiali, controlla che siano certificati.",
+          "Ordina i capi d'abbigliamento a inizio dicembre se sono per Natale."
+        ]
+      ],
+      [
+        "a",
+        [
+          "blog/softair-per-principianti-attrezzatura/",
+          "Hai un amico che vuole iniziare? Leggi la nostra guida: softair per principianti"
+        ]
+      ]
+    ]
+  },
+  {
     "slug": "geschenke-zum-ruhestand",
     "lang": "de",
     "cover": "rentner-2027",

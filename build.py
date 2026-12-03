@@ -489,6 +489,7 @@ def build_lang(lang):
             elif k == "h3": parts.append(f"<h3>{e(v)}</h3>")
             elif k == "ul": parts.append("<ul>" + "".join(f"<li>{e(x)}</li>" for x in v) + "</ul>")
             elif k == "design": parts.append(inline_design(dby[v], lang))
+            elif k == "a": parts.append(f'<p class="more-link"><a href="{{L}}{e(v[0])}">{e(v[1])} &rarr;</a></p>')
         cover = dimg[g["cover"]]
         body = f"""<div class="phead"><div class="wrap"><div class="crumbs"><a href="{{L}}">{e(t['home'])}</a> / <a href="{{L}}blog/">Blog</a></div>
 <span class="eyebrow">{e(g['kicker'])} &middot; {e(t['cat_' + g.get('cat', 'gifts')])}</span><h1>{e(g['title'])}</h1></div></div>
