@@ -8,7 +8,7 @@ src/images/<design>/ (1.jpg main photo, more jpgs, artwork.png).
 English lives at the root, German under /de/, Italian under /it/.
 Run:  pip install pillow && python3 build.py
 """
-import json, os, shutil, html, datetime, copy
+import json, os, shutil, html, datetime, copy, hashlib
 from PIL import Image
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -17,6 +17,8 @@ OUT = os.path.join(ROOT, "docs")
 cfg = json.load(open(os.path.join(SRC, "site.json"), encoding="utf-8"))
 I18N = json.load(open(os.path.join(SRC, "i18n.json"), encoding="utf-8"))
 guides = json.load(open(os.path.join(SRC, "guides.json"), encoding="utf-8"))
+HUBS = json.load(open(os.path.join(SRC, "hubs.json"), encoding="utf-8"))
+LASTMOD_FILE = os.path.join(SRC, "lastmod.json")
 BASE = cfg["base_url"].rstrip("/")
 BRAND = cfg["brand"]
 PIN = cfg["pinterest"]
@@ -51,6 +53,7 @@ T = {
    title_home=f"{BRAND} | Funny hobby shirts and gift ideas",
    desc_home="Funny shirts and jumpers for darts, airsoft, allotment, ice fishing, sauna, retirement and graduation. Find a gift by person or occasion.",
    bar="This page is also available in English.", bar_go="Switch to English",
+   hub_guides="{n} guides and gift ideas", hub_gifts="Gift ideas", hub_faq="{n}: questions and answers", hub_other="More hobbies", hub_all="All {n} designs, guides and gift ideas", hub_more="More about {n}", gift_guides="Gift guides", gift_hobbies="Browse these hobbies",
    notfound="Page not found", notfound_p="That page has wandered off to the allotment.", back="Back to all designs"),
  "de": dict(view="Auf {m} ansehen", soon="Bald auf {m}", more="Mehr {n} Motive", also="Das könnte dir auch gefallen",
    available="Erhältlich als {p} auf {m}.", home="Startseite", artwork="Das Motiv", forr="Passt zu", read="Zum Ratgeber",
@@ -73,6 +76,7 @@ T = {
    title_home=f"{BRAND} | Lustige Hobby Shirts und Geschenkideen",
    desc_home="Lustige Shirts und Pullover für Darts, Airsoft, Garten, Eisangeln, Sauna, Rente 2027 und Abi 2027. Finde ein Geschenk nach Person oder Anlass.",
    bar="Diese Seite gibt es auch auf Deutsch.", bar_go="Auf Deutsch ansehen",
+   hub_guides="{n}: Ratgeber und Geschenkideen", hub_gifts="Geschenkideen", hub_faq="{n}: Fragen und Antworten", hub_other="Weitere Hobbys", hub_all="Alle {n} Motive, Ratgeber und Geschenkideen", hub_more="Mehr zum Thema {n}", gift_guides="Geschenk-Ratgeber", gift_hobbies="Diese Hobbys entdecken",
    notfound="Seite nicht gefunden", notfound_p="Diese Seite ist wohl im Schrebergarten.", back="Zu allen Motiven"),
  "it": dict(view="Vedi su {m}", soon="Presto su {m}", more="Altre grafiche {n}", also="Potrebbe piacerti anche",
    available="Disponibile come {p} su {m}.", home="Home", artwork="La grafica", forr="Ideale per", read="Leggi la guida",
@@ -95,6 +99,7 @@ T = {
    title_home=f"{BRAND} | Magliette divertenti per hobby e idee regalo",
    desc_home="Magliette e felpe divertenti per freccette, softair, orto, pesca sul ghiaccio, sauna, pensione e maturità. Trova un regalo per persona o occasione.",
    bar="Questa pagina è disponibile anche in italiano.", bar_go="Vai alla versione italiana",
+   hub_guides="{n}: guide e idee regalo", hub_gifts="Idee regalo", hub_faq="{n}: domande e risposte", hub_other="Altri hobby", hub_all="Tutte le grafiche, guide e idee regalo: {n}", hub_more="Altro su {n}", gift_guides="Guide ai regali", gift_hobbies="Scopri questi hobby",
    notfound="Pagina non trovata", notfound_p="Questa pagina è andata nell'orto.", back="Torna alle grafiche"),
 }
 
@@ -280,6 +285,10 @@ def page(key, lang, path, title, desc, body, og_img=None, og_type="website", ext
     return url
 
 def finalize():
+    """Write pages. Returns (url, key, alternates, lastmod); lastmod only moves when a page's HTML changes."""
+    try: cache = json.load(open(LASTMOD_FILE, encoding="utf-8"))
+    except (OSError, ValueError): cache = {}
+    newcache = {}
     urls = []
     for key, variants in PAGES.items():
         alts = {l: url_of(p) for l, (p, _) in variants.items()}
@@ -303,8 +312,13 @@ def finalize():
             full = os.path.join(OUT, path)
             os.makedirs(os.path.dirname(full), exist_ok=True)
             open(full, "w", encoding="utf-8").write(h)
+            hsh = hashlib.sha1(h.encode("utf-8")).hexdigest()[:16]
+            old = cache.get(path)
+            lm = old[1] if old and old[0] == hsh else TODAY
+            newcache[path] = [hsh, lm]
             if key != "404":
-                urls.append((url_of(path), key, alts))
+                urls.append((url_of(path), key, alts, lm))
+    json.dump(dict(sorted(newcache.items())), open(LASTMOD_FILE, "w", encoding="utf-8"), indent=0)
     return urls
 
 # ---------------------------------------------------------------- components
@@ -330,6 +344,22 @@ def itemlist(ds, lang):
     return {"@context": "https://schema.org", "@type": "ItemList", "itemListElement": [
         {"@type": "ListItem", "position": i + 1, "url": f"{BASE}/{PREFIX[lang]}designs/{d['slug']}/", "name": d["name"]} for i, d in enumerate(ds)]}
 def live_first(ds): return [d for d in ds if d["_url"]] + [d for d in ds if not d["_url"]]
+
+ORG_ID, SITE_ID = BASE + "/#organization", BASE + "/#website"
+NICHE_OF = {d["slug"]: d["niche"] for d in base_designs}
+def guide_url(g): return f"{BASE}/{PREFIX[lbase(g['lang'])]}blog/{g['slug']}/"
+def guide_niche(g):
+    """The hobby a guide belongs to (its topic cluster), or None for multi-hobby roundups."""
+    ns = {NICHE_OF[s] for s in g["designs"] if s in NICHE_OF}
+    return ns.pop() if len(ns) == 1 else None
+def guides_for(slugs, lang):
+    """Guides featuring any of these designs, this page's language first."""
+    gl = sorted((g for g in guides if set(g["designs"]) & set(slugs)), key=lambda g: g.get("date", ""), reverse=True)
+    return sorted(gl, key=lambda g: lbase(g["lang"]) != lang)
+def hobby_entity(slug, name):
+    x = {"@type": "Thing", "name": name}
+    if HUBS.get(slug, {}).get("wiki"): x["sameAs"] = HUBS[slug]["wiki"]
+    return x
 
 # ---------------------------------------------------------------- pages per language
 def build_lang(lang):
@@ -392,34 +422,66 @@ def build_lang(lang):
 </div></section>
 <section class="pinband"><h2>{e(t['pin_h'])}</h2><p>{e(t['pin_p'])}</p><a class="btn" href="{PIN}" rel="me noopener">{e(t['pin_b'])}</a></section>
 <script>document.querySelectorAll('[data-date]').forEach(function(el){{var d=Math.ceil((new Date(el.dataset.date)-new Date())/864e5);if(d>0&&d<120)el.textContent={days}.replace('{{d}}',d);}});</script>"""
-    ld = [{"@context": "https://schema.org", "@type": "Organization", "name": BRAND, "url": BASE + "/", "logo": BASE + "/img/brand/logo-512.png", "sameAs": [PIN]},
-          {"@context": "https://schema.org", "@type": "WebSite", "name": BRAND, "url": HOME, "inLanguage": lang},
+    ld = [{"@context": "https://schema.org", "@type": "Organization", "@id": ORG_ID, "name": BRAND, "url": BASE + "/", "logo": BASE + "/img/brand/logo-512.png",
+           "description": cfg.get("tagline", ""), "sameAs": [PIN],
+           "knowsAbout": [hobby_entity(n["slug"], n["name"]) for n in ns]},
+          {"@context": "https://schema.org", "@type": "WebSite", "@id": SITE_ID, "name": BRAND, "url": BASE + "/", "inLanguage": LANGS, "publisher": {"@id": ORG_ID}},
           itemlist(live_first(ds), lang)]
     page("home", lang, f"{P}index.html", t["title_home"], t["desc_home"], body, jsonld=ld,
          extra_head=f'<link rel="preload" as="image" href="{"../" * P.count("/")}img/im-only-here-for-the-180s/1-sm.webp">')
 
-    # ---------- niches
+    # ---------- niches = topic hubs (pillar page per hobby)
     for n in ns:
         nd = niche_ds(n["slug"])
+        hub_guides = guides_for([d["slug"] for d in nd], lang)
+        hub_gifts = [g for g in gs if any(g["slug"] in d.get("tags", []) for d in nd)]
+        faq = HUBS.get(n["slug"], {}).get("faq", {}).get(lang, [])
+        sec_guides = f"""<section style="margin-top:48px"><div class="head"><h2>{e(t['hub_guides'].format(n=n['name']))}</h2></div><div class="guides">{''.join(gcard(g) for g in hub_guides)}</div></section>""" if hub_guides else ""
+        sec_gifts = (f"""<section style="margin-top:40px"><h2 style="font-size:1.5rem">{e(t['hub_gifts'])}</h2><ul class="tags">"""
+                     + "".join(f'<li><a href="{{L}}gifts/{g["slug"]}/">{e(g["title"])}</a></li>' for g in hub_gifts) + "</ul></section>") if hub_gifts else ""
+        sec_faq = (f"""<section class="prose faq" style="margin-top:48px"><h2>{e(t['hub_faq'].format(n=n['name']))}</h2>"""
+                   + "".join(f"<h3>{e(q)}</h3><p>{e(a)}</p>" for q, a in faq) + "</section>") if faq else ""
+        sec_other = (f"""<section style="margin-top:40px"><h2 style="font-size:1.5rem">{e(t['hub_other'])}</h2><ul class="tags">"""
+                     + "".join(f'<li><a href="{{L}}niches/{x["slug"]}/">{e(x["title"])}</a></li>' for x in ns if x is not n) + "</ul></section>")
         body = f"""<div class="phead"><div class="wrap"><div class="crumbs"><a href="{{L}}">{e(t['home'])}</a> / {e(n['name'])}</div>
 <span class="eyebrow">{e(n['name'])}</span><h1>{e(n['title'])}</h1><p>{e(n['intro'])}</p></div></div>
 <main><div class="wrap"><div class="grid">{''.join(card(d, lang, lazy=False) for d in nd)}</div>
-<div class="prose" style="margin-top:36px"><p>{e(n.get('more', ''))}</p></div></div></main>"""
+<div class="prose" style="margin-top:36px"><p>{e(n.get('more', ''))}</p></div>
+{sec_guides}{sec_gifts}{sec_faq}{sec_other}</div></main>"""
         u = f"{HOME}niches/{n['slug']}/"
-        ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": n["title"], "inLanguage": lang,
+        ndesc = n.get("seo_desc") or n["intro"][:158]
+        ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "@id": u, "url": u, "name": n["title"], "description": ndesc, "inLanguage": lang,
+               "isPartOf": {"@id": SITE_ID}, "publisher": {"@id": ORG_ID},
+               "about": hobby_entity(n["slug"], n["name"]),
+               "primaryImageOfPage": f"{BASE}/img/{nd[0]['slug']}/1.jpg",
+               "hasPart": [{"@type": "BlogPosting", "headline": g["title"], "url": guide_url(g), "inLanguage": g["lang"]} for g in hub_guides],
                "breadcrumb": crumbs([(t["home"], HOME), (n["name"], u)])}, itemlist(nd, lang)]
+        if faq:
+            ld.append({"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": lang, "mainEntity": [
+                {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]})
         page(f"niche:{n['slug']}", lang, f"{P}niches/{n['slug']}/index.html", n.get("seo_title") or f"{n['title']} | {BRAND}",
-             n.get("seo_desc") or n["intro"][:158], body, og_img=f"{BASE}/img/{nd[0]['slug']}/1.jpg", jsonld=ld)
+             ndesc, body, og_img=f"{BASE}/img/{nd[0]['slug']}/1.jpg", jsonld=ld)
 
     # ---------- gift collections
+    def gift_extra(gd):
+        gl = guides_for([d["slug"] for d in gd], lang)[:6]
+        hl = [x for x in ns if any(d["niche"] == x["slug"] for d in gd)]
+        out = ""
+        if gl: out += f"""<section style="margin-top:48px"><div class="head"><h2>{e(t['gift_guides'])}</h2></div><div class="guides">{''.join(gcard(x) for x in gl)}</div></section>"""
+        if hl: out += (f"""<section style="margin-top:40px"><h2 style="font-size:1.5rem">{e(t['gift_hobbies'])}</h2><ul class="tags">"""
+                       + "".join(f'<li><a href="{{L}}niches/{x["slug"]}/">{e(x["title"])}</a></li>' for x in hl) + "</ul></section>")
+        return out
     for g in gs:
         gd = live_first(in_gift(g))
         body = f"""<div class="phead"><div class="wrap"><div class="crumbs"><a href="{{L}}">{e(t['home'])}</a> / <a href="{{L}}#gifts">{e(t['finder_k'])}</a> / {e(g['label'])}</div>
 <span class="eyebrow">{e(t['finder_k'])}</span><h1>{e(g['title'])}</h1><p>{e(g['intro'])}</p></div></div>
 <main><div class="wrap"><div class="grid">{''.join(card(d, lang, lazy=False) for d in gd)}</div>
+{gift_extra(gd)}
 <p style="margin-top:36px"><a class="btn dark" href="{{L}}#gifts">&larr; {e(t['more_gifts'])}</a></p></div></main>"""
         u = f"{HOME}gifts/{g['slug']}/"
-        ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": g["title"], "inLanguage": lang,
+        ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "@id": u, "url": u, "name": g["title"], "description": g["intro"][:158], "inLanguage": lang,
+               "isPartOf": {"@id": SITE_ID}, "publisher": {"@id": ORG_ID},
+               "about": [hobby_entity(x["slug"], x["name"]) for x in ns if any(d["niche"] == x["slug"] for d in gd)],
                "breadcrumb": crumbs([(t["home"], HOME), (g["label"], u)])}, itemlist(gd, lang)]
         page(f"gift:{g['slug']}", lang, f"{P}gifts/{g['slug']}/index.html", f"{g['title']} | {BRAND}", g["intro"][:158], body,
              og_img=f"{BASE}/img/{gd[0]['slug']}/1.jpg", jsonld=ld)
@@ -443,7 +505,8 @@ def build_lang(lang):
         tl = [f'<li><a href="{{L}}gifts/{x}/">{e(gby[x]["label"])}</a></li>' for x in d.get("tags", []) if x in gby]
         tags = f'<ul class="tags"><li><b>{e(t["forr"])}:</b></li>{"".join(tl)}</ul>' if tl else ""
         gl = [g for g in guides if d["slug"] in g["designs"]]
-        guide_link = "".join(f'<p style="margin-top:18px"><a href="{{R}}{PREFIX[lbase(g["lang"])]}blog/{g["slug"]}/"><b>{e(t["read"])}:</b> {e(g["title"])}</a></p>' for g in gl)
+        hub_link = f'<p style="margin-top:18px"><a href="{{L}}niches/{n["slug"]}/"><b>{e(t["hub_all"].format(n=n["name"]))}</b> &rarr;</a></p>'
+        guide_link = hub_link + "".join(f'<p style="margin-top:18px"><a href="{{R}}{PREFIX[lbase(g["lang"])]}blog/{g["slug"]}/"><b>{e(t["read"])}:</b> {e(g["title"])}</a></p>' for g in gl)
         others = [x for x in ds if x["niche"] == d["niche"] and x is not d]
         if others:
             htitle, rest = t["more"].format(n=n["name"]), others
@@ -469,14 +532,20 @@ def build_lang(lang):
 <script>document.querySelectorAll('.thumbs button').forEach(function(b){{b.addEventListener('click',function(){{document.getElementById('mainimg').src=b.dataset.src;document.querySelectorAll('.thumbs button').forEach(function(x){{x.setAttribute('aria-current',x===b)}})}})}});</script>"""
         desc = d.get("seo_desc") or (d["summary"] + " " + d["body"][0])[:158]
         u = f"{HOME}designs/{d['slug']}/"
-        ld = {"@context": "https://schema.org", "@type": "WebPage", "name": d["name"], "inLanguage": lang, "description": desc,
+        ld = {"@context": "https://schema.org", "@type": "ItemPage", "@id": u, "url": u, "name": d.get("seo_title") or d["name"], "inLanguage": lang, "description": desc,
+              "isPartOf": {"@id": SITE_ID}, "publisher": {"@id": ORG_ID},
               "primaryImageOfPage": f"{BASE}/img/{d['slug']}/1.jpg",
+              "about": hobby_entity(n["slug"], n["name"]),
+              "mainEntity": {"@type": "VisualArtwork", "name": d["name"], "inLanguage": d["lang"], "description": d["summary"],
+                             "artform": "Print design", "artMedium": d["product"],
+                             "image": [f"{BASE}/img/{d['slug']}/{i[0]}.jpg" for i in imgs], "creator": {"@id": ORG_ID},
+                             "about": hobby_entity(n["slug"], n["name"]),
+                             "keywords": ", ".join([n["name"], d["product"]] + [gby[x]["label"] for x in d.get("tags", []) if x in gby])},
               "breadcrumb": crumbs([(t["home"], HOME), (n["name"], f"{HOME}niches/{n['slug']}/"), (d["name"], u)])}
         rr = "../" * (P.count("/") + 2)
-        extra = (f'<meta property="article:published_time" content="{TODAY}">\n<meta property="article:section" content="{e(n["name"])}">'
-                 f'\n<link rel="preload" as="image" href="{rr}img/{d["slug"]}/1.webp" fetchpriority="high">')
+        extra = f'<link rel="preload" as="image" href="{rr}img/{d["slug"]}/1.webp" fetchpriority="high">'
         page(f"design:{d['slug']}", lang, f"{P}designs/{d['slug']}/index.html", d.get("seo_title") or f"{d['name']} {d['product']} | {BRAND}",
-             desc, body, og_img=f"{BASE}/img/{d['slug']}/1.jpg", og_type="article", extra_head=extra, jsonld=ld)
+             desc, body, og_img=f"{BASE}/img/{d['slug']}/1.jpg", extra_head=extra, jsonld=ld)
 
     # ---------- guides written in this language
     for g in guides:
@@ -491,20 +560,35 @@ def build_lang(lang):
             elif k == "design": parts.append(inline_design(dby[v], lang))
             elif k == "a": parts.append(f'<p class="more-link"><a href="{{L}}{e(v[0])}">{e(v[1])} &rarr;</a></p>')
         cover = dimg[g["cover"]]
-        body = f"""<div class="phead"><div class="wrap"><div class="crumbs"><a href="{{L}}">{e(t['home'])}</a> / <a href="{{L}}blog/">Blog</a></div>
-<span class="eyebrow">{e(g['kicker'])} &middot; {e(t['cat_' + g.get('cat', 'gifts')])}</span><h1>{e(g['title'])}</h1></div></div>
-<main><div class="wrap prose">{''.join(parts)}</div>
-<div class="wrap" style="margin-top:48px"><div class="head"><h2>{e(t['more_posts'])}</h2></div><div class="guides">{''.join(gcard(x) for x in sorted([x for x in guides if x is not g], key=lambda x: lbase(x['lang']) != lang)[:3])}</div></div></main>"""
+        gn = guide_niche(g)
+        hub = nby.get(gn)
+        crumb_hub = f' / <a href="{{L}}niches/{hub["slug"]}/">{e(hub["name"])}</a>' if hub else ""
+        hub_more = f'<p class="more-link" style="margin-top:32px"><a href="{{L}}niches/{hub["slug"]}/">{e(t["hub_all"].format(n=hub["name"]))} &rarr;</a></p>' if hub else ""
+        # related posts: same hobby first, then same language, then the rest
+        rel = [x for x in guides if x is not g]
+        rel.sort(key=lambda x: (guide_niche(x) != gn or gn is None, lbase(x["lang"]) != lang))
+        body = f"""<div class="phead"><div class="wrap"><div class="crumbs"><a href="{{L}}">{e(t['home'])}</a> / <a href="{{L}}blog/">Blog</a>{crumb_hub}</div>
+<span class="eyebrow">{e(g['kicker'])} &middot; {e(t['cat_' + g.get('cat', 'gifts')])}</span><h1>{e(g['title'])}</h1>
+<p><small><time datetime="{g.get('date', TODAY)}">{g.get('date', TODAY)}</time> &middot; {e(BRAND)}</small></p></div></div>
+<main><div class="wrap prose">{''.join(parts)}{hub_more}</div>
+<div class="wrap" style="margin-top:48px"><div class="head"><h2>{e(t['more_posts'])}</h2></div><div class="guides">{''.join(gcard(x) for x in rel[:3])}</div></div></main>"""
         u = f"{HOME}blog/{g['slug']}/"
-        ld = [{"@context": "https://schema.org", "@type": "BlogPosting", "headline": g["title"], "inLanguage": g["lang"], "description": g["desc"],
-               "image": f"{BASE}/img/{cover['slug']}/1.jpg", "datePublished": g.get("date", TODAY),
-               "author": {"@type": "Organization", "name": BRAND},
-               "publisher": {"@type": "Organization", "name": BRAND, "logo": {"@type": "ImageObject", "url": BASE + "/img/brand/logo-512.png"}},
+        gd = [dby[s_] for s_ in g["designs"] if s_ in dby]
+        topics = [nby[x] for x in dict.fromkeys(d["niche"] for d in gd)]
+        trail = [(t["home"], HOME), ("Blog", f"{HOME}blog/")] + ([(hub["name"], f"{HOME}niches/{hub['slug']}/")] if hub else []) + [(g["title"], u)]
+        ld = [{"@context": "https://schema.org", "@type": "BlogPosting", "@id": u + "#article", "url": u, "headline": g["title"], "inLanguage": g["lang"], "description": g["desc"],
+               "image": f"{BASE}/img/{cover['slug']}/1.jpg", "datePublished": g.get("date", TODAY), "dateModified": g.get("updated", g.get("date", TODAY)),
+               "articleSection": t["cat_" + g.get("cat", "gifts")],
+               "author": {"@type": "Organization", "@id": ORG_ID, "name": BRAND, "url": BASE + "/"},
+               "publisher": {"@type": "Organization", "@id": ORG_ID, "name": BRAND, "logo": {"@type": "ImageObject", "url": BASE + "/img/brand/logo-512.png"}},
+               "isPartOf": {"@type": "Blog", "@id": f"{HOME}blog/#blog", "name": f"{BRAND} Blog"},
+               "about": [hobby_entity(x["slug"], x["name"]) for x in topics],
+               "mentions": [{"@type": "VisualArtwork", "name": d["name"], "url": f"{HOME}designs/{d['slug']}/"} for d in gd],
                "mainEntityOfPage": u},
-              {"@context": "https://schema.org", **crumbs([(t["home"], HOME), (g["title"], u)])}]
+              {"@context": "https://schema.org", **crumbs(trail)}]
         page(f"guide:{g['slug']}", lang, f"{P}blog/{g['slug']}/index.html", g["title"], g["desc"], body,
              og_img=f"{BASE}/img/{cover['slug']}/1.jpg", og_type="article", html_lang=g["lang"],
-             extra_head=f'<meta property="article:published_time" content="{g.get("date", TODAY)}">', jsonld=ld)
+             extra_head=f'<meta property="article:published_time" content="{g.get("date", TODAY)}">' + (f'\n<meta property="article:section" content="{e(hub["name"])}">' if hub else ""), jsonld=ld)
 
     # ---------- blog index
     def sec(title, posts):
@@ -514,7 +598,7 @@ def build_lang(lang):
     body = f"""<div class="phead"><div class="wrap"><div class="crumbs"><a href="{{L}}">{e(t['home'])}</a> / Blog</div>
 <span class="eyebrow">Blog</span><h1>{e(t['blog_title'])}</h1><p>{e(t['guides_p'])}</p></div></div>
 <main><div class="wrap">{sec(t['cat_hobbies'], [x for x in own if x.get('cat') == 'hobbies'])}{sec(t['cat_gifts'], [x for x in own if x.get('cat') != 'hobbies'])}{sec(t['other_lang'], oth)}</div></main>"""
-    ld = [{"@context": "https://schema.org", "@type": "Blog", "name": f"{BRAND} Blog", "inLanguage": lang, "url": f"{HOME}blog/",
+    ld = [{"@context": "https://schema.org", "@type": "Blog", "@id": f"{HOME}blog/#blog", "name": f"{BRAND} Blog", "inLanguage": lang, "url": f"{HOME}blog/", "publisher": {"@id": ORG_ID},
            "blogPost": [{"@type": "BlogPosting", "headline": x["title"], "url": f"{BASE}/{PREFIX[lbase(x['lang'])]}blog/{x['slug']}/", "inLanguage": x["lang"]} for x in guides]}]
     page("blog", lang, f"{P}blog/index.html", f"{t['blog_title']} | {BRAND}", t["blog_desc"], body, jsonld=ld)
 
@@ -537,7 +621,7 @@ def build_lang(lang):
 <h2>{e(L['priv'])}</h2><p>{e(L['p1'])}</p>
 <p><b>{e(L['host'])}</b> {e(L['p2'])} <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">{e(L['gh'])}</a>.</p>
 <p><b>{e(L['links'])}</b> {e(L['p3'])}</p><p><b>{e(L['rights'])}</b> {e(L['p4'])}</p>
-<h2>{e(L['tm'])}</h2><p>{e(L['p5'])}</p><p><small>{e(L['upd'])}: {TODAY}</small></p>
+<h2>{e(L['tm'])}</h2><p>{e(L['p5'])}</p><p><small>{e(L['upd'])}: {cfg.get('legal_updated', '2026-11-29')}</small></p>
 </div></main>"""
     page("legal", lang, f"{P}legal/index.html", f"{L['t']} | {BRAND}", f"{L['t']}: {BRAND}.", body)
 
@@ -555,13 +639,13 @@ def main():
     urls = finalize()
     sm = ['<?xml version="1.0" encoding="UTF-8"?>',
           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">']
-    for u, key, alts in urls:
+    for u, key, alts, lm in urls:
         imgs = ""
         if key.startswith("design:"):
             d = next(x for x in base_designs if x["slug"] == key[7:])
             imgs = "".join(f"<image:image><image:loc>{BASE}/img/{d['slug']}/{i[0]}.jpg</image:loc></image:image>" for i in d["_imgs"])
         al = "".join(f'<xhtml:link rel="alternate" hreflang="{l}" href="{a}"/>' for l, a in alts.items()) if len(alts) > 1 else ""
-        sm.append(f"<url><loc>{u}</loc><lastmod>{TODAY}</lastmod>{al}{imgs}</url>")
+        sm.append(f"<url><loc>{u}</loc><lastmod>{lm}</lastmod>{al}{imgs}</url>")
     sm.append("</urlset>")
     open(os.path.join(OUT, "sitemap.xml"), "w").write("\n".join(sm) + "\n")
     open(os.path.join(OUT, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n")
