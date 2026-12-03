@@ -1,5 +1,702 @@
 [
   {
+    "slug": "how-to-choose-the-right-gift",
+    "lang": "en-GB",
+    "cat": "gifts",
+    "date": "2026-12-03",
+    "cover": "darts-180",
+    "kicker": "Gift guide",
+    "title": "How to choose the right gift: a simple 5-question method",
+    "desc": "Stuck on what to buy? Five questions that help you choose a gift someone will actually use, plus the mistakes to avoid and how to set a budget.",
+    "designs": [
+      "im-only-here-for-the-180s",
+      "my-allotment-is-where-im-happiest"
+    ],
+    "blocks": [
+      [
+        "p",
+        "Most bad gifts aren't bad because of money. They miss because they were bought for an imaginary person: a generic dad, a generic colleague, a generic gardener. The fix is to think about the real person for five minutes before you open a shop. These five questions do most of the work."
+      ],
+      [
+        "h2",
+        "1. What do they spend their free time on?"
+      ],
+      [
+        "p",
+        "This is the best shortcut there is. A hobby tells you what someone values, what they already own and what wears out. A darts player, an allotment holder or a sauna regular will be delighted by something that fits their routine, even if it costs very little."
+      ],
+      [
+        "h2",
+        "2. What do they complain about?"
+      ],
+      [
+        "p",
+        "Cold hands at the plot. A darts case that won't close. Never having time for a proper breakfast. Small, repeated annoyances are gift ideas in disguise. Listen in the weeks before a birthday or Christmas and write them down on your phone."
+      ],
+      [
+        "h2",
+        "3. What would they never buy for themselves?"
+      ],
+      [
+        "p",
+        "Many people own the cheap version of something they use every day: a flimsy flask, worn gloves, an old towel. The better version feels like a treat because they wouldn't justify it themselves."
+      ],
+      [
+        "h2",
+        "4. Will it make them laugh, help them or create a memory?"
+      ],
+      [
+        "p",
+        "Good gifts usually do at least one of these. A useful tool helps. A ticket, a course or a day out creates a memory. A funny shirt about their hobby makes them laugh, and gets worn at the very place they love most."
+      ],
+      [
+        "design",
+        "im-only-here-for-the-180s"
+      ],
+      [
+        "h2",
+        "5. Is it about them or about you?"
+      ],
+      [
+        "p",
+        "A gift that pushes your taste, your hobby or your idea of self-improvement rarely lands. Gym memberships and diet books are the classic examples. If you're unsure, ask: would they have picked this?"
+      ],
+      [
+        "h2",
+        "How much should you spend?"
+      ],
+      [
+        "p",
+        "Set the budget first, then choose. A thoughtful gift under £20 almost always beats an expensive one that misses. For groups and Secret Santa, agree a limit in advance so nobody feels awkward."
+      ],
+      [
+        "h2",
+        "Mistakes to avoid"
+      ],
+      [
+        "ul",
+        [
+          "Buying specialist kit (darts, rods, replicas) without knowing their exact preferences.",
+          "Guessing clothing sizes: check a label or ask someone close to them.",
+          "Leaving it too late: popular items sell out and delivery slows down in December.",
+          "Forgetting a gift receipt."
+        ]
+      ],
+      [
+        "h2",
+        "Still stuck?"
+      ],
+      [
+        "p",
+        "Pick their favourite hobby and browse ideas built around it. Our gift guides cover darts, allotment gardening, ice fishing, sauna and airsoft."
+      ],
+      [
+        "design",
+        "my-allotment-is-where-im-happiest"
+      ],
+      [
+        "a",
+        [
+          "blog/christmas-gifts-for-hobby-lovers/",
+          "Christmas gifts for people with a hobby"
+        ]
+      ],
+      [
+        "a",
+        [
+          "blog/gifts-for-people-who-have-everything/",
+          "Gifts for people who have everything"
+        ]
+      ]
+    ]
+  },
+  {
+    "slug": "history-of-gift-giving",
+    "lang": "en-GB",
+    "cat": "gifts",
+    "date": "2026-12-03",
+    "cover": "allotment",
+    "kicker": "Gift history",
+    "title": "The history of gift-giving: from Roman Saturnalia to Christmas stockings",
+    "desc": "Why do we give gifts at Christmas? A short history of gift-giving, from Roman Saturnalia and New Year gifts to St Nicholas, the Victorians and wrapping paper.",
+    "designs": [],
+    "blocks": [
+      [
+        "p",
+        "Giving gifts is one of the oldest human habits. Long before shops and wrapping paper, people exchanged food, tools and small objects to build friendships, settle debts and mark the turning of the year. Here is how that habit became the Christmas tradition we know."
+      ],
+      [
+        "h2",
+        "Gifts as social glue"
+      ],
+      [
+        "p",
+        "Anthropologists have long argued that gifts are never quite free. In his 1925 essay The Gift, the French sociologist Marcel Mauss described how giving, receiving and giving back keeps communities tied together. Anyone who has worried about whether a present is \"too much\" will recognise the idea."
+      ],
+      [
+        "h2",
+        "Ancient Rome: Saturnalia and New Year gifts"
+      ],
+      [
+        "p",
+        "In December the Romans celebrated Saturnalia, a festival of feasting, games and role reversal. Friends exchanged small gifts such as candles and little clay or wax figurines. A few weeks later, at the New Year, Romans gave strenae: branches, sweets and coins for good luck. The word survives in the Italian strenna and the French étrennes."
+      ],
+      [
+        "h2",
+        "The Magi and the Christian story"
+      ],
+      [
+        "p",
+        "Christianity added its own gift story: the three wise men bringing gold, frankincense and myrrh. For centuries, many countries linked gift-giving with Epiphany on 6 January rather than Christmas Day, and some still do. In Italy, La Befana brings sweets on the night of 5 January."
+      ],
+      [
+        "h2",
+        "St Nicholas and the gift-bringers"
+      ],
+      [
+        "p",
+        "Nicholas, a 4th-century bishop of Myra in what is now Turkey, became famous for secret generosity. His feast day on 6 December turned into a children's gift day across Europe. During the Reformation, Protestant regions moved gifts to Christmas and gave the job to the Christ Child, the Christkind still found in German-speaking countries. Dutch Sinterklaas travelled to New York and slowly became Santa Claus."
+      ],
+      [
+        "h2",
+        "The Victorians make Christmas"
+      ],
+      [
+        "p",
+        "Much of the modern British Christmas took shape in the 19th century. Charles Dickens published A Christmas Carol in 1843, the same year the first commercial Christmas card was sold. Royal family pictures made the Christmas tree fashionable, and gifts moved from the New Year to Christmas Day. Boxing Day takes its name from the Christmas boxes given to servants and tradespeople."
+      ],
+      [
+        "h2",
+        "Stockings, wrapping paper and shopping"
+      ],
+      [
+        "p",
+        "Hanging stockings by the fire spread with the Santa Claus story in the 1800s. Decorative wrapping paper became popular in the early 20th century, and department stores turned December into the biggest shopping month of the year. Today the habit is global, but the core idea is the old one: a gift says \"I know you\"."
+      ],
+      [
+        "h2",
+        "What history tells us about good gifts"
+      ],
+      [
+        "ul",
+        [
+          "The oldest gifts were small and personal: a candle, a sweet, a figurine.",
+          "Gifts were tied to the things people actually did and celebrated.",
+          "The thought counted more than the price, which is still true."
+        ]
+      ],
+      [
+        "p",
+        "That's why hobby gifts work so well: they show you know what someone loves."
+      ],
+      [
+        "a",
+        [
+          "blog/how-to-choose-the-right-gift/",
+          "How to choose the right gift: a 5-question method"
+        ]
+      ],
+      [
+        "a",
+        [
+          "blog/christmas-gifts-for-hobby-lovers/",
+          "Christmas gifts for people with a hobby"
+        ]
+      ]
+    ]
+  },
+  {
+    "slug": "gifts-for-people-who-have-everything",
+    "lang": "en-GB",
+    "cat": "gifts",
+    "date": "2026-12-03",
+    "cover": "ice-fishing",
+    "kicker": "Gift guide",
+    "title": "Gifts for people who have everything: 10 ideas that still feel personal",
+    "desc": "What to buy for someone who has everything: experiences, consumables, upgrades and hobby gifts that feel personal, with ideas for dads, grandparents and partners.",
+    "designs": [
+      "id-rather-be-ice-fishing",
+      "im-only-here-for-the-180s",
+      "my-allotment-is-where-im-happiest"
+    ],
+    "blocks": [
+      [
+        "p",
+        "\"I don't need anything\" usually means \"I already bought what I wanted\". People who have everything still enjoy gifts; they just don't need more stuff. The trick is to give something they'll use up, experience or wear with a smile."
+      ],
+      [
+        "h2",
+        "Things they'll use up"
+      ],
+      [
+        "h3",
+        "1. A treat they never buy"
+      ],
+      [
+        "p",
+        "Really good coffee, local honey, a bottle from a small distillery or a box of the chocolates they always stop to look at."
+      ],
+      [
+        "h3",
+        "2. Supplies for their hobby"
+      ],
+      [
+        "p",
+        "Hobbies eat consumables: flights and shafts for darts, seeds and twine for the allotment, line and jigs for fishing. Nobody ever has too many."
+      ],
+      [
+        "h2",
+        "Experiences"
+      ],
+      [
+        "h3",
+        "3. A day doing their favourite thing, but better"
+      ],
+      [
+        "p",
+        "A guided fishing trip, a spa day with sauna rituals, a coaching session, or tickets to a big match or tournament."
+      ],
+      [
+        "h3",
+        "4. A class they'd never book"
+      ],
+      [
+        "p",
+        "Bread baking, fruit tree pruning, cocktail making or a photography walk. Even better if you go together."
+      ],
+      [
+        "h3",
+        "5. Time"
+      ],
+      [
+        "p",
+        "A handwritten voucher for a day of help in the garden, a cooked dinner or a lift to every league night in January. Free and often the gift people remember most."
+      ],
+      [
+        "h2",
+        "Upgrades"
+      ],
+      [
+        "h3",
+        "6. The good version of something they use daily"
+      ],
+      [
+        "p",
+        "A better flask, warmer gloves, a proper towel or a sharp kitchen knife. Look at what is worn out, not what is missing."
+      ],
+      [
+        "h3",
+        "7. Repair or restore something they love"
+      ],
+      [
+        "p",
+        "Re-soling favourite boots, reframing an old photo or servicing a bike. It shows real attention."
+      ],
+      [
+        "h2",
+        "Things that make them laugh"
+      ],
+      [
+        "h3",
+        "8. A shirt about their hobby"
+      ],
+      [
+        "p",
+        "People who have everything rarely own a jumper that sums up their passion in one line. It's the kind of gift that gets worn to the club, the plot or the lake."
+      ],
+      [
+        "design",
+        "id-rather-be-ice-fishing"
+      ],
+      [
+        "design",
+        "im-only-here-for-the-180s"
+      ],
+      [
+        "h3",
+        "9. A framed map or photo of their favourite place"
+      ],
+      [
+        "p",
+        "Their lake, their pub, their allotment plot or the town they grew up in."
+      ],
+      [
+        "h2",
+        "Giving back"
+      ],
+      [
+        "h3",
+        "10. A donation in their name"
+      ],
+      [
+        "p",
+        "Choose a cause linked to what they love: a wildlife trust for the gardener, a lake conservation group for the angler, a local youth club for the darts player."
+      ],
+      [
+        "h2",
+        "Quick tips"
+      ],
+      [
+        "ul",
+        [
+          "Ask their partner or friends what they've mentioned lately.",
+          "Avoid clutter: if you can't picture where it lives in their home, skip it.",
+          "Add a short handwritten note. It turns a small gift into a personal one."
+        ]
+      ],
+      [
+        "design",
+        "my-allotment-is-where-im-happiest"
+      ],
+      [
+        "a",
+        [
+          "blog/how-to-choose-the-right-gift/",
+          "How to choose the right gift"
+        ]
+      ]
+    ]
+  },
+  {
+    "slug": "gifts-for-dad-who-wants-nothing",
+    "lang": "en-GB",
+    "cat": "gifts",
+    "date": "2026-12-03",
+    "cover": "darts-180",
+    "kicker": "Gift guide",
+    "title": "What to get a dad who says he wants nothing: 9 ideas",
+    "desc": "Gift ideas for the dad who says he wants nothing: practical upgrades, time together, hobby gifts and funny shirts for darts, fishing and garden-loving dads.",
+    "designs": [
+      "im-only-here-for-the-180s",
+      "id-rather-be-ice-fishing",
+      "my-allotment-is-where-im-happiest"
+    ],
+    "blocks": [
+      [
+        "p",
+        "Every family has one: the dad who answers \"nothing, I'm fine\" to every gift question. He means it, but he still enjoys being thought of. The best gifts for him are low-fuss, useful and connected to what he already loves doing."
+      ],
+      [
+        "h2",
+        "Start with his hobby"
+      ],
+      [
+        "p",
+        "What does he do on a Saturday? Darts at the pub, a morning at the allotment, hours on a frozen lake? That's where to look. Gifts built around a hobby never feel like clutter."
+      ],
+      [
+        "h3",
+        "1. A shirt or jumper about his hobby"
+      ],
+      [
+        "p",
+        "Dads who want nothing still wear the funny jumper every week. Pick a line he'd say himself."
+      ],
+      [
+        "design",
+        "im-only-here-for-the-180s"
+      ],
+      [
+        "design",
+        "id-rather-be-ice-fishing"
+      ],
+      [
+        "h3",
+        "2. Kit that wears out"
+      ],
+      [
+        "p",
+        "Gloves, flights, fishing line, seeds, a new tool to replace the one held together with tape."
+      ],
+      [
+        "h3",
+        "3. Tickets"
+      ],
+      [
+        "p",
+        "A darts night, a match, a show or a fishing trip with a guide. Buy two and go with him."
+      ],
+      [
+        "h2",
+        "Practical upgrades"
+      ],
+      [
+        "h3",
+        "4. A better flask or travel mug"
+      ],
+      [
+        "p",
+        "For the plot, the bank, the car or the stands."
+      ],
+      [
+        "h3",
+        "5. Warm socks and proper gloves"
+      ],
+      [
+        "p",
+        "Unexciting? Maybe. Used every single day of winter? Definitely."
+      ],
+      [
+        "h3",
+        "6. Something fixed or serviced"
+      ],
+      [
+        "p",
+        "Book his car valet, sharpen his tools or get his favourite watch serviced."
+      ],
+      [
+        "h2",
+        "Time together"
+      ],
+      [
+        "h3",
+        "7. A day out, planned by you"
+      ],
+      [
+        "p",
+        "Pick the place, drive, pay for lunch. The planning is the gift."
+      ],
+      [
+        "h3",
+        "8. A photo book"
+      ],
+      [
+        "p",
+        "Old family photos, his best catches, the allotment through the seasons. Dads who want nothing are often the most moved by these."
+      ],
+      [
+        "h3",
+        "9. A cooked breakfast voucher"
+      ],
+      [
+        "p",
+        "Redeemable on any Sunday. Simple, cheap and always used."
+      ],
+      [
+        "h2",
+        "Quick tips"
+      ],
+      [
+        "ul",
+        [
+          "Ask Mum, his mates or his club teammates what he's been talking about.",
+          "Check his size on a shirt he already wears often.",
+          "Order early in December for Christmas, or in May for Father's Day."
+        ]
+      ],
+      [
+        "design",
+        "my-allotment-is-where-im-happiest"
+      ],
+      [
+        "a",
+        [
+          "gifts/for-dad/",
+          "All our gifts for dads with a hobby"
+        ]
+      ],
+      [
+        "a",
+        [
+          "blog/gifts-for-people-who-have-everything/",
+          "Gifts for people who have everything"
+        ]
+      ]
+    ]
+  },
+  {
+    "slug": "warum-schenken-wir-zu-weihnachten",
+    "lang": "de",
+    "cat": "gifts",
+    "date": "2026-12-03",
+    "cover": "sauna-aufguss",
+    "kicker": "Geschichte",
+    "title": "Warum schenken wir uns zu Weihnachten etwas? Nikolaus, Christkind und Co.",
+    "desc": "Woher kommt die Tradition der Weihnachtsgeschenke? Von den Römern über den heiligen Nikolaus und Luthers Christkind bis zum Weihnachtsmann: eine kurze Geschichte.",
+    "designs": [
+      "ich-komme-nur-zum-aufguss",
+      "rentner-2027"
+    ],
+    "blocks": [
+      [
+        "p",
+        "Geschenke unter dem Baum gehören für die meisten zu Weihnachten wie Plätzchen und Lichterketten. Doch die Tradition ist viel älter als der Christbaum. Eine kurze Reise durch die Geschichte des Schenkens."
+      ],
+      [
+        "h2",
+        "Die Römer: Saturnalien und Neujahrsgaben"
+      ],
+      [
+        "p",
+        "Im Dezember feierten die Römer die Saturnalien, ein Fest mit Festessen, Spielen und kleinen Geschenken wie Kerzen und Figürchen aus Ton oder Wachs. Zum neuen Jahr gab es Glücksgaben, die strenae: Zweige, Süßes und Münzen."
+      ],
+      [
+        "h2",
+        "Die Heiligen Drei Könige"
+      ],
+      [
+        "p",
+        "Die christliche Geschichte bringt die Gaben der Weisen aus dem Morgenland: Gold, Weihrauch und Myrrhe. Lange Zeit wurde vielerorts eher am Dreikönigstag beschenkt als an Weihnachten."
+      ],
+      [
+        "h2",
+        "Der heilige Nikolaus"
+      ],
+      [
+        "p",
+        "Nikolaus von Myra lebte im 4. Jahrhundert und galt als großzügiger Helfer, der heimlich schenkte. Sein Gedenktag am 6. Dezember wurde in Europa zum Geschenktag für Kinder. Deshalb stellen Kinder in Deutschland bis heute am Vorabend ihre Stiefel vor die Tür."
+      ],
+      [
+        "h2",
+        "Luther und das Christkind"
+      ],
+      [
+        "p",
+        "In der Reformationszeit lehnten die Protestanten die Heiligenverehrung ab. Martin Luther und seine Anhänger verlegten die Bescherung auf Weihnachten und machten das Christkind zum Gabenbringer. Ironischerweise ist das Christkind heute vor allem im katholischen Süden und in Österreich zu Hause."
+      ],
+      [
+        "h2",
+        "Der Weihnachtsmann"
+      ],
+      [
+        "p",
+        "Über niederländische Auswanderer kam der Sinterklaas nach Amerika und wurde dort im 19. Jahrhundert zum Santa Claus. Als Weihnachtsmann kehrte er nach Europa zurück und ist heute vor allem im Norden und Osten Deutschlands der Gabenbringer."
+      ],
+      [
+        "h2",
+        "Die Bescherung am Heiligabend"
+      ],
+      [
+        "p",
+        "Im 19. Jahrhundert wurde Weihnachten zum Familienfest im bürgerlichen Wohnzimmer, mit Tannenbaum, Liedern und Bescherung am Abend des 24. Dezember. In vielen anderen Ländern wird dagegen erst am Morgen des 25. Dezember ausgepackt."
+      ],
+      [
+        "h2",
+        "Was das für gute Geschenke heißt"
+      ],
+      [
+        "ul",
+        [
+          "Die ältesten Geschenke waren klein und persönlich.",
+          "Geschenke passten zu dem, was die Menschen im Alltag taten und feierten.",
+          "Der Gedanke zählt mehr als der Preis."
+        ]
+      ],
+      [
+        "p",
+        "Deshalb kommen Geschenke rund um ein Hobby so gut an: Sie zeigen, dass man den anderen wirklich kennt."
+      ],
+      [
+        "design",
+        "ich-komme-nur-zum-aufguss"
+      ],
+      [
+        "design",
+        "rentner-2027"
+      ],
+      [
+        "a",
+        [
+          "blog/geschenke-fuer-saunagaenger/",
+          "Geschenke für Saunagänger"
+        ]
+      ],
+      [
+        "a",
+        [
+          "blog/geschenke-zum-ruhestand/",
+          "Geschenke zum Ruhestand"
+        ]
+      ]
+    ]
+  },
+  {
+    "slug": "storia-dei-regali-di-natale",
+    "lang": "it",
+    "cat": "gifts",
+    "date": "2026-12-03",
+    "cover": "airsoft-weekend",
+    "kicker": "Storia",
+    "title": "Perché ci facciamo i regali a Natale? Dalla strenna romana alla Befana",
+    "desc": "Da dove viene la tradizione dei regali di Natale? Dai Saturnali e dalle strenne romane a San Nicola, Babbo Natale e la Befana: una breve storia.",
+    "designs": [
+      "my-weekend-plan-airsoft"
+    ],
+    "blocks": [
+      [
+        "p",
+        "I regali sotto l'albero sembrano una tradizione di sempre, ma la storia del dono è molto più antica del Natale come lo conosciamo. Ecco come è nata."
+      ],
+      [
+        "h2",
+        "I Romani: Saturnali e strenne"
+      ],
+      [
+        "p",
+        "A dicembre i Romani festeggiavano i Saturnali, con banchetti, giochi e piccoli doni come candele e statuette di argilla o cera. Per il nuovo anno si scambiavano le strenae: rami di buon augurio, dolci e monete. Da qui viene la parola strenna, ancora usata per i regali di fine anno."
+      ],
+      [
+        "h2",
+        "I Re Magi"
+      ],
+      [
+        "p",
+        "Il racconto cristiano aggiunge i doni dei Magi: oro, incenso e mirra. Per secoli in molti paesi i regali erano legati all'Epifania più che al giorno di Natale."
+      ],
+      [
+        "h2",
+        "San Nicola"
+      ],
+      [
+        "p",
+        "Nicola, vescovo di Myra nel IV secolo, era famoso per la sua generosità discreta. Le sue reliquie si trovano a Bari dal 1087, e la sua festa del 6 dicembre è ancora un giorno di doni in alcune zone d'Italia, come a Trieste e in Alto Adige."
+      ],
+      [
+        "h2",
+        "La Befana"
+      ],
+      [
+        "p",
+        "In Italia la tradizione più amata resta la Befana, la vecchina che nella notte tra il 5 e il 6 gennaio riempie le calze dei bambini di dolci, o di carbone per chi è stato cattivo. Il nome deriva proprio da Epifania."
+      ],
+      [
+        "h2",
+        "Babbo Natale e Gesù Bambino"
+      ],
+      [
+        "p",
+        "In molte famiglie italiane i regali li portava Gesù Bambino. Nel Novecento si è diffuso Babbo Natale, nato in America dal Sinterklaas olandese, e oggi i due convivono con la Befana."
+      ],
+      [
+        "h2",
+        "Cosa ci insegna la storia"
+      ],
+      [
+        "ul",
+        [
+          "I primi regali erano piccoli e personali.",
+          "Erano legati a ciò che le persone facevano e festeggiavano.",
+          "Il pensiero conta più del prezzo."
+        ]
+      ],
+      [
+        "p",
+        "Per questo i regali legati a un hobby funzionano così bene: dimostrano che conosci davvero chi li riceve."
+      ],
+      [
+        "design",
+        "my-weekend-plan-airsoft"
+      ],
+      [
+        "a",
+        [
+          "blog/regali-per-giocatori-di-softair/",
+          "Regali per chi gioca a softair"
+        ]
+      ]
+    ]
+  },
+  {
     "slug": "christmas-gifts-for-hobby-lovers",
     "lang": "en-GB",
     "cat": "gifts",
