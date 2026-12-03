@@ -125,24 +125,51 @@ ABOUT = {
 }
 
 LEGAL = {
- "en": dict(t="Imprint & privacy", imp="Imprint", resp="Responsible for the content of this website:", label=f"{BRAND} is a design label. Products are sold and shipped by Amazon, which is the seller of record and is responsible for orders, payment, delivery and returns.",
-   priv="Privacy", p1="This website does not use cookies, analytics, advertising trackers or contact forms, and it does not collect personal data from you. It only remembers your language choice in your own browser if you close the language bar.",
-   host="Hosting.", p2="The site is hosted on GitHub Pages (GitHub, Inc., USA). When you open a page, GitHub processes technical data such as your IP address in server logs to deliver the site and keep it secure.", gh="GitHub Privacy Statement",
-   links="Links to Amazon and Pinterest.", p3="Buttons on this site link to Amazon product pages and to Pinterest. Once you follow a link, the privacy policy of that site applies. The links are plain links, not affiliate links.",
-   rights="Your rights.", p4="If you have a question about your data, write to the email address above.", tm="Trademarks",
-   p5=f"Amazon is a trademark of Amazon.com, Inc. or its affiliates. {BRAND} is not affiliated with or endorsed by Amazon or Pinterest. All designs on this site are original artwork.", upd="Last updated", name="[Full name]", addr="[Postal address, Morocco]", mail="[contact email to be added]"),
- "de": dict(t="Impressum & Datenschutz", imp="Impressum", resp="Verantwortlich für den Inhalt dieser Website:", label=f"{BRAND} ist ein Design-Label. Die Produkte werden von Amazon verkauft und versendet. Amazon ist Verkäufer und für Bestellung, Zahlung, Lieferung und Rückgabe zuständig.",
-   priv="Datenschutz", p1="Diese Website verwendet keine Cookies, keine Analyse- oder Werbe-Tracker und keine Kontaktformulare und erhebt keine personenbezogenen Daten von dir. Sie speichert nur deine Sprachwahl in deinem eigenen Browser, wenn du die Sprachleiste schließt.",
-   host="Hosting.", p2="Die Website wird bei GitHub Pages (GitHub, Inc., USA) gehostet. Beim Aufruf einer Seite verarbeitet GitHub technische Daten wie deine IP-Adresse in Server-Logs, um die Seite auszuliefern und abzusichern.", gh="Datenschutzerklärung von GitHub",
-   links="Links zu Amazon und Pinterest.", p3="Schaltflächen auf dieser Website verlinken auf Amazon Produktseiten und auf Pinterest. Sobald du einem Link folgst, gilt die Datenschutzerklärung der jeweiligen Seite. Es handelt sich um einfache Links, keine Affiliate-Links.",
-   rights="Deine Rechte.", p4="Bei Fragen zu deinen Daten schreib an die oben genannte E-Mail-Adresse.", tm="Marken",
-   p5=f"Amazon ist eine Marke von Amazon.com, Inc. oder verbundenen Unternehmen. {BRAND} steht in keiner Verbindung zu Amazon oder Pinterest und wird von ihnen nicht unterstützt. Alle Motive auf dieser Website sind eigene Originalentwürfe.", upd="Stand", name="[Vollständiger Name]", addr="[Postanschrift, Marokko]", mail="[Kontakt-E-Mail folgt]"),
- "it": dict(t="Note legali e privacy", imp="Note legali", resp="Responsabile dei contenuti di questo sito:", label=f"{BRAND} è un marchio di design. I prodotti sono venduti e spediti da Amazon, che è il venditore ed è responsabile di ordini, pagamenti, consegne e resi.",
-   priv="Privacy", p1="Questo sito non usa cookie, strumenti di analisi, tracker pubblicitari o moduli di contatto e non raccoglie i tuoi dati personali. Ricorda solo la tua scelta di lingua nel tuo browser se chiudi la barra della lingua.",
-   host="Hosting.", p2="Il sito è ospitato su GitHub Pages (GitHub, Inc., USA). Quando apri una pagina, GitHub tratta dati tecnici come il tuo indirizzo IP nei log del server per fornire il sito e proteggerlo.", gh="Informativa privacy di GitHub",
-   links="Link ad Amazon e Pinterest.", p3="I pulsanti di questo sito portano alle pagine prodotto di Amazon e a Pinterest. Quando segui un link, si applica l'informativa privacy di quel sito. Sono link semplici, non link di affiliazione.",
-   rights="I tuoi diritti.", p4="Per domande sui tuoi dati scrivi all'indirizzo email indicato sopra.", tm="Marchi",
-   p5=f"Amazon è un marchio di Amazon.com, Inc. o delle sue affiliate. {BRAND} non è affiliato né approvato da Amazon o Pinterest. Tutte le grafiche di questo sito sono opere originali.", upd="Ultimo aggiornamento", name="[Nome e cognome]", addr="[Indirizzo postale, Marocco]", mail="[email di contatto da aggiungere]"),
+ "en": dict(t="Terms & privacy",
+   site_h="About this website", site_p=f"This website is the showcase of {BRAND}, a design label for funny, original hobby shirts. It does not sell anything itself. Every product button links to Amazon, where the products are printed on demand through Merch on Demand. Amazon is the seller of record and handles orders, payment, delivery, returns and customer service.",
+   contact="Contact.", contact_p="The easiest way to reach us is a message to our Pinterest profile:",
+   terms_h="Terms of use",
+   terms=["You may browse and share the pages of this website for personal, non-commercial use.",
+     "All designs, texts and photos on this website are original works of the label and are protected by copyright. Please do not copy, print or resell them without written permission.",
+     "Product names, prices, sizes, colours and availability are set by Amazon and can change at any time. The information on the Amazon product page at the time of your order is what counts.",
+     "We take care with the content of this website but cannot guarantee that it is always complete, current or free of errors. We are not responsible for the content of external websites we link to.",
+     "Any purchase is a contract between you and Amazon under Amazon's own conditions of sale. These terms do not limit any rights you have under the consumer law of your country."],
+   priv="Privacy", p1="This website does not use cookies, analytics, advertising trackers, social media plugins or contact forms, and it does not collect or store personal data from you. If you close the language bar, your choice is saved only in your own browser (local storage) so the bar does not come back. You can clear it at any time in your browser settings.",
+   host="Hosting.", p2="The site is hosted on GitHub Pages (GitHub, Inc., USA). When you open a page, GitHub processes technical data such as your IP address in server logs to deliver the site and keep it secure. We have no access to those logs.", gh="GitHub Privacy Statement",
+   search="Search engines.", p_search="We use Google Search Console to see how the site appears in Google search results. It works with aggregated search data from Google and does not place any code or cookie on this website.",
+   links="Links to Amazon and Pinterest.", p3="Buttons on this site link to Amazon product pages and to Pinterest. Nothing is sent to those sites until you click. Once you follow a link, the privacy policy of that site applies. The links are plain links, not affiliate links.",
+   rights="Your rights.", p4="Because this website does not collect personal data, there is nothing we hold about you. For questions about orders or your Amazon account, please contact Amazon customer service.", tm="Trademarks",
+   p5=f"Amazon is a trademark of Amazon.com, Inc. or its affiliates. Pinterest is a trademark of Pinterest, Inc. {BRAND} is not affiliated with or endorsed by Amazon or Pinterest.", upd="Last updated"),
+ "de": dict(t="Nutzungsbedingungen & Datenschutz",
+   site_h="Über diese Website", site_p=f"Diese Website ist das Schaufenster von {BRAND}, einem Design-Label für lustige, originelle Hobby-Shirts. Hier wird nichts direkt verkauft. Jede Produktschaltfläche führt zu Amazon, wo die Produkte über Merch on Demand auf Bestellung gedruckt werden. Amazon ist Verkäufer und für Bestellung, Zahlung, Lieferung, Rückgabe und Kundenservice zuständig.",
+   contact="Kontakt.", contact_p="Am einfachsten erreichst du uns über eine Nachricht an unser Pinterest Profil:",
+   terms_h="Nutzungsbedingungen",
+   terms=["Du darfst die Seiten dieser Website für private, nicht kommerzielle Zwecke ansehen und teilen.",
+     "Alle Motive, Texte und Fotos auf dieser Website sind eigene Werke des Labels und urheberrechtlich geschützt. Bitte nicht ohne schriftliche Erlaubnis kopieren, drucken oder weiterverkaufen.",
+     "Produktnamen, Preise, Größen, Farben und Verfügbarkeit legt Amazon fest. Sie können sich jederzeit ändern. Maßgeblich sind die Angaben auf der Amazon Produktseite zum Zeitpunkt deiner Bestellung.",
+     "Wir erstellen die Inhalte dieser Website mit Sorgfalt, können aber nicht garantieren, dass sie immer vollständig, aktuell und fehlerfrei sind. Für Inhalte externer Websites, auf die wir verlinken, sind deren Betreiber verantwortlich.",
+     "Ein Kauf ist ein Vertrag zwischen dir und Amazon zu den Verkaufsbedingungen von Amazon. Diese Bedingungen schränken deine gesetzlichen Verbraucherrechte nicht ein."],
+   priv="Datenschutz", p1="Diese Website verwendet keine Cookies, keine Analyse- oder Werbe-Tracker, keine Social-Media-Plugins und keine Kontaktformulare und erhebt oder speichert keine personenbezogenen Daten von dir. Wenn du die Sprachleiste schließt, wird diese Wahl nur in deinem eigenen Browser (Local Storage) gespeichert, damit die Leiste nicht wieder erscheint. Du kannst sie jederzeit in deinen Browser-Einstellungen löschen.",
+   host="Hosting.", p2="Die Website wird bei GitHub Pages (GitHub, Inc., USA) gehostet. Beim Aufruf einer Seite verarbeitet GitHub technische Daten wie deine IP-Adresse in Server-Logs, um die Seite auszuliefern und abzusichern. Wir haben keinen Zugriff auf diese Logs.", gh="Datenschutzerklärung von GitHub",
+   search="Suchmaschinen.", p_search="Wir nutzen die Google Search Console, um zu sehen, wie die Website in der Google Suche erscheint. Sie arbeitet mit zusammengefassten Suchdaten von Google und bindet keinen Code und kein Cookie auf dieser Website ein.",
+   links="Links zu Amazon und Pinterest.", p3="Schaltflächen auf dieser Website verlinken auf Amazon Produktseiten und auf Pinterest. Erst beim Klick wird etwas an diese Seiten übertragen. Sobald du einem Link folgst, gilt die Datenschutzerklärung der jeweiligen Seite. Es handelt sich um einfache Links, keine Affiliate-Links.",
+   rights="Deine Rechte.", p4="Da diese Website keine personenbezogenen Daten erhebt, liegen uns keine Daten über dich vor. Bei Fragen zu Bestellungen oder deinem Amazon Konto wende dich bitte an den Amazon Kundenservice.", tm="Marken",
+   p5=f"Amazon ist eine Marke von Amazon.com, Inc. oder verbundenen Unternehmen. Pinterest ist eine Marke von Pinterest, Inc. {BRAND} steht in keiner Verbindung zu Amazon oder Pinterest und wird von ihnen nicht unterstützt.", upd="Stand"),
+ "it": dict(t="Termini e privacy",
+   site_h="Questo sito", site_p=f"Questo sito è la vetrina di {BRAND}, un marchio di design per magliette divertenti e originali sugli hobby. Il sito non vende nulla direttamente. Ogni pulsante prodotto porta ad Amazon, dove i prodotti sono stampati su richiesta tramite Merch on Demand. Amazon è il venditore e gestisce ordini, pagamenti, consegne, resi e assistenza clienti.",
+   contact="Contatti.", contact_p="Il modo più semplice per scriverci è un messaggio al nostro profilo Pinterest:",
+   terms_h="Termini di utilizzo",
+   terms=["Puoi consultare e condividere le pagine di questo sito per uso personale e non commerciale.",
+     "Tutte le grafiche, i testi e le foto di questo sito sono opere originali del marchio e sono protetti dal diritto d'autore. Non copiarli, stamparli o rivenderli senza permesso scritto.",
+     "Nomi dei prodotti, prezzi, taglie, colori e disponibilità sono stabiliti da Amazon e possono cambiare in qualsiasi momento. Valgono le informazioni sulla pagina prodotto di Amazon al momento dell'ordine.",
+     "Curiamo con attenzione i contenuti di questo sito, ma non possiamo garantire che siano sempre completi, aggiornati e privi di errori. Non siamo responsabili dei contenuti dei siti esterni a cui rimandiamo.",
+     "Ogni acquisto è un contratto tra te e Amazon secondo le condizioni di vendita di Amazon. Questi termini non limitano i diritti che ti riconosce la legge del tuo paese a tutela dei consumatori."],
+   priv="Privacy", p1="Questo sito non usa cookie, strumenti di analisi, tracker pubblicitari, plugin social o moduli di contatto e non raccoglie né conserva i tuoi dati personali. Se chiudi la barra della lingua, la scelta viene salvata solo nel tuo browser (local storage) perché la barra non ricompaia. Puoi cancellarla in qualsiasi momento dalle impostazioni del browser.",
+   host="Hosting.", p2="Il sito è ospitato su GitHub Pages (GitHub, Inc., USA). Quando apri una pagina, GitHub tratta dati tecnici come il tuo indirizzo IP nei log del server per fornire il sito e proteggerlo. Non abbiamo accesso a questi log.", gh="Informativa privacy di GitHub",
+   search="Motori di ricerca.", p_search="Usiamo Google Search Console per vedere come il sito appare nei risultati di Google. Lavora con dati di ricerca aggregati di Google e non inserisce alcun codice o cookie in questo sito.",
+   links="Link ad Amazon e Pinterest.", p3="I pulsanti di questo sito portano alle pagine prodotto di Amazon e a Pinterest. Nulla viene inviato a questi siti finché non clicchi. Quando segui un link, si applica l'informativa privacy di quel sito. Sono link semplici, non link di affiliazione.",
+   rights="I tuoi diritti.", p4="Poiché questo sito non raccoglie dati personali, non conserviamo alcun dato su di te. Per domande su ordini o sul tuo account Amazon, contatta l'assistenza clienti di Amazon.", tm="Marchi",
+   p5=f"Amazon è un marchio di Amazon.com, Inc. o delle sue affiliate. Pinterest è un marchio di Pinterest, Inc. {BRAND} non è affiliato né approvato da Amazon o Pinterest.", upd="Ultimo aggiornamento"),
 }
 
 MARKETS = {"amazon.co.uk": "Amazon.co.uk", "amazon.com": "Amazon.com", "amazon.de": "Amazon.de", "amazon.it": "Amazon.it", "amazon.fr": "Amazon.fr", "amazon.es": "Amazon.es"}
@@ -609,19 +636,18 @@ def build_lang(lang):
 <h2>{e(a[4])}</h2><p>{e(a[5])}</p><h2>{e(a[6])}</h2><p><a href="{PIN}" rel="me noopener">{e(a[7])}</a></p></div></main>"""
     page("about", lang, f"{P}about/index.html", f"{a[0]} | {BRAND}", a[8].format(b=BRAND), body)
 
-    # ---------- legal
+    # ---------- legal (terms & privacy). Deliberately no personal name, address or email.
     L = LEGAL[lang]
-    email = cfg.get("contact_email") or ""
-    em = f'<a href="mailto:{e(email)}">{e(email)}</a>' if email else f'<span class="fill">{e(L["mail"])}</span>'
-    nm = e(cfg.get("legal_name") or "") or f'<span class="fill">{e(L["name"])}</span>'
-    ad = e(cfg.get("legal_address") or "") or f'<span class="fill">{e(L["addr"])}</span>'
     body = f"""<div class="phead"><div class="wrap"><h1>{e(L['t'])}</h1></div></div>
 <main><div class="wrap prose">
-<h2>{e(L['imp'])}</h2><p>{e(L['resp'])}<br>{nm}<br>{ad}<br>Email: {em}</p><p>{e(L['label'])}</p>
+<h2>{e(L['site_h'])}</h2><p>{e(L['site_p'])}</p>
+<p><b>{e(L['contact'])}</b> {e(L['contact_p'])} <a href="{PIN}" rel="me noopener">pinterest.com/hobbyhumourtees</a></p>
+<h2>{e(L['terms_h'])}</h2><ul>{''.join(f'<li>{e(x)}</li>' for x in L['terms'])}</ul>
 <h2>{e(L['priv'])}</h2><p>{e(L['p1'])}</p>
 <p><b>{e(L['host'])}</b> {e(L['p2'])} <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">{e(L['gh'])}</a>.</p>
+<p><b>{e(L['search'])}</b> {e(L['p_search'])}</p>
 <p><b>{e(L['links'])}</b> {e(L['p3'])}</p><p><b>{e(L['rights'])}</b> {e(L['p4'])}</p>
-<h2>{e(L['tm'])}</h2><p>{e(L['p5'])}</p><p><small>{e(L['upd'])}: {cfg.get('legal_updated', '2026-11-29')}</small></p>
+<h2>{e(L['tm'])}</h2><p>{e(L['p5'])}</p><p><small>{e(L['upd'])}: {cfg.get('legal_updated', '2026-12-03')}</small></p>
 </div></main>"""
     page("legal", lang, f"{P}legal/index.html", f"{L['t']} | {BRAND}", f"{L['t']}: {BRAND}.", body)
 
