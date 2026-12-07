@@ -1,5 +1,131 @@
 [
   {
+    "slug": "darts-abend-zu-hause-organisieren",
+    "lang": "de",
+    "cat": "hobbies",
+    "date": "2026-12-07",
+    "cover": "darts-180",
+    "kicker": "Darts",
+    "title": "Darts-Abend mit Freunden zu Hause organisieren",
+    "desc": "So planst du einen Darts-Abend zu Hause: Board richtig aufhängen, Platz und Licht, Spielmodi für jedes Niveau, ein kleines Turnier und Snacks für die Pausen.",
+    "designs": [
+      "im-only-here-for-the-180s"
+    ],
+    "blocks": [
+      [
+        "p",
+        "Wenn im Winter die großen Turniere im Fernsehen laufen, wollen viele selbst werfen. Ein Darts-Abend im Wohnzimmer, Keller oder in der Garage ist schnell organisiert. Mit ein paar Vorbereitungen macht er Anfängern und Vereinsspielern gleichermaßen Spaß."
+      ],
+      [
+        "h2",
+        "Das Board richtig aufhängen"
+      ],
+      [
+        "p",
+        "Beim Steeldarts hängt die Mitte des Bullseyes 1,73 Meter über dem Boden. Die Abwurflinie liegt 2,37 Meter von der Vorderseite des Boards entfernt, waagerecht am Boden gemessen. Zur Kontrolle: Von der Bullseye-Mitte bis zur Abwurflinie am Boden sind es diagonal 2,93 Meter. Bei einem elektronischen Board mit Softdarts beträgt der Abstand meist 2,44 Meter, die Höhe bleibt gleich."
+      ],
+      [
+        "p",
+        "Die Zahl 20 gehört nach oben, das dunkle Segment der 20 mittig. Ein Klebeband auf dem Boden reicht als Abwurflinie, eine Wurfmatte schont den Teppich."
+      ],
+      [
+        "h2",
+        "Platz, Licht und Sicherheit"
+      ],
+      [
+        "ul",
+        [
+          "Plane etwa einen Meter freien Raum links und rechts vom Board und hinter der Abwurflinie Platz für die Wartenden.",
+          "Ein Surround um das Board schützt die Wand vor Fehlwürfen. Eine Holzplatte oder Korkfliesen tun es auch.",
+          "Licht von oben vorn verhindert Schatten auf dem Board. Ein Ring-Licht ist ideal, eine helle Lampe schräg darüber geht auch.",
+          "Keine Tür in der Wurflinie, keine Glasvitrine daneben. Kinder und Haustiere bleiben während des Spiels hinter den Werfenden.",
+          "Getränke stehen hinter der Linie, nicht auf dem Weg zum Board."
+        ]
+      ],
+      [
+        "h2",
+        "Spielmodi für gemischte Runden"
+      ],
+      [
+        "h3",
+        "501 Double Out"
+      ],
+      [
+        "p",
+        "Der Klassiker: Jeder startet bei 501 Punkten und muss genau auf null kommen, der letzte Pfeil muss ein Doppel treffen. Für Anfänger ist 301 oder Single Out deutlich entspannter."
+      ],
+      [
+        "h3",
+        "Cricket"
+      ],
+      [
+        "p",
+        "Gespielt wird nur auf die Zahlen 15 bis 20 und das Bull. Jede Zahl muss dreimal getroffen werden. Wer eine Zahl geschlossen hat, die der Gegner noch offen hat, sammelt darauf Punkte. Taktischer als 501 und gut für Teams."
+      ],
+      [
+        "h3",
+        "Around the Clock"
+      ],
+      [
+        "p",
+        "Alle werfen der Reihe nach von 1 bis 20 und zum Schluss auf das Bull. Perfekt zum Einwerfen und für Gäste, die noch nie gespielt haben."
+      ],
+      [
+        "h3",
+        "Killer"
+      ],
+      [
+        "p",
+        "Jeder bekommt eine Zahl und muss zuerst das eigene Doppel treffen. Danach darf man auf die Doppel der anderen werfen und ihnen Leben abziehen. Laut, schnell und ideal für größere Gruppen."
+      ],
+      [
+        "h2",
+        "Ein kleines Turnier planen"
+      ],
+      [
+        "p",
+        "Bei bis zu acht Personen funktioniert ein K.-o.-System gut: Lose ziehen, Paarungen auf einen Zettel oder eine Tafel schreiben, jedes Spiel über zwei Gewinnlegs. Damit niemand früh ausscheidet und den Rest des Abends nur zuschaut, lohnt sich eine Gruppenphase, in der jeder gegen jeden spielt. Bei sehr unterschiedlichem Niveau hilft ein Vorsprung: Erfahrene Spieler starten bei 501, Anfänger bei 301."
+      ],
+      [
+        "p",
+        "Ernennt pro Spiel eine Person als Schreiber. Das Rechnen der Restpunkte übt nebenbei Kopfrechnen, und wer gerade nicht wirft, ist trotzdem beschäftigt."
+      ],
+      [
+        "h2",
+        "Snacks, Musik und kleine Preise"
+      ],
+      [
+        "p",
+        "Fingerfood funktioniert am besten, weil niemand mit Gabel und Pfeilen gleichzeitig hantieren will: belegte Brötchen, Brezeln, Würstchen, Gemüsesticks mit Dip. Fettige Finger sind schlecht für den Griff, also Servietten bereitlegen. Eine Walk-on-Playlist, bei der sich jeder ein Lied für den Weg zum Board aussucht, sorgt schnell für Stimmung."
+      ],
+      [
+        "p",
+        "Als Preis reicht ein selbst gebastelter Pokal oder eine Wandertrophäe, die beim nächsten Abend verteidigt werden muss. Für die höchste Aufnahme des Abends gibt es eine Extra-Runde Applaus."
+      ],
+      [
+        "h2",
+        "Kurze Checkliste"
+      ],
+      [
+        "ul",
+        [
+          "Board, Surround und Licht am Vortag aufhängen und testen.",
+          "Mindestens drei Sets Pfeile für Gäste ohne eigene Ausrüstung bereitlegen.",
+          "Kreide und Tafel oder eine Zähl-App zum Notieren.",
+          "Ersatz-Flights und -Schäfte, denn die gehen an solchen Abenden gern kaputt."
+        ]
+      ],
+      [
+        "p",
+        "Und wer beim Kumpel vor allem auf die ganz großen Aufnahmen hofft, kann das auch auf dem Pullover sagen."
+      ],
+      [
+        "design",
+        "im-only-here-for-the-180s"
+      ]
+    ]
+  },
+  {
     "slug": "how-to-choose-the-right-gift",
     "lang": "en-GB",
     "cat": "gifts",
