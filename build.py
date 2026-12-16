@@ -30,10 +30,15 @@ LANGS = ["en", "de", "it"]
 PREFIX = {"en": "", "de": "de/", "it": "it/"}
 LOCALE = {"en": "en_GB", "de": "de_DE", "it": "it_IT"}
 STORE_PREF = {"en": ["co.uk", "com"], "de": ["de"], "it": ["it"]}
+# product names for the optional per-product "buy" list of a design
+PRODUCT_NAMES = {"en": {"sweatshirt": "Sweatshirt", "tshirt": "T-shirt", "hoodie": "Hoodie"},
+                 "de": {"sweatshirt": "Sweatshirt", "tshirt": "T-Shirt", "hoodie": "Hoodie"},
+                 "it": {"sweatshirt": "Felpa", "tshirt": "T-shirt", "hoodie": "Felpa con cappuccio"}}
+AND = {"en": "and", "de": "und", "it": "e"}
 
 T = {
  "en": dict(view="Get it on {m}", soon="Coming soon to {m}", more="More {n} designs", also="You may also like",
-   available="Available as a {p} on {m}.", home="Home", artwork="The artwork", forr="Great for", read="Read the guide",
+   available="Available as a {p} on {m}.", buy_opt="{p} on {m}", available_multi="Available on {m}. Pick your store and style:", home="Home", artwork="The artwork", forr="Great for", read="Read the guide",
    soon_long="This design is being published on {m}. The link appears here as soon as it is live.",
    note="Sold and shipped by Amazon. Sizes, colours and prices are on the product page.",
    abroad="This design is sold on {m}. Amazon ships many items abroad: check delivery to your country at checkout.",
@@ -56,7 +61,7 @@ T = {
    hub_guides="{n} guides and gift ideas", hub_gifts="Gift ideas", hub_faq="{n}: questions and answers", hub_other="More hobbies", hub_all="All {n} designs, guides and gift ideas", hub_more="More about {n}", gift_guides="Gift guides", gift_hobbies="Browse these hobbies",
    notfound="Page not found", notfound_p="That page has wandered off to the allotment.", back="Back to all designs"),
  "de": dict(view="Auf {m} ansehen", soon="Bald auf {m}", more="Mehr {n} Motive", also="Das könnte dir auch gefallen",
-   available="Erhältlich als {p} auf {m}.", home="Startseite", artwork="Das Motiv", forr="Passt zu", read="Zum Ratgeber",
+   available="Erhältlich als {p} auf {m}.", buy_opt="{p} auf {m}", available_multi="Erhältlich auf {m}. Wähle Shop und Modell:", home="Startseite", artwork="Das Motiv", forr="Passt zu", read="Zum Ratgeber",
    soon_long="Dieses Motiv wird gerade auf {m} veröffentlicht. Der Link erscheint hier, sobald es live ist.",
    note="Verkauf und Versand durch Amazon. Größen, Farben und Preise stehen auf der Produktseite.",
    abroad="Dieses Motiv gibt es auf {m}. Amazon liefert viele Artikel ins Ausland: Prüfe die Lieferung an der Kasse.",
@@ -79,7 +84,7 @@ T = {
    hub_guides="{n}: Ratgeber und Geschenkideen", hub_gifts="Geschenkideen", hub_faq="{n}: Fragen und Antworten", hub_other="Weitere Hobbys", hub_all="Alle {n} Motive, Ratgeber und Geschenkideen", hub_more="Mehr zum Thema {n}", gift_guides="Geschenk-Ratgeber", gift_hobbies="Diese Hobbys entdecken",
    notfound="Seite nicht gefunden", notfound_p="Diese Seite ist wohl im Schrebergarten.", back="Zu allen Motiven"),
  "it": dict(view="Vedi su {m}", soon="Presto su {m}", more="Altre grafiche {n}", also="Potrebbe piacerti anche",
-   available="Disponibile come {p} su {m}.", home="Home", artwork="La grafica", forr="Ideale per", read="Leggi la guida",
+   available="Disponibile come {p} su {m}.", buy_opt="{p} su {m}", available_multi="Disponibile su {m}. Scegli negozio e modello:", home="Home", artwork="La grafica", forr="Ideale per", read="Leggi la guida",
    soon_long="Questa grafica è in pubblicazione su {m}. Il link apparirà qui appena sarà online.",
    note="Venduto e spedito da Amazon. Taglie, colori e prezzi sono sulla pagina del prodotto.",
    abroad="Questa grafica è in vendita su {m}. Amazon spedisce molti articoli all'estero: controlla la consegna al checkout.",
@@ -191,6 +196,8 @@ def localize(lang):
         x["_imgs"], x["_art"] = d["_imgs"], d["_art"]
         # pick store for this language
         links = dict(d.get("amazon_links", {}))
+        for b in d.get("buy", []):
+            links.setdefault(b["store"], b["url"])
         url, market = d["amazon"], d["market"]
         for s in STORE_PREF[lang]:
             if s in links:
@@ -518,7 +525,17 @@ def build_lang(lang):
         n = nby[d["niche"]]
         imgs = d["_imgs"]
         thumbs = "".join(f"""<button type="button" data-src="{{R}}img/{d['slug']}/{i[0]}.webp" aria-current="{'true' if k == 0 else 'false'}" aria-label="{k + 1}"><img src="{{R}}img/{d['slug']}/{i[0]}-sm.webp" alt="" width="74" height="111" loading="lazy"></button>""" for k, i in enumerate(imgs)) if len(imgs) > 1 else ""
-        if d["_url"]:
+        if d.get("buy"):
+            pref = STORE_PREF[lang]
+            buys = sorted(d["buy"], key=lambda b: pref.index(b["store"]) if b["store"] in pref else len(pref))
+            stores = list(dict.fromkeys("Amazon." + b["store"] for b in buys))
+            mtxt = stores[0] if len(stores) == 1 else ", ".join(stores[:-1]) + f" {AND[lang]} " + stores[-1]
+            btns = "".join(f'<a class="btn{"" if k == 0 else " dark"}" href="{e(b["url"])}" rel="nofollow noopener" target="_blank">{e(t["buy_opt"].format(p=PRODUCT_NAMES[lang][b["product"]], m="Amazon." + b["store"]))} &rarr;</a>' for k, b in enumerate(buys))
+            abroad = "" if any(b["store"] in pref for b in buys) else f'<small class="note">{e(t["abroad"].format(m=mtxt))}</small>'
+            cta = f"""<p>{e(t['available_multi'].format(m=mtxt))}</p>
+<div class="cta buy">{btns}</div>
+<small class="note">{e(t['note'])}</small>{abroad}"""
+        elif d["_url"]:
             abroad = ""
             store = d["_market"].split("Amazon.")[-1]
             if store not in STORE_PREF[lang]:

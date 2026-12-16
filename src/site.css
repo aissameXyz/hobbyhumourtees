@@ -110,6 +110,7 @@ main{padding:44px 0 64px}
 .info .quipbig{font-size:clamp(1.9rem,4.5vw,2.8rem);line-height:1.1;letter-spacing:-.02em;margin:10px 0 8px}
 .info h1.nm{font-size:1.1rem;font-weight:700;color:var(--muted);letter-spacing:0;margin:0 0 18px}
 .info .cta{margin:24px 0 8px}
+.info .cta.buy{display:flex;flex-wrap:wrap;gap:10px}
 .info small.note{display:block;color:var(--muted);font-size:.82rem;margin-top:10px}
 .tags{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 0;padding:0;list-style:none;align-items:center}
 .tags a{display:inline-block;background:#fff;border:2px solid var(--plum);color:var(--plum);font-weight:800;font-size:.85rem;padding:6px 12px;border-radius:999px;text-decoration:none}
