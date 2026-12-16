@@ -103,7 +103,7 @@
       "niche": "darts",
       "lang": "en-GB",
       "name": "I'm Only Here For The 180s",
-      "product": "Sweatshirt",
+      "product": "Sweatshirt & T-shirt",
       "market": "Amazon.co.uk",
       "amazon": "https://www.amazon.co.uk/dp/B0HT55Q1H2",
       "summary": "Retro dartboard with three darts in the treble twenty.",
@@ -111,14 +111,36 @@
         "A retro dartboard with three darts parked in the treble twenty and one honest line: I'm only here for the 180s.",
         "Made for pub league nights, practice at the board at home and the big winter darts season with your mates. Bold colours that read across the bar."
       ],
-      "seo_title": "I'm Only Here For The 180s Darts Sweatshirt | Funny Darts Jumper",
-      "seo_desc": "Funny darts jumper with a retro dartboard and three darts in the treble 20. For pub league players and darts fans. Available on Amazon.co.uk.",
+      "seo_title": "I'm Only Here For The 180s Darts Sweatshirt & T-Shirt | Funny Darts Gift",
+      "seo_desc": "Funny darts sweatshirt and T-shirt with a retro dartboard and three darts in the treble 20. For pub league players. On Amazon.co.uk and Amazon.com.",
       "alt": "Man wearing a black darts sweatshirt that says I'm only here for the 180s",
       "quip": "Ask me about my checkout. Actually, don't.",
       "tags": [
         "for-him",
         "for-dad",
         "winter"
+      ],
+      "buy": [
+        {
+          "store": "co.uk",
+          "product": "sweatshirt",
+          "url": "https://www.amazon.co.uk/dp/B0HT55Q1H2"
+        },
+        {
+          "store": "co.uk",
+          "product": "tshirt",
+          "url": "https://www.amazon.co.uk/dp/B0HVL1TRVL"
+        },
+        {
+          "store": "com",
+          "product": "sweatshirt",
+          "url": "https://www.amazon.com/dp/B0HVXH9MG7"
+        },
+        {
+          "store": "com",
+          "product": "tshirt",
+          "url": "https://www.amazon.com/dp/B0HVKYCL32"
+        }
       ]
     },
     {
