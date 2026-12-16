@@ -35,6 +35,40 @@ PRODUCT_NAMES = {"en": {"sweatshirt": "Sweatshirt", "tshirt": "T-shirt", "hoodie
                  "de": {"sweatshirt": "Sweatshirt", "tshirt": "T-Shirt", "hoodie": "Hoodie"},
                  "it": {"sweatshirt": "Felpa", "tshirt": "T-shirt", "hoodie": "Felpa con cappuccio"}}
 AND = {"en": "and", "de": "und", "it": "e"}
+STORE_SUB = {"co.uk": {"en": "UK & Europe delivery", "de": "Lieferung UK & Europa", "it": "Spedizione UK ed Europa"},
+             "com": {"en": "US & worldwide delivery", "de": "Lieferung USA & weltweit", "it": "Spedizione USA e mondo"},
+             "de": {"en": "Germany & EU delivery", "de": "Lieferung Deutschland & EU", "it": "Spedizione Germania e UE"},
+             "it": {"en": "Italy & EU delivery", "de": "Lieferung Italien & EU", "it": "Spedizione Italia e UE"},
+             "fr": {"en": "France & EU delivery", "de": "Lieferung Frankreich & EU", "it": "Spedizione Francia e UE"},
+             "es": {"en": "Spain & EU delivery", "de": "Lieferung Spanien & EU", "it": "Spedizione Spagna e UE"}}
+
+def _tri(cols, vertical=True):
+    w = 30 / len(cols)
+    return "".join(f'<rect {"x" if vertical else "y"}="{i * (w if vertical else 20 / len(cols)):.2f}" {"width" if vertical else "height"}="{(w if vertical else 20 / len(cols)) + .1:.2f}" {"height" if vertical else "width"}="{20 if vertical else 30}" fill="{c}"/>' for i, c in enumerate(cols))
+
+def _us():
+    st = "".join(f'<rect y="{i * 20 / 13:.3f}" width="30" height="{20 / 13 + .02:.3f}" fill="{"#b22234" if i % 2 == 0 else "#fff"}"/>' for i in range(13))
+    stars = "".join(f'<circle cx="{1.1 + c * 2.1 + (1.05 if r % 2 else 0):.2f}" cy="{1.05 + r * 1.75:.2f}" r=".42" fill="#fff"/>' for r in range(6) for c in range(6 if r % 2 == 0 else 5))
+    return st + '<rect width="12.6" height="10.77" fill="#3c3b6e"/>' + stars
+
+FLAGS = {
+    "co.uk": '<clipPath id="fuk"><rect width="30" height="20"/></clipPath><g clip-path="url(#fuk)"><rect width="30" height="20" fill="#012169"/><path d="M0,0 30,20M30,0 0,20" stroke="#fff" stroke-width="4"/><path d="M0,0 30,20M30,0 0,20" stroke="#c8102e" stroke-width="1.6"/><path d="M15,0v20M0,10h30" stroke="#fff" stroke-width="6"/><path d="M15,0v20M0,10h30" stroke="#c8102e" stroke-width="3.4"/></g>',
+    "com": _us(),
+    "de": _tri(["#000", "#dd0000", "#ffce00"], vertical=False),
+    "it": _tri(["#009246", "#fff", "#ce2b37"]),
+    "fr": _tri(["#0055a4", "#fff", "#ef4135"]),
+    "es": '<rect width="30" height="20" fill="#aa151b"/><rect y="5" width="30" height="10" fill="#f1bf00"/>',
+}
+def flag(store):
+    return f'<svg class="flag" viewBox="0 0 30 20" width="42" height="28" aria-hidden="true">{FLAGS.get(store, "")}</svg>'
+
+PICONS = {
+    "sweatshirt": '<path d="M9 4h6l2 1.2 4 3.3-1.8 13.5h-2.4L16 11v13H8V11l-.8 11H4.8L3 8.5l4-3.3z" /><path d="M8 22h8M10 4c.5 1.3 3.5 1.3 4 0"/>',
+    "tshirt": '<path d="M9 3h6l6 3.5-2.2 4-2.8-1.4V21H8V9.1l-2.8 1.4L3 6.5z"/><path d="M10 3c.5 1.6 3.5 1.6 4 0"/>',
+    "hoodie": '<path d="M9 5c0-3 6-3 6 0l2 .8 4 3.2-1.8 13H17V11v11H7V11l-.8 11H4.8L3 9l4-3.2z"/><path d="M10 5c0 2.5 4 2.5 4 0M11 8v3M13 8v3"/>',
+}
+def picon(prod):
+    return f'<svg class="pi" viewBox="0 0 24 25" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">{PICONS.get(prod, "")}</svg>'
 
 T = {
  "en": dict(view="Get it on {m}", soon="Coming soon to {m}", more="More {n} designs", also="You may also like",
@@ -530,10 +564,16 @@ def build_lang(lang):
             buys = sorted(d["buy"], key=lambda b: pref.index(b["store"]) if b["store"] in pref else len(pref))
             stores = list(dict.fromkeys("Amazon." + b["store"] for b in buys))
             mtxt = stores[0] if len(stores) == 1 else ", ".join(stores[:-1]) + f" {AND[lang]} " + stores[-1]
-            btns = "".join(f'<a class="btn{"" if k == 0 else " dark"}" href="{e(b["url"])}" rel="nofollow noopener" target="_blank">{e(t["buy_opt"].format(p=PRODUCT_NAMES[lang][b["product"]], m="Amazon." + b["store"]))} &rarr;</a>' for k, b in enumerate(buys))
+            groups = {}
+            for b in buys:
+                groups.setdefault(b["store"], []).append(b)
+            cards = []
+            for k, (st, items) in enumerate(groups.items()):
+                prods = "".join(f'<a class="pbtn" href="{e(b["url"])}" rel="nofollow noopener" target="_blank" aria-label="{e(t["buy_opt"].format(p=PRODUCT_NAMES[lang][b["product"]], m="Amazon." + st))}">{picon(b["product"])}<span>{e(PRODUCT_NAMES[lang][b["product"]])}</span><i aria-hidden="true">&rarr;</i></a>' for b in items)
+                cards.append(f'<div class="store{" pick" if k == 0 else ""}"><div class="sh">{flag(st)}<div><b>Amazon.{e(st)}</b><small>{e(STORE_SUB.get(st, {}).get(lang, ""))}</small></div></div><div class="prods">{prods}</div></div>')
             abroad = "" if any(b["store"] in pref for b in buys) else f'<small class="note">{e(t["abroad"].format(m=mtxt))}</small>'
             cta = f"""<p>{e(t['available_multi'].format(m=mtxt))}</p>
-<div class="cta buy">{btns}</div>
+<div class="stores">{"".join(cards)}</div>
 <small class="note">{e(t['note'])}</small>{abroad}"""
         elif d["_url"]:
             abroad = ""
