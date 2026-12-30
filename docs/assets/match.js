@@ -14,6 +14,7 @@ const Guess = (() => {
     const hit = (k, p) => { n += p; why.push(k) }
     if (g.shirt) {
       if (['child', 'baby'].includes(a.who)) return null
+      if (g.for && a.who && !g.for.includes(a.who)) return null // "Airsoft Papa" is for dads
       if (g.lang !== ctx.lang && a.joke !== 'yes') return null
       if (a.budget && !g.offers.some(o => LV[o.item] <= +a.budget)) return null
       if (g.tags.includes(a.what)) hit('what', 10)

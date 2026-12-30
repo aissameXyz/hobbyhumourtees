@@ -1,5 +1,457 @@
 [
   {
+    "slug": "what-gift-should-i-get-quiz",
+    "set": "gift-quiz",
+    "lang": "en-GB",
+    "cat": "gifts",
+    "date": "2026-12-30",
+    "cover": "finder",
+    "kicker": "Gift finder",
+    "title": "What gift should I get them? Let a parcel guess",
+    "desc": "Can't think of a gift? Play our free gift finder quiz. A talking parcel asks funny questions and guesses three gifts. See how it works, with real rounds.",
+    "designs": [
+      "im-only-here-for-the-180s",
+      "my-allotment-is-where-im-happiest"
+    ],
+    "blocks": [
+      [
+        "p",
+        "You know the person well. You could describe their laugh, their coffee order and the noise they make when they sit down. Then someone asks what you're getting them, and your mind is a white wall."
+      ],
+      [
+        "p",
+        "Lists of 101 gift ideas rarely help, because they know nothing about the person. So we built the opposite: a parcel that asks about them first. It's a free gift finder quiz, it takes about a minute, and there's nothing to sign up for. You can start right here."
+      ],
+      [
+        "play",
+        ""
+      ],
+      [
+        "h2",
+        "How the gift finder works"
+      ],
+      [
+        "p",
+        "The parcel asks up to nine questions. Who is it? What are we celebrating? It's Saturday with nothing planned, so where do you find them? What falls out when you open their cupboard? Every answer becomes a label stuck to the parcel, and you can change any label later."
+      ],
+      [
+        "p",
+        "Behind the jokes there's a simple points system. What the person loves counts most. The occasion comes next, then the reaction you're hoping for and how full their cupboards are. Anything for the wrong age or above your budget is thrown out completely. When the parcel has heard enough, it shakes, opens and shows three guesses, each with the reason it was picked."
+      ],
+      [
+        "img",
+        [
+          "result-en.webp",
+          "The gift finder after a round: the open parcel, five clues about Dad and three gift ideas for a darts fan",
+          1200,
+          1020
+        ]
+      ],
+      [
+        "h2",
+        "Three real rounds"
+      ],
+      [
+        "p",
+        "These are actual results from the game. Open one to see the full answer, then change a clue to make it yours."
+      ],
+      [
+        "h3",
+        "Dad, birthday, loves darts, wants a laugh, up to 40"
+      ],
+      [
+        "p",
+        "The parcel guessed our I'm Only Here For The 180s shirt, a dartboard surround and a match night snack box. Two of the three are used on the same evening."
+      ],
+      [
+        "a",
+        [
+          "gift-finder/#who=dad&when=birthday&what=darts&taste=f&budget=2&go=1",
+          "See the round for Dad"
+        ]
+      ],
+      [
+        "h3",
+        "Colleague, Secret Santa, under 20"
+      ],
+      [
+        "p",
+        "Here you often know next to nothing, so the parcel skips anything too personal. It suggested a quick party game, a hand cream that smells good and a loose leaf tea sampler."
+      ],
+      [
+        "a",
+        [
+          "gift-finder/#who=colleague&when=xmas&budget=1&go=1",
+          "See the round for a colleague"
+        ]
+      ],
+      [
+        "h3",
+        "Grandma, Christmas, loves reading, no space left"
+      ],
+      [
+        "p",
+        "A full cupboard changes everything. The guesses were a candle with a scent she knows, your own favourite book with notes in the margins, and an afternoon at a bookshop where you pay and she chooses."
+      ],
+      [
+        "a",
+        [
+          "gift-finder/#who=grandma&when=xmas&what=read&space=full&go=1",
+          "See the round for Grandma"
+        ]
+      ],
+      [
+        "h2",
+        "Tips for a better guess"
+      ],
+      [
+        "ul",
+        [
+          "Answer the Saturday question honestly. What they really do beats what they say they should do.",
+          "Don't know something? Tap No idea. A skipped question is better than a wrong clue.",
+          "If they already own a guess, tap Has it already and the next idea moves up.",
+          "Need it today? Say so. The parcel then sticks to things you can cook, write, book or pick up nearby.",
+          "In a hurry? Type one line, such as \"My dad, birthday, loves fishing, 30\"."
+        ]
+      ],
+      [
+        "h2",
+        "Is it only for your own shirts?"
+      ],
+      [
+        "p",
+        "No. There are more than 200 ideas in the game, and most of them can't be bought from us. We design hobby shirts, so one of ours comes first when it matches the hobby or the occasion, and it's marked as our own. If none fits, you won't see one. The other ideas are there because they match. Nobody paid for a place, and some cost nothing at all, like a letter written by hand."
+      ],
+      [
+        "p",
+        "Your answers stay in your browser. They're part of the page address, so you can copy the link and ask your sister whether the parcel got it right."
+      ],
+      [
+        "h2",
+        "Prefer to think it through yourself?"
+      ],
+      [
+        "p",
+        "Then these two guides are a good start."
+      ],
+      [
+        "a",
+        [
+          "blog/how-to-choose-the-right-gift/",
+          "How to choose the right gift: a simple 5-question method"
+        ]
+      ],
+      [
+        "a",
+        [
+          "blog/gifts-for-people-who-have-everything/",
+          "Gifts for people who have everything"
+        ]
+      ]
+    ]
+  },
+  {
+    "slug": "was-soll-ich-schenken-quiz",
+    "set": "gift-quiz",
+    "lang": "de",
+    "cat": "gifts",
+    "date": "2026-12-30",
+    "cover": "finder",
+    "kicker": "Geschenkefinder",
+    "title": "Was soll ich schenken? Lass ein Paket raten",
+    "desc": "Keine Geschenkidee? Spiel unser kostenloses Geschenke-Quiz: Ein sprechendes Paket stellt lustige Fragen und errät drei Geschenke. Mit echten Beispielen.",
+    "designs": [
+      "ich-komme-nur-zum-aufguss",
+      "rentner-2027"
+    ],
+    "blocks": [
+      [
+        "p",
+        "Du kennst die Person in- und auswendig. Du weißt, wie sie lacht, wie sie ihren Kaffee trinkt und welches Geräusch sie beim Hinsetzen macht. Dann fragt jemand, was du ihr schenkst, und in deinem Kopf ist nichts als eine weiße Wand."
+      ],
+      [
+        "p",
+        "Listen mit 101 Geschenkideen helfen selten, denn sie wissen nichts über die Person. Deshalb haben wir es umgedreht: Unser Paket fragt zuerst. Der Geschenkefinder ist kostenlos, dauert ungefähr eine Minute und braucht keine Anmeldung. Du kannst gleich hier anfangen."
+      ],
+      [
+        "play",
+        ""
+      ],
+      [
+        "h2",
+        "So funktioniert der Geschenkefinder"
+      ],
+      [
+        "p",
+        "Das Paket stellt höchstens neun Fragen. Wer ist es? Was wird gefeiert? Es ist Samstag und nichts geplant, wo findest du die Person? Was fällt dir entgegen, wenn du ihren Schrank öffnest? Jede Antwort klebt danach als Etikett am Paket, und jedes Etikett lässt sich später ändern."
+      ],
+      [
+        "p",
+        "Hinter den Witzen steckt ein einfaches Punktesystem. Am meisten zählt, was die Person liebt. Danach kommen der Anlass, die Reaktion, die du dir wünschst, und der Platz im Schrank. Was nicht zum Alter passt oder über deinem Budget liegt, fliegt ganz raus. Wenn das Paket genug weiß, wackelt es, springt auf und zeigt drei Ideen, jede mit Begründung."
+      ],
+      [
+        "img",
+        [
+          "result-de.webp",
+          "Der Geschenkefinder nach einer Runde: das offene Paket, fünf Hinweise zu Papa und drei Geschenkideen für Saunafans",
+          1200,
+          1020
+        ]
+      ],
+      [
+        "h2",
+        "Drei echte Runden"
+      ],
+      [
+        "p",
+        "Das sind echte Ergebnisse aus dem Spiel. Öffne eine Runde und ändere einen Hinweis, bis sie zu deiner Person passt."
+      ],
+      [
+        "h3",
+        "Papa, Geburtstag, Saunafan, soll lachen, bis 40"
+      ],
+      [
+        "p",
+        "Das Paket tippte auf unser Motiv Ich komme nur zum Aufguss, einen Saunahut aus Filz und eine Kerze mit vertrautem Duft."
+      ],
+      [
+        "a",
+        [
+          "geschenkfinder/#who=dad&when=birthday&what=sauna&taste=f&budget=2&go=1",
+          "Die Runde für Papa ansehen"
+        ]
+      ],
+      [
+        "h3",
+        "Wichteln im Büro, unter 20"
+      ],
+      [
+        "p",
+        "Hier weißt du oft fast nichts, also lässt das Paket alles zu Persönliche weg. Es schlug ein schnelles Partyspiel, eine gut riechende Handcreme und ein Probierset mit losem Tee vor."
+      ],
+      [
+        "a",
+        [
+          "geschenkfinder/#who=colleague&when=xmas&budget=1&go=1",
+          "Die Wichtel-Runde ansehen"
+        ]
+      ],
+      [
+        "h3",
+        "Oma, Weihnachten, liest gern, kein Platz mehr"
+      ],
+      [
+        "p",
+        "Ein voller Schrank ändert alles. Heraus kamen eine Kerze mit vertrautem Duft, dein eigenes Lieblingsbuch mit Notizen am Rand und ein Nachmittag im Buchladen, bei dem du zahlst und Oma aussucht."
+      ],
+      [
+        "a",
+        [
+          "geschenkfinder/#who=grandma&when=xmas&what=read&space=full&go=1",
+          "Die Runde für Oma ansehen"
+        ]
+      ],
+      [
+        "h2",
+        "Tipps für bessere Treffer"
+      ],
+      [
+        "ul",
+        [
+          "Beantworte die Samstagsfrage ehrlich. Was jemand wirklich tut, zählt mehr als gute Vorsätze.",
+          "Du weißt etwas nicht? Tippe auf Keine Ahnung. Eine übersprungene Frage ist besser als ein falscher Hinweis.",
+          "Ist eine Idee schon vorhanden, tippe auf Schon vorhanden, und die nächste rückt nach.",
+          "Du brauchst es heute? Sag es dem Paket. Dann bleibt es bei Dingen, die du kochen, schreiben, buchen oder in der Nähe besorgen kannst.",
+          "Keine Zeit? Schreib einen Satz wie „Mein Papa, Geburtstag, angelt gern, 30“."
+        ]
+      ],
+      [
+        "h2",
+        "Geht es nur um eure Shirts?"
+      ],
+      [
+        "p",
+        "Nein. Im Spiel stecken mehr als 200 Ideen, und die meisten davon gibt es bei uns gar nicht. Wir gestalten Hobby-Shirts, deshalb steht eins von uns vorn, wenn es zu Hobby oder Anlass passt, und es ist als unser eigenes Motiv gekennzeichnet. Passt keins, siehst du auch keins. Für die anderen Ideen bezahlt uns niemand, und manche kosten gar nichts, zum Beispiel ein Brief von Hand."
+      ],
+      [
+        "p",
+        "Deine Antworten bleiben in deinem Browser. Sie stehen nur in der Adresse der Seite. So kannst du den Link kopieren und deine Schwester fragen, ob das Paket richtig liegt."
+      ],
+      [
+        "h2",
+        "Lieber in Ruhe stöbern?"
+      ],
+      [
+        "p",
+        "Dann helfen dir diese Ratgeber weiter."
+      ],
+      [
+        "a",
+        [
+          "blog/geschenke-zum-ruhestand/",
+          "Geschenke zum Ruhestand 2027"
+        ]
+      ],
+      [
+        "a",
+        [
+          "blog/geschenke-fuer-saunagaenger/",
+          "Geschenke für Saunagänger"
+        ]
+      ]
+    ]
+  },
+  {
+    "slug": "cosa-regalare-quiz",
+    "set": "gift-quiz",
+    "lang": "it",
+    "cat": "gifts",
+    "date": "2026-12-30",
+    "cover": "finder",
+    "kicker": "Trova regalo",
+    "title": "Cosa regalare? Fai indovinare un pacco",
+    "desc": "Non sai cosa regalare? Gioca al quiz gratuito: un pacco parlante fa domande divertenti e indovina tre idee regalo. Ecco come funziona, con esempi veri.",
+    "designs": [
+      "my-weekend-plan-airsoft"
+    ],
+    "blocks": [
+      [
+        "p",
+        "Conosci benissimo quella persona. Sai come ride, come prende il caffè e che verso fa quando si siede. Poi qualcuno ti chiede che cosa le regali, e nella tua testa c'è solo un muro bianco."
+      ],
+      [
+        "p",
+        "Gli elenchi con 101 idee regalo aiutano poco, perché non sanno niente di lei. Noi abbiamo fatto il contrario: un pacco che prima fa le domande. Il nostro trova regalo è gratuito, dura circa un minuto e non chiede registrazioni. Puoi cominciare da qui."
+      ],
+      [
+        "play",
+        ""
+      ],
+      [
+        "h2",
+        "Come funziona il trova regalo"
+      ],
+      [
+        "p",
+        "Il pacco fa al massimo nove domande. Chi è? Che cosa si festeggia? È sabato e non ci sono impegni: dove si trova? Che cosa cade fuori quando apri il suo armadio? Ogni risposta diventa un'etichetta attaccata al pacco, e puoi cambiarla quando vuoi."
+      ],
+      [
+        "p",
+        "Dietro le battute c'è un semplice sistema a punti. Conta soprattutto la passione. Poi vengono l'occasione, la reazione che speri di vedere e lo spazio in casa. Le idee per l'età sbagliata o sopra il budget vengono eliminate. Quando ne sa abbastanza, il pacco trema, si apre e mostra tre idee, ognuna con il suo perché."
+      ],
+      [
+        "img",
+        [
+          "result-it.webp",
+          "Il trova regalo alla fine di una partita: il pacco aperto, gli indizi e tre idee regalo per chi gioca a softair",
+          1200,
+          1020
+        ]
+      ],
+      [
+        "h2",
+        "Tre partite vere"
+      ],
+      [
+        "p",
+        "Questi sono risultati reali del gioco. Aprine uno e cambia un indizio per adattarlo alla tua persona."
+      ],
+      [
+        "h3",
+        "Un amico, compleanno, softair, budget fino a 40"
+      ],
+      [
+        "p",
+        "Il pacco ha indovinato con delle patch divertenti in velcro, un thermos con due tazze e una lampada frontale ricaricabile. La prima fa ridere, le altre due servono già dalla prossima domenica in campo."
+      ],
+      [
+        "a",
+        [
+          "trova-regalo/#who=friend&when=birthday&what=airsoft&taste=f&budget=2&go=1",
+          "Guarda la partita per l'amico"
+        ]
+      ],
+      [
+        "h3",
+        "Un collega, regalo di Natale, meno di 20"
+      ],
+      [
+        "p",
+        "Qui spesso sai pochissimo, quindi il pacco evita tutto ciò che è troppo personale. Ha proposto un gioco di società veloce, una crema mani profumata e degli assaggi di tè in foglia."
+      ],
+      [
+        "a",
+        [
+          "trova-regalo/#who=colleague&when=xmas&budget=1&go=1",
+          "Guarda la partita per il collega"
+        ]
+      ],
+      [
+        "h3",
+        "La nonna, Natale, ama leggere, niente più spazio"
+      ],
+      [
+        "p",
+        "Un armadio pieno cambia tutto. Sono uscite una candela con un profumo familiare, il tuo libro preferito con note a margine e un pomeriggio in libreria, dove tu paghi e lei sceglie."
+      ],
+      [
+        "a",
+        [
+          "trova-regalo/#who=grandma&when=xmas&what=read&space=full&go=1",
+          "Guarda la partita per la nonna"
+        ]
+      ],
+      [
+        "h2",
+        "Consigli per indovinare meglio"
+      ],
+      [
+        "ul",
+        [
+          "Rispondi con sincerità alla domanda del sabato. Quello che una persona fa davvero conta più dei buoni propositi.",
+          "Non sai qualcosa? Tocca Non lo so. Una domanda saltata è meglio di un indizio sbagliato.",
+          "Se ha già una delle idee, tocca Ce l’ha già e arriva la prossima.",
+          "Ti serve oggi? Dillo al pacco. Resterà su cose da cucinare, scrivere, prenotare o comprare vicino a casa.",
+          "Hai fretta? Scrivi una riga, per esempio \"Mio papà, compleanno, ama la pesca, 30\"."
+        ]
+      ],
+      [
+        "h2",
+        "Serve solo a trovare le vostre magliette?"
+      ],
+      [
+        "p",
+        "No. Nel gioco ci sono più di 200 idee, e la maggior parte non la vendiamo noi. Disegniamo magliette sugli hobby, quindi una nostra compare per prima quando è adatta all'hobby o all'occasione, e lo diciamo chiaramente. Se nessuna è adatta, non ne vedi. Nessuno ha pagato per comparire tra le altre idee, e alcune non costano nulla, come una lettera scritta a mano."
+      ],
+      [
+        "p",
+        "Le tue risposte restano nel tuo browser. Compaiono solo nell'indirizzo della pagina, così puoi copiare il link e chiedere a tua sorella se il pacco ha indovinato."
+      ],
+      [
+        "h2",
+        "Preferisci leggere una guida?"
+      ],
+      [
+        "p",
+        "Puoi partire da queste."
+      ],
+      [
+        "a",
+        [
+          "blog/regali-per-giocatori-di-softair/",
+          "Regali per chi gioca a softair"
+        ]
+      ],
+      [
+        "a",
+        [
+          "blog/storia-dei-regali-di-natale/",
+          "Perché ci facciamo i regali a Natale?"
+        ]
+      ]
+    ]
+  },
+  {
     "slug": "darts-abend-zu-hause-organisieren",
     "lang": "de",
     "cat": "hobbies",

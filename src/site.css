@@ -304,3 +304,18 @@ footer{border-top:var(--line)}
 .offer{overflow-wrap:normal}
 @media(max-width:480px){.inline-design .offer{padding:9px 11px;font-size:13px;white-space:nowrap}}
 @media(max-width:360px){.inline-design{grid-template-columns:100px 1fr}.inline-design .offer{padding:9px;font-size:12px}}
+/* the gift parcel outside the game */
+.parcel{display:block;width:100%;overflow:visible}
+.poster .parcel{padding:14%;transition:transform .35s}
+.poster:hover .parcel{transform:rotate(-8deg) scale(1.08)}
+.invite{display:grid;grid-template-columns:150px 1fr;gap:30px;align-items:center;background:#ffd9b0;border:var(--line);border-radius:20px;padding:26px 30px;margin:48px 0 0}
+.prose .invite h2{margin:0 0 6px;font-size:clamp(24px,2.2vw,32px)}
+.prose .invite p{margin:0 0 16px}
+.prose .invite .pill{text-decoration:none}
+.ask-who{margin:34px 0}
+.ask-who>div{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin-top:16px}
+.prose .ask-who a{display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;font-size:15px;line-height:1.15;text-decoration:none;background:#fffdf6;border:var(--line);border-radius:14px;padding:10px 4px;overflow-wrap:anywhere;hyphens:auto;transition:.2s}
+.prose .ask-who a:hover{background:var(--yellow);transform:translateY(-4px);box-shadow:3px 5px var(--ink)}
+.ask-who svg{width:min(70px,86%)}.ask-who span{margin:auto 0}
+.shot{height:auto;border:var(--line);border-radius:16px;margin:26px 0}
+@media(max-width:620px){.ask-who>div{grid-template-columns:repeat(3,1fr)}.invite{grid-template-columns:90px 1fr;gap:18px;padding:20px 18px}}
