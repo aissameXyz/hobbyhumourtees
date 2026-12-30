@@ -49,7 +49,8 @@
   "try": ["Gift ideas by hobby", "Geschenkideen nach Hobby", "Idee regalo per hobby"],
   "stock": ["Designs in the selected stores", "Motive in den gewählten Shops", "Design nei negozi selezionati"],
   "fallback": ["Browse the ideas below, or enable JavaScript to match your clues.", "Sieh dir die Ideen unten an oder aktiviere JavaScript für die Auswahl.", "Esplora le idee qui sotto o attiva JavaScript per la selezione."],
-  "fits": ["Picks", "Vorschläge", "Proposte"]
+  "fits": ["Picks", "Vorschläge", "Proposte"],
+  "soon": ["Coming soon", "Demnächst", "In arrivo"]
  },
  "choices": {
   "who": {
@@ -68,7 +69,8 @@
    "retirement": ["Retirement", "Ruhestand", "Pensione"],
    "graduation": ["Graduation", "Abschluss", "Diploma"],
    "valentines": ["Valentine’s Day", "Valentinstag", "San Valentino"],
-   "winter": ["Winter holidays", "Winterferien", "Feste invernali"]
+   "winter": ["Winter holidays", "Winterferien", "Feste invernali"],
+   "baby": ["New baby", "Nachwuchs", "Bebè in arrivo"]
   },
   "hobby": {
    "darts": ["Darts", "Darts", "Freccette"],
@@ -79,7 +81,19 @@
    "retirement": ["Retired life", "Ruhestand", "Vita in pensione"],
    "graduation": ["Class of 2027", "Abi 2027", "Diploma 2027"],
    "mock-trial": ["Mock trial", "Gerichtssimulation", "Processo simulato"],
-   "anti-valentines": ["Single life", "Singleleben", "Vita da single"]
+   "anti-valentines": ["Single life", "Singleleben", "Vita da single"],
+   "padel": ["Padel", "Padel", "Padel"],
+   "new-baby": ["Baby 2027", "Baby 2027", "Bebè 2027"],
+   "wild-swimming": ["Wild swimming", "Eisbaden", "Nuoto in acque fredde"],
+   "beekeeping": ["Beekeeping", "Imkern", "Apicoltura"],
+   "gravel": ["Gravel cycling", "Gravelbike", "Gravel"],
+   "carp-fishing": ["Carp fishing", "Karpfenangeln", "Carpfishing"],
+   "card-games": ["Card games", "Kartenspiele", "Giochi di carte"],
+   "pub-quiz": ["Pub quiz", "Kneipenquiz", "Pub quiz"],
+   "electrician": ["Electrician", "Elektriker", "Elettricista"],
+   "chess": ["Chess", "Schach", "Scacchi"],
+   "jigsaw": ["Jigsaw puzzles", "Puzzeln", "Puzzle"],
+   "handball": ["Handball", "Handball", "Pallamano"]
   },
   "mood": {
    "competitive": ["Competitive", "Ehrgeizig", "Competitivo"],
@@ -92,7 +106,9 @@
    "co.uk": ["Amazon.co.uk"],
    "com": ["Amazon.com"],
    "de": ["Amazon.de"],
-   "it": ["Amazon.it"]
+   "it": ["Amazon.it"],
+   "fr": ["Amazon.fr"],
+   "es": ["Amazon.es"]
   },
   "item": {
    "tshirt": ["T-shirt", "T-Shirt", "T-shirt"],
@@ -101,7 +117,9 @@
   "language": {
    "en": ["English", "Englisch", "Inglese"],
    "de": ["German", "Deutsch", "Tedesco"],
-   "it": ["Italian", "Italienisch", "Italiano"]
+   "it": ["Italian", "Italienisch", "Italiano"],
+   "fr": ["French", "Französisch", "Francese"],
+   "es": ["Spanish", "Spanisch", "Spagnolo"]
   }
  },
  "presets": [

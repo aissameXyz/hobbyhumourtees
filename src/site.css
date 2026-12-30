@@ -350,6 +350,7 @@ output{margin-left:auto;font-weight:bold;font-size:16px;max-width:50%}
 .links{display:grid;grid-template-columns:1fr 2fr 1fr;gap:4vw;padding:4vw var(--edge);border-top:var(--line);font-size:16px}
 .links h2{font-size:21px}
 .links ul{list-style:none;margin:12px 0 0;padding:0}
+.links div:not(.wide):first-child ul{columns:2}
 .links .wide ul{columns:2;column-gap:3vw}
 .links li{break-inside:avoid}
 .links li a,.langs a{display:inline-block;padding:5px 0;font-weight:600}

@@ -17,13 +17,13 @@ Living Prints: every print stands in an illustrated world of its own (a beach, a
 
 A design in `src/site.json` needs, next to its texts and links:
 
-- `theme`: a scene from `SCENES` in `worlds.py` (beach, pub, lake, garden, trail, camp, cedar, bell, court, hearts). For a new one, draw 640 x 640 SVG scenery there and keep the middle clear.
+- `theme`: a scene from `SCENES` in `worlds.py` (beach, pub, lake, garden, trail, camp, cedar, bell, court, hearts, padel, sea, meadow, night, bistro, fair, fuses, chess, jigsaw, arena, theatre, party). For a new one, draw 640 x 640 SVG scenery there and keep the middle clear.
 - `sky` and `color`: two six-digit hex colours, for the page and for the tile behind the print
 - `quip`: the first-person joke that is the headline on the home page (translations in `src/i18n.json`)
 - `who`, `when`, `mood`: gift finder answers, keys from `choices` in `src/labels.json`. The niche slug is the hobby answer, so a new niche also needs an entry under `choices.hobby`.
 - `why` and `extra`: who would wear it, and a small thing to give with it (`en`, `de`, `it`). No invented offers, prices or reviews.
 
-The first design in the file opens the home page. The order in the file is the order everywhere. A design without an Amazon link stays out of the slider and the finder until it has one.
+The first design in the file opens the home page. The order in the file is the order everywhere. A design without an Amazon link stays out of the slider and the finder until it has one: set `amazon` (or `buy`), and it appears there and gets its button. The print goes in `src/images/<img>/artwork.png`, no wider than 5:6 (pad taller prints). Photos `1.jpg`, `2.jpg` … are optional; without them the page leaves the photo part out.
 
 `MOVES` in `worlds.py` gives five prints their own movement (sun, steam, snow, arrow, darts). The masks in `src/site.css` follow the pixels of those exact prints, so do not reuse them.
 

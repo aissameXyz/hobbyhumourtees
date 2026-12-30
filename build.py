@@ -42,9 +42,9 @@ PRODUCT_NAMES = {"en": {"sweatshirt": "Sweatshirt", "tshirt": "T-shirt", "hoodie
 AND = {"en": "and", "de": "und", "it": "e"}
 
 T = {
- "en": dict(soon="Coming soon to {m}", 
+ "en": dict(soon="{m} link coming soon", 
    home="Home", 
-   soon_long="This design is being published on {m}. The link appears here as soon as it is live.",
+   soon_long="This design is new here. The shop button appears on this page as soon as we have the link.",
    note="Sold and shipped by Amazon. Sizes, colours and prices are on the product page.",
    abroad="This design is sold on {m}. Amazon ships many items abroad: check delivery to your country at checkout.",
    hob_h="By hobby", guides_h="From the blog", guides_p="Hobby tips and honest gift ideas for the hobbies we design for.", cat_gifts="Gifts", cat_hobbies="Hobbies", other_lang="In other languages", blog_title="Blog: hobby tips and gift ideas", blog_desc="Hobby tips and honest gift ideas: darts, allotment, sauna, airsoft, retirement and graduation.", all_posts="All posts", more_posts="More from the blog",
@@ -54,9 +54,9 @@ T = {
    bar="This page is also available in English.", bar_go="Switch to English",
    hub_guides="{n} guides and gift ideas", hub_gifts="Gift ideas", hub_faq="{n}: questions and answers", hub_other="More hobbies", hub_all="All {n} designs, guides and gift ideas", hub_more="More about {n}", gift_guides="Gift guides", gift_hobbies="Browse these hobbies",
    notfound="Sorry, can’t find it.", notfound_p="That page has wandered off to the allotment.", back="Back to all designs"),
- "de": dict(soon="Bald auf {m}", 
+ "de": dict(soon="Link zu {m} folgt bald", 
    home="Startseite", 
-   soon_long="Dieses Motiv wird gerade auf {m} veröffentlicht. Der Link erscheint hier, sobald es live ist.",
+   soon_long="Dieses Motiv ist neu hier. Der Shop-Button erscheint auf dieser Seite, sobald wir den Link haben.",
    note="Verkauf und Versand durch Amazon. Größen, Farben und Preise stehen auf der Produktseite.",
    abroad="Dieses Motiv gibt es auf {m}. Amazon liefert viele Artikel ins Ausland: Prüfe die Lieferung an der Kasse.",
    hob_h="Nach Hobby", guides_h="Aus dem Blog", guides_p="Hobby-Tipps und ehrliche Geschenkideen für die Hobbys, für die wir gestalten.", cat_gifts="Geschenke", cat_hobbies="Hobbys", other_lang="In anderen Sprachen", blog_title="Blog: Hobby-Tipps und Geschenkideen", blog_desc="Hobby-Tipps und ehrliche Geschenkideen: Sauna, Darts, Garten, Airsoft, Rente und Abi.", all_posts="Alle Beiträge", more_posts="Mehr aus dem Blog",
@@ -66,9 +66,9 @@ T = {
    bar="Diese Seite gibt es auch auf Deutsch.", bar_go="Auf Deutsch ansehen",
    hub_guides="{n}: Ratgeber und Geschenkideen", hub_gifts="Geschenkideen", hub_faq="{n}: Fragen und Antworten", hub_other="Weitere Hobbys", hub_all="Alle {n} Motive, Ratgeber und Geschenkideen", hub_more="Mehr zum Thema {n}", gift_guides="Geschenk-Ratgeber", gift_hobbies="Diese Hobbys entdecken",
    notfound="Seite nicht gefunden", notfound_p="Diese Seite ist wohl im Schrebergarten.", back="Zu allen Motiven"),
- "it": dict(soon="Presto su {m}", 
+ "it": dict(soon="Link {m} in arrivo", 
    home="Home", 
-   soon_long="Questa grafica è in pubblicazione su {m}. Il link apparirà qui appena sarà online.",
+   soon_long="Questa grafica è appena arrivata. Il pulsante per lo shop comparirà qui appena avremo il link.",
    note="Venduto e spedito da Amazon. Taglie, colori e prezzi sono sulla pagina del prodotto.",
    abroad="Questa grafica è in vendita su {m}. Amazon spedisce molti articoli all'estero: controlla la consegna al checkout.",
    hob_h="Per hobby", guides_h="Dal blog", guides_p="Consigli sugli hobby e idee regalo oneste per gli hobby che disegniamo.", cat_gifts="Regali", cat_hobbies="Hobby", other_lang="In altre lingue", blog_title="Blog: consigli sugli hobby e idee regalo", blog_desc="Consigli sugli hobby e idee regalo: softair, freccette, orto, sauna, pensione e maturità.", all_posts="Tutti gli articoli", more_posts="Altro dal blog",
@@ -170,7 +170,7 @@ def localize(lang):
         links = dict(d.get("amazon_links", {}))
         for b in d.get("buy", []):
             links.setdefault(b["store"], b["url"])
-        url, market = d["amazon"], d["market"]
+        url, market = d["amazon"], d.get("markets", {}).get(lang, d["market"])
         for s in STORE_PREF[lang]:
             if s in links:
                 url, market = links[s], "Amazon." + s
@@ -217,6 +217,9 @@ def build_images():
         art.thumbnail((640, 640), Image.LANCZOS)
         art.save(os.path.join(dst, "artwork.webp"), quality=85, method=6)
         d["_art"] = art.size
+        if not d["_imgs"]:  # no photo yet: the print on its colour stands in when the page is shared
+            card_ = Image.new("RGB", (1200, 1200), d["color"]); big = art.resize((int(art.width * 1.6), int(art.height * 1.6)), Image.LANCZOS)
+            card_.paste(big, ((1200 - big.width) // 2, (1200 - big.height) // 2), big); card_.save(os.path.join(dst, "share.jpg"), quality=84)
         art.thumbnail((260, 260), Image.LANCZOS)
         art.save(os.path.join(dst, "artwork-sm.webp"), quality=85, method=6)
     logo = Image.open(os.path.join(SRC, "brand", "logo.png")).convert("RGB")
@@ -354,6 +357,9 @@ def art(d, small=False, alt="", lazy=True):
     """The transparent print."""
     return f'<img{" loading=lazy" if lazy else ""} src="{{R}}img/{d["slug"]}/{"artwork-sm" if small else "artwork"}.webp" alt="{e(alt)}" width="{d["_art"][0]}" height="{d["_art"][1]}">'
 
+def main_img(d):
+    return f"{BASE}/img/{d['slug']}/{'1' if d['_imgs'] else 'share'}.jpg"
+
 def moving(d):
     return worlds.illustration(d["img"], f'{{R}}img/{d["slug"]}/artwork.webp', d["_art"])
 
@@ -367,7 +373,7 @@ def tint(d):
 
 def card(d, lang):
     o = OPT[lang]
-    return f'<a class="card" href="{{L}}designs/{d["slug"]}/"><div style="background:{d["color"]}">{art(d, alt=d["summary"])}</div><small>{e(o["hobby"][d["niche"]])} · {e(o["language"][lbase(d["lang"])])}</small><h3 lang="{d["lang"]}">{e(d["name"])} ↗</h3></a>'
+    return f'<a class="card" href="{{L}}designs/{d["slug"]}/"><div style="background:{d["color"]}">{art(d, alt=d["summary"])}</div><small>{e(o["hobby"][d["niche"]])} · {e(o["language"][lbase(d["lang"])])}{"" if offers(d) else " · " + e(W[lang]["soon"])}</small><h3 lang="{d["lang"]}">{e(d["name"])}\u00a0↗</h3></a>'
 
 def offers(d):
     """Every live listing as (store, item, url)."""
@@ -431,7 +437,11 @@ def build_lang(lang):
     def posts(gl): return f'<div class="ideas">{"".join(gcard(g) for g in gl)}</div>'
     def grid(dl): return f'<div class="grid">{"".join(card(d, lang) for d in dl)}</div>'
     live = live_first(ds)
-    show = [d for d in live if offers(d)]
+    show = [d for d in live if offers(d)]  # the slider and the finder only show what can be bought
+    used = {"who": {x for d in show for x in d["who"]}, "when": {x for d in show for x in d["when"]}, "hobby": {d["niche"] for d in show},
+            "mood": {d["mood"] for d in show}, "language": {lbase(d["lang"]) for d in show},
+            "store": {x[0] for d in show for x in offers(d)}, "item": {x[1] for d in show for x in offers(d)}}
+    fo = {g: {k: v for k, v in x.items() if k in used[g]} for g, x in o.items()}
 
     # ---------- home
     def slide(d, n):
@@ -458,10 +468,10 @@ def build_lang(lang):
 
     # ---------- gift finder
     quiz = "".join(f"""<fieldset><legend><b>{k:02d}</b> {e(w[g])}</legend>
-{''.join(f'<button type="button" data-group="{g}" data-value="{v}" aria-pressed="false">{e(name)}</button>' for v, name in o[g].items())}</fieldset>""" for k, g in enumerate(("who", "when", "hobby", "mood"), 1))
-    limits = "".join(f'<label>{e(w[g])}<select name="{g}"><option value="">{e(w["any"])}</option>{"".join(f"<option value={v}>{e(name)}</option>" for v, name in o[g].items())}</select></label>' for g in ("store", "item", "language"))
+{''.join(f'<button type="button" data-group="{g}" data-value="{v}" aria-pressed="false">{e(name)}</button>' for v, name in fo[g].items())}</fieldset>""" for k, g in enumerate(("who", "when", "hobby", "mood"), 1))
+    limits = "".join(f'<label>{e(w[g])}<select name="{g}"><option value="">{e(w["any"])}</option>{"".join(f"<option value={v}>{e(name)}</option>" for v, name in fo[g].items())}</select></label>' for g in ("store", "item", "language"))
     data = {"data": [{"key": d["img"], "who": d["who"], "when": d["when"], "mood": d["mood"], "hobby": d["niche"], "lang": d["lang"],
-                      "offers": [{"store": s, "item": i, "url": u} for s, i, u in offers(d)]} for d in show], "opts": o, "w": w}
+                      "offers": [{"store": s, "item": i, "url": u} for s, i, u in offers(d)]} for d in show], "opts": fo, "w": w}
     ideas = "".join(f"""<article data-key="{d['img']}">
 <a href="{{L}}designs/{d['slug']}/" class="poster" style="background:{d['color']}">{art(d, alt=d['summary'])}</a>
 <div class="idea-copy"><small>{e(o['hobby'][d['niche']])} · {e(w['print'])} · {e(o['language'][lbase(d['lang'])])}</small>
@@ -508,14 +518,14 @@ def build_lang(lang):
         ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "@id": u, "url": u, "name": n["title"], "description": ndesc, "inLanguage": lang,
                "isPartOf": {"@id": SITE_ID}, "publisher": {"@id": ORG_ID},
                "about": hobby_entity(n["slug"], n["name"]),
-               "primaryImageOfPage": f"{BASE}/img/{nd[0]['slug']}/1.jpg",
+               "primaryImageOfPage": main_img(nd[0]),
                "hasPart": [{"@type": "BlogPosting", "headline": g["title"], "url": guide_url(g), "inLanguage": g["lang"]} for g in hub_guides],
                "breadcrumb": crumbs([(t["home"], HOME), (n["name"], u)])}, itemlist(nd, lang)]
         if faq:
             ld.append({"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": lang, "mainEntity": [
                 {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]})
         page(f"niche:{n['slug']}", lang, f"{P}niches/{n['slug']}/index.html", n.get("seo_title") or f"{n['title']} | {BRAND}",
-             ndesc, body, og_img=f"{BASE}/img/{nd[0]['slug']}/1.jpg", jsonld=ld, world=nd[0]["sky"])
+             ndesc, body, og_img=main_img(nd[0]), jsonld=ld, world=nd[0]["sky"])
 
     # ---------- gift collections
     def gift_extra(gd):
@@ -538,7 +548,7 @@ def build_lang(lang):
                "about": [hobby_entity(x["slug"], x["name"]) for x in ns if any(d["niche"] == x["slug"] for d in gd)],
                "breadcrumb": crumbs([(t["home"], HOME), (g["label"], u)])}, itemlist(gd, lang)]
         page(f"gift:{g['slug']}", lang, f"{P}gifts/{g['slug']}/index.html", f"{g['title']} | {BRAND}", g["intro"][:158], body,
-             og_img=f"{BASE}/img/{f['slug']}/1.jpg", jsonld=ld, world=f["sky"])
+             og_img=main_img(f), jsonld=ld, world=f["sky"])
 
     # ---------- designs
     for d in ds:
@@ -551,37 +561,39 @@ def build_lang(lang):
             abroad = "" if any(x[7:] in STORE_PREF[lang] for x in stores) else " " + t["abroad"].format(m=f" {AND[lang]} ".join(stores))
             buy = f'<h4>{e(w["buy"])}</h4>{offer_links(d, lang)}<small>{e(t["note"] + abroad)}</small>'
         else:
-            buy = f'<h4>{e(t["soon"].format(m=d["market"]))}</h4><small>{e(t["soon_long"].format(m=d["market"]))}</small>'
+            buy = f'<h4>{e(t["soon"].format(m=d["_market"]))}</h4><small>{e(t["soon_long"].format(m=d["_market"]))}</small>'
         # the designs that share most with this one: hobby first, then style and occasion
         rank = lambda q: 5 * (q["niche"] == d["niche"]) + 2 * (q["mood"] == d["mood"]) + len(set(q["when"]) & set(d["when"]))
         related = sorted((q for q in ds if q is not d), key=rank, reverse=True)[:4]
         gl = sorted((g for g in guides if d["slug"] in g["designs"]), key=lambda g: lbase(g["lang"]) != lang)[:4]
         links = [(f'{{L}}niches/{n["slug"]}/', t["hub_all"].format(n=n["name"]))] + [(f'{{L}}gifts/{x}/', gby[x]["title"]) for x in d.get("tags", []) if x in gby]
+        side = f"""<div class="story-text">{''.join(f'<p>{e(p)}</p>' for p in d['body'])}</div>""", f"""<div class="postcard"><h3>{e(w['ideal'])}</h3><p>{e(d['why'][lang])}</p><h3>{e(w['pair'])}</h3><p>{e(d['extra'][lang])}</p>{cta}</div>"""
+        wear = f"""<section class="wear"><div><h2>{e(w['shop'])}</h2><div class="photo"><img src="{img(imgs[0])}.webp" alt="{e(d.get('alt') or d['name'])}" width="{imgs[0][1]}" height="{imgs[0][2]}"></div><div class="thumbs">{thumbs}</div></div>
+<div>{side[0]}{side[1]}</div></section>""" if imgs else f'<section class="wear">{side[0]}{side[1]}</section>'
         body = f"""<article class="design {tint(d)}">
 <p class="crumbs">{home}</p><section class="feature">{world(d, d['summary'])}
-<div class="buy"><a class="badge" href="{fi}#hobby={d['niche']}">{e(o['hobby'][d['niche']])} ↗</a><h1 lang="{d['lang']}">{e(d['name'])}</h1>
+<div class="buy"><a class="badge" href="{f"{fi}#hobby={d['niche']}" if stores else f"{{L}}niches/{d['niche']}/"}">{e(o['hobby'][d['niche']])} ↗</a><h1 lang="{d['lang']}">{e(d['name'])}</h1>
 <h3>{e(d['quip'])}</h3><p>{e(d['summary'])}</p><small>{e(w['print'])} · {e(o['language'][lbase(d['lang'])])}</small>
 {buy}</div></section>
-<section class="wear"><div><h2>{e(w['shop'])}</h2><div class="photo"><img src="{img(imgs[0])}.webp" alt="{e(d.get('alt') or d['name'])}" width="{imgs[0][1]}" height="{imgs[0][2]}"></div><div class="thumbs">{thumbs}</div></div>
-<div><div class="story-text">{''.join(f'<p>{e(p)}</p>' for p in d['body'])}</div><div class="postcard"><h3>{e(w['ideal'])}</h3><p>{e(d['why'][lang])}</p><h3>{e(w['pair'])}</h3><p>{e(d['extra'][lang])}</p>{cta}</div></div></section>
+{wear}
 <h2>{e(w['more'])}</h2>{grid(related)}
 <section class="sec"><h2>{e(t['hub_more'].format(n=n['name']))}</h2>{posts(gl)}{chips(links)}</section></article>"""
         desc = d.get("seo_desc") or (d["summary"] + " " + d["body"][0])[:158]
         u = f"{HOME}designs/{d['slug']}/"
         ld = {"@context": "https://schema.org", "@type": "ItemPage", "@id": u, "url": u, "name": d.get("seo_title") or d["name"], "inLanguage": lang, "description": desc,
               "isPartOf": {"@id": SITE_ID}, "publisher": {"@id": ORG_ID},
-              "primaryImageOfPage": f"{BASE}/img/{d['slug']}/1.jpg",
+              "primaryImageOfPage": main_img(d),
               "about": hobby_entity(n["slug"], n["name"]),
               "mainEntity": {"@type": "VisualArtwork", "name": d["name"], "inLanguage": d["lang"], "description": d["summary"],
                              "artform": "Print design", "artMedium": d["product"],
-                             "image": [f"{BASE}/img/{d['slug']}/{i[0]}.jpg" for i in imgs], "creator": {"@id": ORG_ID},
+                             "image": [f"{BASE}/img/{d['slug']}/{i[0]}.jpg" for i in imgs] or [main_img(d)], "creator": {"@id": ORG_ID},
                              "about": hobby_entity(n["slug"], n["name"]),
                              "keywords": ", ".join([n["name"], d["product"]] + [gby[x]["label"] for x in d.get("tags", []) if x in gby])},
               "breadcrumb": crumbs([(t["home"], HOME), (n["name"], f"{HOME}niches/{n['slug']}/"), (d["name"], u)])}
         rr = "../" * (P.count("/") + 2)
         extra = f'<link rel="preload" as="image" href="{rr}img/{d["slug"]}/artwork.webp">'
         page(f"design:{d['slug']}", lang, f"{P}designs/{d['slug']}/index.html", d.get("seo_title") or f"{d['name']} {d['product']} | {BRAND}",
-             desc, body, og_img=f"{BASE}/img/{d['slug']}/1.jpg", extra_head=extra, jsonld=ld, world=d["sky"])
+             desc, body, og_img=main_img(d), extra_head=extra, jsonld=ld, world=d["sky"])
 
     # ---------- guides written in this language
     for g in guides:
