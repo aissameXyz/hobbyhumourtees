@@ -98,6 +98,53 @@
   ],
   "designs": [
     {
+      "slug": "rentner-2027",
+      "img": "rentner-2027",
+      "niche": "retirement",
+      "lang": "de",
+      "name": "Rentner 2027",
+      "product": "Sweatshirt",
+      "market": "Amazon.de",
+      "amazon": "https://www.amazon.de/dp/B0HT6Q97KF",
+      "summary": "Retro Liegestuhl mit Sonne für den Ruhestand 2027.",
+      "body": [
+        "Ein retro Liegestuhl unter der Sonne und der Spruch Rentner 2027: endlich Feierabend für immer.",
+        "Für den letzten Arbeitstag, die Abschiedsfeier im Büro und alle, die die Tage bis zur Rente zählen."
+      ],
+      "seo_title": "Rentner 2027 Sweatshirt | Lustiger Pullover zum Ruhestand",
+      "seo_desc": "Rentner 2027 Pullover mit retro Liegestuhl und Sonne. Für den letzten Arbeitstag, die Abschiedsfeier und alle, die 2027 in Rente gehen. Auf Amazon.de.",
+      "alt": "Älterer Mann in grauem Rentner 2027 Sweatshirt mit Liegestuhl und Sonne",
+      "quip": "Ab jetzt ist jeden Tag Samstag.",
+      "tags": [
+        "retirement",
+        "for-grandparents",
+        "winter"
+      ],
+      "theme": "beach",
+      "sky": "#99e1e5",
+      "color": "#68d6c3",
+      "who": [
+        "grandparents",
+        "dad",
+        "colleague",
+        "him"
+      ],
+      "when": [
+        "retirement"
+      ],
+      "mood": "quiet",
+      "why": {
+        "en": "For a colleague or relative retiring in 2027. Check the year before ordering.",
+        "de": "Für den Ruhestand 2027. Prüfe vor der Bestellung das Jahr.",
+        "it": "Per chi va in pensione nel 2027. Controlla l’anno prima di ordinare."
+      },
+      "extra": {
+        "en": "Invite them to breakfast on their first free Monday.",
+        "de": "Lade zum Frühstück am ersten freien Montag ein.",
+        "it": "Invita a colazione il primo lunedì libero."
+      }
+    },
+    {
       "slug": "im-only-here-for-the-180s",
       "img": "darts-180",
       "niche": "darts",
@@ -142,78 +189,31 @@
           "url": "https://www.amazon.com/dp/B0HVKYCL32"
         }
       ],
-      "world": "#FFD23F",
-      "scene": "2",
-      "excuse": {
-        "en": "It’s darts night.",
-        "de": "Heute ist Dartsabend.",
-        "it": "Stasera freccette."
+      "theme": "pub",
+      "sky": "#ffcc83",
+      "color": "#ffb489",
+      "who": [
+        "dad",
+        "friend",
+        "grandparents",
+        "him"
+      ],
+      "when": [
+        "winter",
+        "fathers",
+        "birthday"
+      ],
+      "mood": "competitive",
+      "why": {
+        "en": "The friend who calls out the checkout before the commentator.",
+        "de": "Wer den Checkout vor dem Kommentator ansagt.",
+        "it": "Per chi chiama il checkout prima del telecronista."
       },
-      "fx": "darts",
-      "garment": "#1c1a1e"
-    },
-    {
-      "slug": "my-weekend-plan-airsoft",
-      "img": "airsoft-weekend",
-      "niche": "airsoft",
-      "lang": "it",
-      "name": "My Weekend Plan: Airsoft. Mud. Pizza. Repeat.",
-      "product": "T-shirt",
-      "market": "Amazon.it",
-      "amazon": "https://www.amazon.it/dp/B0HT8LPY1N",
-      "summary": "Il piano del weekend di ogni giocatore di softair.",
-      "body": [
-        "Il piano del weekend è semplice: partita in campo, fango sugli anfibi, pizza con la squadra e poi si ricomincia.",
-        "Grafica divertente con occhiali protettivi, impronta di scarpone e trancio di pizza, per chi passa ogni domenica al campo di softair."
-      ],
-      "seo_title": "Maglietta Softair Divertente: My Weekend Plan Airsoft Mud Pizza",
-      "seo_desc": "Maglietta divertente per giocatori di softair: airsoft, fango, pizza e si ricomincia. Grafica originale per il weekend al campo, su Amazon.it.",
-      "alt": "Ragazzo con maglietta nera softair My weekend plan: airsoft, mud, pizza, repeat",
-      "quip": "Il weekend ha già un programma.",
-      "tags": [
-        "for-him",
-        "for-dad"
-      ],
-      "world": "#9DB8FF",
-      "scene": "2",
-      "excuse": {
-        "en": "The weekend’s booked.",
-        "de": "Das Wochenende ist verplant.",
-        "it": "Il weekend è già preso."
-      },
-      "fx": "mud",
-      "garment": "#1c1a1e"
-    },
-    {
-      "slug": "airsoft-papa",
-      "img": "airsoft-papa",
-      "niche": "airsoft",
-      "lang": "de",
-      "name": "Airsoft Papa",
-      "product": "T-Shirt",
-      "market": "Amazon.de",
-      "amazon": "https://www.amazon.de/dp/B0HTC7XBQG",
-      "summary": "Campingstühle, Thermoskanne und Kaffee zwischen den Runden.",
-      "body": [
-        "Zwei Campingstühle, Schutzbrille, Thermoskanne und Kaffeebecher: so sieht die Pause zwischen den Runden aus.",
-        "Für Papas, die am Wochenende lieber auf dem Spielfeld stehen als auf dem Sofa sitzen, und für den Vatertag."
-      ],
-      "seo_title": "Airsoft Papa T-Shirt | Lustiges Shirt für Airsoft Väter",
-      "seo_desc": "Lustiges Airsoft Papa T-Shirt mit Campingstühlen, Thermoskanne und Kaffee zwischen den Runden. Für Väter, die am Wochenende Airsoft spielen.",
-      "alt": "Mann in olivgrünem Airsoft Papa T-Shirt mit Campingstühlen und Thermoskanne",
-      "quip": "Papa hat heute Spieltag.",
-      "tags": [
-        "for-dad",
-        "fathers-day"
-      ],
-      "world": "#C9D86A",
-      "excuse": {
-        "en": "Dad’s got a game.",
-        "de": "Papa hat Spieltag.",
-        "it": "Papà ha una partita."
-      },
-      "fx": "mugs",
-      "garment": "#4a4f33"
+      "extra": {
+        "en": "Write a challenge for a best-of-three match on the card.",
+        "de": "Schreib eine Einladung zu einem Best-of-three aufs Kärtchen.",
+        "it": "Scrivi sul biglietto una sfida al meglio di tre."
+      }
     },
     {
       "slug": "my-allotment-is-where-im-happiest",
@@ -239,14 +239,78 @@
         "retirement",
         "winter"
       ],
-      "world": "#8CCF7E",
-      "excuse": {
-        "en": "The beans need me.",
-        "de": "Die Bohnen brauchen mich.",
-        "it": "L’orto mi aspetta."
+      "theme": "garden",
+      "sky": "#ffe7a6",
+      "color": "#bfd991",
+      "who": [
+        "grandparents",
+        "dad",
+        "friend",
+        "partner",
+        "her"
+      ],
+      "when": [
+        "winter",
+        "birthday",
+        "fathers"
+      ],
+      "mood": "quiet",
+      "why": {
+        "en": "The gardener who takes tea breaks beside the tomatoes.",
+        "de": "Wer seine Teepause am liebsten bei den Tomaten macht.",
+        "it": "Per chi beve il tè tra le piante di pomodoro."
       },
-      "fx": "beans",
-      "garment": "#1c1a1e"
+      "extra": {
+        "en": "Tuck a packet of their favourite seeds inside the card.",
+        "de": "Leg eine Tüte Lieblingssamen in die Karte.",
+        "it": "Infila nella busta i semi della loro varietà preferita."
+      }
+    },
+    {
+      "slug": "cupid-missed",
+      "img": "cupid-missed",
+      "niche": "anti-valentines",
+      "lang": "en-GB",
+      "name": "Cupid Missed",
+      "product": "Sweatshirt",
+      "market": "Amazon.co.uk",
+      "amazon": "https://www.amazon.co.uk/dp/B0HTBZFKCK",
+      "summary": "Groovy lettering and a heart arrow that flew right past.",
+      "body": [
+        "Retro groovy lettering with a looping heart arrow that flew right past. Cupid missed, and that's fine.",
+        "For 14 February, Galentine's nights, singles parties or a cosy night in on your own terms."
+      ],
+      "seo_title": "Cupid Missed Sweatshirt | Funny Anti Valentine's Day Jumper",
+      "seo_desc": "Funny anti-Valentine's jumper with retro groovy lettering and a heart arrow that flew right past. For the happily single. On Amazon.co.uk.",
+      "alt": "Woman wearing a black anti-Valentine's sweatshirt that says Cupid missed with a heart arrow",
+      "quip": "Cupid's aim: terrible. My weekend: great.",
+      "tags": [
+        "valentines",
+        "for-her",
+        "winter"
+      ],
+      "theme": "hearts",
+      "sky": "#ffbfcc",
+      "color": "#c8b5ff",
+      "who": [
+        "friend",
+        "student",
+        "her"
+      ],
+      "when": [
+        "valentines"
+      ],
+      "mood": "cheeky",
+      "why": {
+        "en": "For a happily single friend who already has plans for 14 February.",
+        "de": "Für glückliche Singles, die am 14. Februar schon etwas vorhaben.",
+        "it": "Per chi sta bene da single e ha già programmi per il 14 febbraio."
+      },
+      "extra": {
+        "en": "Add an invitation to a movie night with friends.",
+        "de": "Leg eine Einladung zum Filmabend im Freundeskreis dazu.",
+        "it": "Aggiungi un invito a una serata cinema tra amici."
+      }
     },
     {
       "slug": "id-rather-be-ice-fishing",
@@ -273,14 +337,211 @@
         "winter",
         "fathers-day"
       ],
-      "world": "#A9DDF3",
-      "excuse": {
-        "en": "The fish are biting.",
-        "de": "Die Fische beißen.",
-        "it": "I pesci abboccano."
+      "theme": "lake",
+      "sky": "#bfe6ff",
+      "color": "#a6d9ff",
+      "who": [
+        "dad",
+        "grandparents",
+        "friend",
+        "him"
+      ],
+      "when": [
+        "winter",
+        "fathers",
+        "birthday"
+      ],
+      "mood": "adventure",
+      "why": {
+        "en": "The angler who starts counting down to first ice in autumn.",
+        "de": "Für Angler, die schon im Herbst aufs erste Eis warten.",
+        "it": "Per chi in autunno aspetta già il primo ghiaccio."
       },
-      "fx": "fish",
-      "garment": "#1b2547"
+      "extra": {
+        "en": "Wrap it with a sachet of hot chocolate for the thermos.",
+        "de": "Leg Kakao für die Thermoskanne dazu.",
+        "it": "Aggiungi una bustina di cioccolata per il thermos."
+      }
+    },
+    {
+      "slug": "abi-2027",
+      "img": "abi-2027",
+      "niche": "graduation",
+      "lang": "de",
+      "name": "Abi 2027",
+      "product": "T-Shirt",
+      "market": "Amazon.de",
+      "amazon": "https://www.amazon.de/dp/B0HT6WBRD6",
+      "summary": "Rote Retro Schulglocke: das letzte Klingeln.",
+      "body": [
+        "Eine rote Retro Schulglocke mit ABI und 2027: das letzte Klingeln nach zwölf oder dreizehn Jahren Schule.",
+        "Groß und gut lesbar, damit die ganze Stufe im gleichen Look auftritt: Mottowoche, Abistreich, Abiball und der letzte Schultag."
+      ],
+      "seo_title": "Abi 2027 T-Shirt | Abschluss Shirt mit Retro Schulglocke",
+      "seo_desc": "Abi 2027 T-Shirt mit roter Retro Schulglocke für den Abschlussjahrgang: Mottowoche, Abistreich, Abiball und der letzte Schultag. Auf Amazon.de.",
+      "alt": "Schüler in hellblauem Abi 2027 T-Shirt mit roter Schulglocke",
+      "quip": "Die Glocke klingelt. Für uns zum letzten Mal.",
+      "tags": [
+        "for-students",
+        "graduation"
+      ],
+      "theme": "bell",
+      "sky": "#c6c0ff",
+      "color": "#9dd8ec",
+      "who": [
+        "student",
+        "her"
+      ],
+      "when": [
+        "graduation"
+      ],
+      "mood": "milestone",
+      "why": {
+        "en": "For the German Abitur class of 2027. Check the school year first.",
+        "de": "Für den Abiturjahrgang 2027. Prüfe zuerst den Jahrgang.",
+        "it": "Per chi fa l’Abitur tedesco nel 2027. Controlla prima l’anno scolastico."
+      },
+      "extra": {
+        "en": "Get classmates to sign a photo of the last school day.",
+        "de": "Lass die Klasse ein Foto vom letzten Schultag unterschreiben.",
+        "it": "Fai firmare ai compagni una foto dell’ultimo giorno di scuola."
+      }
+    },
+    {
+      "slug": "my-weekend-plan-airsoft",
+      "img": "airsoft-weekend",
+      "niche": "airsoft",
+      "lang": "it",
+      "name": "My Weekend Plan: Airsoft. Mud. Pizza. Repeat.",
+      "product": "T-shirt",
+      "market": "Amazon.it",
+      "amazon": "https://www.amazon.it/dp/B0HT8LPY1N",
+      "summary": "Il piano del weekend di ogni giocatore di softair.",
+      "body": [
+        "Il piano del weekend è semplice: partita in campo, fango sugli anfibi, pizza con la squadra e poi si ricomincia.",
+        "Grafica divertente con occhiali protettivi, impronta di scarpone e trancio di pizza, per chi passa ogni domenica al campo di softair."
+      ],
+      "seo_title": "Maglietta Softair Divertente: My Weekend Plan Airsoft Mud Pizza",
+      "seo_desc": "Maglietta divertente per giocatori di softair: airsoft, fango, pizza e si ricomincia. Grafica originale per il weekend al campo, su Amazon.it.",
+      "alt": "Ragazzo con maglietta nera softair My weekend plan: airsoft, mud, pizza, repeat",
+      "quip": "Il weekend ha già un programma.",
+      "tags": [
+        "for-him",
+        "for-dad"
+      ],
+      "theme": "trail",
+      "sky": "#b5ddca",
+      "color": "#f6d369",
+      "who": [
+        "friend",
+        "student",
+        "him"
+      ],
+      "when": [
+        "birthday"
+      ],
+      "mood": "adventure",
+      "why": {
+        "en": "The teammate who books the pizza table before the game.",
+        "de": "Für den Teamkollegen, der vor dem Spiel schon die Pizza bestellt.",
+        "it": "Per chi prenota la pizzeria prima della partita."
+      },
+      "extra": {
+        "en": "Add a handwritten pizza voucher for after the next game.",
+        "de": "Leg einen selbst geschriebenen Pizzagutschein fürs nächste Spiel dazu.",
+        "it": "Aggiungi un buono pizza per il dopo partita."
+      }
+    },
+    {
+      "slug": "objection-im-in-mock-trial",
+      "img": "mock-trial-objection",
+      "niche": "mock-trial",
+      "lang": "en-US",
+      "name": "Objection! I'm In Mock Trial",
+      "product": "T-shirt",
+      "market": "Amazon.com",
+      "amazon": "https://www.amazon.com/dp/B0HT6R642B",
+      "summary": "A green case binder with an OBJECTION! tab.",
+      "body": [
+        "A green case binder with an OBJECTION! tab says it all: weekends at competitions, evenings on case files.",
+        "For high school and college mock trial teams, attorneys, witnesses, timekeepers and the teacher who coaches them."
+      ],
+      "seo_title": "Objection! I'm In Mock Trial T-Shirt | Funny Mock Trial Shirt",
+      "seo_desc": "Funny mock trial shirt with a green case binder and an OBJECTION! tab. For high school and college mock trial teams, attorneys and coaches. On Amazon.com.",
+      "alt": "Student wearing a black t-shirt with a case binder that says Objection! I'm in mock trial",
+      "quip": "Objection sustained. Outfit approved.",
+      "tags": [
+        "for-students",
+        "graduation"
+      ],
+      "theme": "court",
+      "sky": "#ffcea5",
+      "color": "#ffb798",
+      "who": [
+        "student",
+        "friend",
+        "her"
+      ],
+      "when": [
+        "graduation",
+        "birthday"
+      ],
+      "mood": "competitive",
+      "why": {
+        "en": "The mock trial teammate who practises objections at dinner.",
+        "de": "Für alle, die beim Abendessen Einsprüche üben.",
+        "it": "Per chi si esercita a fare obiezione anche a cena."
+      },
+      "extra": {
+        "en": "Write the card like a verdict from the whole team.",
+        "de": "Schreib die Karte als Urteil des ganzen Teams.",
+        "it": "Scrivi il biglietto come una sentenza di tutta la squadra."
+      }
+    },
+    {
+      "slug": "airsoft-papa",
+      "img": "airsoft-papa",
+      "niche": "airsoft",
+      "lang": "de",
+      "name": "Airsoft Papa",
+      "product": "T-Shirt",
+      "market": "Amazon.de",
+      "amazon": "https://www.amazon.de/dp/B0HTC7XBQG",
+      "summary": "Campingstühle, Thermoskanne und Kaffee zwischen den Runden.",
+      "body": [
+        "Zwei Campingstühle, Schutzbrille, Thermoskanne und Kaffeebecher: so sieht die Pause zwischen den Runden aus.",
+        "Für Papas, die am Wochenende lieber auf dem Spielfeld stehen als auf dem Sofa sitzen, und für den Vatertag."
+      ],
+      "seo_title": "Airsoft Papa T-Shirt | Lustiges Shirt für Airsoft Väter",
+      "seo_desc": "Lustiges Airsoft Papa T-Shirt mit Campingstühlen, Thermoskanne und Kaffee zwischen den Runden. Für Väter, die am Wochenende Airsoft spielen.",
+      "alt": "Mann in olivgrünem Airsoft Papa T-Shirt mit Campingstühlen und Thermoskanne",
+      "quip": "Papa hat heute Spieltag.",
+      "tags": [
+        "for-dad",
+        "fathers-day"
+      ],
+      "theme": "camp",
+      "sky": "#ffdf91",
+      "color": "#a9dace",
+      "who": [
+        "dad",
+        "him"
+      ],
+      "when": [
+        "fathers",
+        "birthday"
+      ],
+      "mood": "adventure",
+      "why": {
+        "en": "A dad whose match-day kit always includes coffee.",
+        "de": "Für den Papa, der am Spieltag immer Kaffee dabei hat.",
+        "it": "Per il papà che porta sempre il caffè in campo."
+      },
+      "extra": {
+        "en": "Pack a bag of his usual coffee for the next game.",
+        "de": "Pack seinen Lieblingskaffee für den nächsten Spieltag ein.",
+        "it": "Aggiungi il suo caffè preferito per la prossima partita."
+      }
     },
     {
       "slug": "ich-komme-nur-zum-aufguss",
@@ -305,143 +566,31 @@
         "for-him",
         "winter"
       ],
-      "world": "#FFA35C",
-      "excuse": {
-        "en": "It’s sauna night.",
-        "de": "Gleich ist Aufguss.",
-        "it": "Sta per iniziare l’Aufguss."
+      "theme": "cedar",
+      "sky": "#ffd1b9",
+      "color": "#ffadb4",
+      "who": [
+        "friend",
+        "partner",
+        "grandparents",
+        "him",
+        "her"
+      ],
+      "when": [
+        "winter",
+        "birthday"
+      ],
+      "mood": "quiet",
+      "why": {
+        "en": "The sauna regular who plans the day around the next infusion.",
+        "de": "Wer den Tag nach dem nächsten Aufguss plant.",
+        "it": "Per chi organizza la giornata in base alla prossima gettata di vapore."
       },
-      "fx": "steam",
-      "garment": "#1c1a1e"
-    },
-    {
-      "slug": "rentner-2027",
-      "img": "rentner-2027",
-      "niche": "retirement",
-      "lang": "de",
-      "name": "Rentner 2027",
-      "product": "Sweatshirt",
-      "market": "Amazon.de",
-      "amazon": "https://www.amazon.de/dp/B0HT6Q97KF",
-      "summary": "Retro Liegestuhl mit Sonne für den Ruhestand 2027.",
-      "body": [
-        "Ein retro Liegestuhl unter der Sonne und der Spruch Rentner 2027: endlich Feierabend für immer.",
-        "Für den letzten Arbeitstag, die Abschiedsfeier im Büro und alle, die die Tage bis zur Rente zählen."
-      ],
-      "seo_title": "Rentner 2027 Sweatshirt | Lustiger Pullover zum Ruhestand",
-      "seo_desc": "Rentner 2027 Pullover mit retro Liegestuhl und Sonne. Für den letzten Arbeitstag, die Abschiedsfeier und alle, die 2027 in Rente gehen. Auf Amazon.de.",
-      "alt": "Älterer Mann in grauem Rentner 2027 Sweatshirt mit Liegestuhl und Sonne",
-      "quip": "Ab jetzt ist jeden Tag Samstag.",
-      "tags": [
-        "retirement",
-        "for-grandparents",
-        "winter"
-      ],
-      "world": "#6CCBD0",
-      "scene": "2",
-      "excuse": {
-        "en": "I’m retired.",
-        "de": "Ich bin in Rente.",
-        "it": "Sono in pensione."
-      },
-      "fx": "days",
-      "garment": "#55525b"
-    },
-    {
-      "slug": "abi-2027",
-      "img": "abi-2027",
-      "niche": "graduation",
-      "lang": "de",
-      "name": "Abi 2027",
-      "product": "T-Shirt",
-      "market": "Amazon.de",
-      "amazon": "https://www.amazon.de/dp/B0HT6WBRD6",
-      "summary": "Rote Retro Schulglocke: das letzte Klingeln.",
-      "body": [
-        "Eine rote Retro Schulglocke mit ABI und 2027: das letzte Klingeln nach zwölf oder dreizehn Jahren Schule.",
-        "Groß und gut lesbar, damit die ganze Stufe im gleichen Look auftritt: Mottowoche, Abistreich, Abiball und der letzte Schultag."
-      ],
-      "seo_title": "Abi 2027 T-Shirt | Abschluss Shirt mit Retro Schulglocke",
-      "seo_desc": "Abi 2027 T-Shirt mit roter Retro Schulglocke für den Abschlussjahrgang: Mottowoche, Abistreich, Abiball und der letzte Schultag. Auf Amazon.de.",
-      "alt": "Schüler in hellblauem Abi 2027 T-Shirt mit roter Schulglocke",
-      "quip": "Die Glocke klingelt. Für uns zum letzten Mal.",
-      "tags": [
-        "for-students",
-        "graduation"
-      ],
-      "world": "#F47F5B",
-      "scene": "2",
-      "excuse": {
-        "en": "School’s nearly out.",
-        "de": "Ich mach grad Abi.",
-        "it": "Ho la maturità."
-      },
-      "fx": "bell",
-      "garment": "#8fb4e6"
-    },
-    {
-      "slug": "objection-im-in-mock-trial",
-      "img": "mock-trial-objection",
-      "niche": "mock-trial",
-      "lang": "en-US",
-      "name": "Objection! I'm In Mock Trial",
-      "product": "T-shirt",
-      "market": "Amazon.com",
-      "amazon": "https://www.amazon.com/dp/B0HT6R642B",
-      "summary": "A green case binder with an OBJECTION! tab.",
-      "body": [
-        "A green case binder with an OBJECTION! tab says it all: weekends at competitions, evenings on case files.",
-        "For high school and college mock trial teams, attorneys, witnesses, timekeepers and the teacher who coaches them."
-      ],
-      "seo_title": "Objection! I'm In Mock Trial T-Shirt | Funny Mock Trial Shirt",
-      "seo_desc": "Funny mock trial shirt with a green case binder and an OBJECTION! tab. For high school and college mock trial teams, attorneys and coaches. On Amazon.com.",
-      "alt": "Student wearing a black t-shirt with a case binder that says Objection! I'm in mock trial",
-      "quip": "Objection sustained. Outfit approved.",
-      "tags": [
-        "for-students",
-        "graduation"
-      ],
-      "world": "#FF9FB6",
-      "scene": "2",
-      "excuse": {
-        "en": "I’m due in court.",
-        "de": "Ich muss vor Gericht.",
-        "it": "Ho un’udienza."
-      },
-      "fx": "objection",
-      "garment": "#1c1a1e"
-    },
-    {
-      "slug": "cupid-missed",
-      "img": "cupid-missed",
-      "niche": "anti-valentines",
-      "lang": "en-GB",
-      "name": "Cupid Missed",
-      "product": "Sweatshirt",
-      "market": "Amazon.co.uk",
-      "amazon": "https://www.amazon.co.uk/dp/B0HTBZFKCK",
-      "summary": "Groovy lettering and a heart arrow that flew right past.",
-      "body": [
-        "Retro groovy lettering with a looping heart arrow that flew right past. Cupid missed, and that's fine.",
-        "For 14 February, Galentine's nights, singles parties or a cosy night in on your own terms."
-      ],
-      "seo_title": "Cupid Missed Sweatshirt | Funny Anti Valentine's Day Jumper",
-      "seo_desc": "Funny anti-Valentine's jumper with retro groovy lettering and a heart arrow that flew right past. For the happily single. On Amazon.co.uk.",
-      "alt": "Woman wearing a black anti-Valentine's sweatshirt that says Cupid missed with a heart arrow",
-      "quip": "Cupid's aim: terrible. My weekend: great.",
-      "tags": [
-        "valentines",
-        "for-her",
-        "winter"
-      ],
-      "world": "#C9ABF5",
-      "excuse": {
-        "en": "I’ve got plans. With me.",
-        "de": "Ich hab ein Date. Mit mir.",
-        "it": "Ho un impegno. Con me."
-      },
-      "fx": "cupid",
-      "garment": "#1c1a1e"
+      "extra": {
+        "en": "Write a date for a sauna afternoon together.",
+        "de": "Schlag auf der Karte einen gemeinsamen Saunanachmittag vor.",
+        "it": "Proponi un pomeriggio in sauna insieme."
+      }
     }
   ],
   "gifts": [

@@ -5,6 +5,7 @@ Static multilingual site (English at /, German at /de/, Italian at /it/), served
 - `src/site.json`: designs (Amazon link, native-language text, tags), hobbies, gift collections, base URL, Pinterest verify code, legal_name / legal_address / contact_email
 - `src/i18n.json`: translations of designs, hobbies and gift collections
 - `src/guides.json`: gift guide articles (published only in their own language)
+- `src/labels.json`: short labels, the gift finder's questions and answers, starting points (each as English, German, Italian)
 - `src/site.css`, `src/images/<design>/` (1.jpg = main photo, artwork.png = print art)
 - Build: `pip install pillow && python3 build.py`, then commit `docs/`
 
@@ -12,15 +13,20 @@ Per-store links: add `"amazon_links": {"de": "...", "it": "...", "co.uk": "...",
 
 ## Look of the site
 
-Every shirt is an excuse: "Sorry, can't. It's darts night." Each design has its own colour and its model says the line.
+Living Prints: every print stands in an illustrated world of its own (a beach, a pub, a frozen lake). No models on the home page; the photos are on each design's page.
 
-- `src/site.json`, per design: `world` (background colour), `excuse` (`en`, `de`, `it`, under about 28 characters) and optional `scene` (number of the lifestyle photo used on the tiles).
-- `src/cutouts/<img>.webp`: the studio photo (1.jpg) with its background removed, cropped to the person, transparent WebP about 1500 px high. A design without one still gets a tile but is left out of the home page picker.
-- `src/fonts/`: `display.woff2` for headlines, `text.woff2` for everything else, both SIL Open Font License. Swap the file to change the font.
+A design in `src/site.json` needs, next to its texts and links:
 
-## Motion
+- `theme`: a scene from `SCENES` in `worlds.py` (beach, pub, lake, garden, trail, camp, cedar, bell, court, hearts). For a new one, draw 640 x 640 SVG scenery there and keep the middle clear.
+- `sky` and `color`: two six-digit hex colours, for the page and for the tile behind the print
+- `quip`: the first-person joke that is the headline on the home page (translations in `src/i18n.json`)
+- `who`, `when`, `mood`: gift finder answers, keys from `choices` in `src/labels.json`. The niche slug is the hobby answer, so a new niche also needs an entry under `choices.hobby`.
+- `why` and `extra`: who would wear it, and a small thing to give with it (`en`, `de`, `it`). No invented offers, prices or reviews.
 
-`src/site.js` runs every animation; pages work without it, and visitors who ask their device for reduced motion get the still version.
+The first design in the file opens the home page. The order in the file is the order everywhere. A design without an Amazon link stays out of the slider and the finder until it has one.
 
-- Each design has an `fx` in `site.json`: `darts`, `steam`, `mud`, `mugs`, `beans`, `fish`, `days`, `bell`, `objection` or `cupid`. A new design can reuse one or leave it out. `garment` is the shirt colour on the washing line.
-- `src/fx/`: pieces cut out of the prints. `src/matter.min.js`: Matter.js 0.20 (MIT), loaded only when the falling hobby names come near the screen.
+`MOVES` in `worlds.py` gives five prints their own movement (sun, steam, snow, arrow, darts). The masks in `src/site.css` follow the pixels of those exact prints, so do not reuse them.
+
+- `src/site.js`: slider, photo switcher, menu, gift finder. `src/match.js`: the finder's matching (hobby 8, occasion 4, person 2, style 1; store, garment and print language are never relaxed). Pages work without JavaScript, and visitors who ask for reduced motion get the still version.
+- The finder keeps its answers in the part of the address after `#`; the gift card text never leaves the device.
+- `src/fonts/`: `display.woff2` for headlines, `text.woff2` for everything else, both SIL Open Font License.

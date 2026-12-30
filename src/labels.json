@@ -1,0 +1,113 @@
+{
+ "words": {
+  "mystery": ["Stuck? Pick something they’d say.", "Keine Idee? Wähle einen typischen Spruch.", "A corto di idee? Scegli una frase da loro."],
+  "localLink": ["Local preview only. Share links after publishing.", "Lokale Vorschau. Links erst nach Veröffentlichung teilen.", "Anteprima locale. Condividi i link dopo la pubblicazione."],
+  "gift": ["Gift finder", "Geschenkfinder", "Trova un regalo"],
+  "all": ["Shop all", "Alle Motive", "Tutti i design"],
+  "more": ["More designs", "Weitere Motive", "Altri design"],
+  "about": ["About", "Über uns", "Chi siamo"],
+  "aboutText": ["Funny shirts and jumpers for people whose hobby comes first. Pick your excuse and wear it.", "Lustige Shirts und Pullover für alle, bei denen das Hobby an erster Stelle steht. Such dir deine Ausrede aus und trag sie.", "Magliette e felpe divertenti per chi mette il proprio hobby al primo posto. Scegli la tua scusa e indossala."],
+  "hobbies": ["Hobbies", "Hobbys", "Hobby"],
+  "next": ["Next design", "Nächstes Motiv", "Design successivo"],
+  "prev": ["Previous design", "Vorheriges Motiv", "Design precedente"],
+  "see": ["See the design", "Motiv ansehen", "Vedi il design"],
+  "shop": ["See it on", "Angezogen ansehen", "Guarda la vestibilità"],
+  "print": ["Print language", "Drucksprache", "Lingua della stampa"],
+  "buy": ["Choose a garment and store", "Kleidungsstück und Shop wählen", "Scegli il capo e il negozio"],
+  "pair": ["A little something to go with it", "Eine kleine Zugabe", "Un pensiero da abbinare"],
+  "ideal": ["Who would wear this?", "Wer würde das tragen?", "Chi lo indosserebbe?"],
+  "findTitle": ["Gift finder for hobby lovers", "Geschenkfinder für Hobbyfans", "Trova regali per chi ha una passione"],
+  "intro": ["Pick a few clues. Get a shirt, a little extra to go with it and a card to print.", "Wähle ein paar Hinweise. Finde ein Motiv, eine kleine Zugabe und eine Karte zum Ausdrucken.", "Scegli qualche indizio. Trova un capo, un pensiero da abbinare e un biglietto da stampare."],
+  "who": ["Who’s it for?", "Für wen?", "Per chi?"],
+  "when": ["What’s the occasion?", "Zu welchem Anlass?", "Per quale occasione?"],
+  "hobby": ["What do they love?", "Was machen sie gern?", "Cosa ama fare?"],
+  "mood": ["What’s their style?", "Wie ticken sie?", "Che tipo è?"],
+  "limits": ["Store, garment & print language", "Shop, Kleidung und Drucksprache", "Negozio, capo e lingua della stampa"],
+  "store": ["Amazon store", "Amazon-Shop", "Negozio Amazon"],
+  "item": ["Garment", "Kleidungsstück", "Capo"],
+  "language": ["Print language", "Drucksprache", "Lingua della stampa"],
+  "any": ["Any", "Alle", "Qualsiasi"],
+  "hint": ["Pick one clue per question. Skip any question or tap again to undo.", "Eine Antwort pro Frage. Überspringe Fragen oder tippe zum Abwählen erneut.", "Una risposta per domanda. Salta le domande o tocca di nuovo per deselezionare."],
+  "go": ["Unwrap my picks", "Vorschläge auspacken", "Scarta le proposte"],
+  "clear": ["Start over", "Neu starten", "Ricomincia"],
+  "share": ["Copy shortlist link", "Link zur Auswahl kopieren", "Copia link alla selezione"],
+  "copied": ["Link copied", "Link kopiert", "Link copiato"],
+  "edit": ["Edit clues", "Hinweise ändern", "Modifica gli indizi"],
+  "picked": ["Your shortlist", "Deine Auswahl", "La tua selezione"],
+  "no": ["No design fits these shopping filters. Try another store, garment or print language.", "Kein Motiv passt zu diesen Filtern. Ändere Shop, Kleidungsstück oder Drucksprache.", "Nessun design corrisponde a questi filtri. Cambia negozio, capo o lingua di stampa."],
+  "partial": ["No exact match. These picks fit some of your clues.", "Kein Volltreffer. Diese Vorschläge passen zu einigen Hinweisen.", "Nessuna corrispondenza completa. Queste proposte seguono alcuni indizi."],
+  "none": ["Nothing matches your clues yet. Try a different hobby or occasion.", "Noch kein Treffer. Probiere ein anderes Hobby oder einen anderen Anlass.", "Nessuna corrispondenza. Prova un altro hobby o un’altra occasione."],
+  "other": ["More ideas", "Weitere Ideen", "Altre idee"],
+  "match": ["Matches", "Passend zu", "In comune"],
+  "sample": ["Try a starting point", "Direkt ausprobieren", "Prova uno spunto"],
+  "rules": ["How do the matches work?", "Wie funktioniert die Auswahl?", "Come funziona la selezione?"],
+  "explain": ["A favourite hobby comes first, then the occasion, the recipient and their style. Shopping filters are always respected. Check the printed year and store before ordering.", "Das Hobby zählt am meisten, danach Anlass, Person und Stil. Einkaufsfilter gelten immer. Prüfe vor der Bestellung das aufgedruckte Jahr und den Shop.", "Conta prima l’hobby, poi l’occasione, la persona e lo stile. I filtri di acquisto sono sempre rispettati. Controlla anno e negozio prima di ordinare."],
+  "write": ["Make a gift card", "Grußkarte gestalten", "Crea un biglietto"],
+  "message": ["Your message", "Dein Gruß", "Il tuo messaggio"],
+  "privacy": ["Your message stays on this device and is left out of shared links.", "Dein Gruß bleibt auf diesem Gerät und wird nicht im Link geteilt.", "Il messaggio resta sul dispositivo e non è incluso nel link."],
+  "printCard": ["Print card", "Karte drucken", "Stampa biglietto"],
+  "try": ["Gift ideas by hobby", "Geschenkideen nach Hobby", "Idee regalo per hobby"],
+  "stock": ["Designs in the selected stores", "Motive in den gewählten Shops", "Design nei negozi selezionati"],
+  "fallback": ["Browse the ideas below, or enable JavaScript to match your clues.", "Sieh dir die Ideen unten an oder aktiviere JavaScript für die Auswahl.", "Esplora le idee qui sotto o attiva JavaScript per la selezione."],
+  "fits": ["Picks", "Vorschläge", "Proposte"]
+ },
+ "choices": {
+  "who": {
+   "him": ["Him", "Für ihn", "Per lui"],
+   "her": ["Her", "Für sie", "Per lei"],
+   "dad": ["Dad", "Papa", "Papà"],
+   "grandparents": ["Grandparent", "Großeltern", "Nonni"],
+   "friend": ["Friend", "Freundeskreis", "Amici"],
+   "partner": ["Partner", "Partner", "Partner"],
+   "colleague": ["Colleague", "Kollegium", "Collega"],
+   "student": ["Student", "Schüler oder Student", "Studente"]
+  },
+  "when": {
+   "birthday": ["Birthday", "Geburtstag", "Compleanno"],
+   "fathers": ["Father’s Day", "Vatertag", "Festa del papà"],
+   "retirement": ["Retirement", "Ruhestand", "Pensione"],
+   "graduation": ["Graduation", "Abschluss", "Diploma"],
+   "valentines": ["Valentine’s Day", "Valentinstag", "San Valentino"],
+   "winter": ["Winter holidays", "Winterferien", "Feste invernali"]
+  },
+  "hobby": {
+   "darts": ["Darts", "Darts", "Freccette"],
+   "airsoft": ["Airsoft", "Airsoft", "Softair"],
+   "gardening": ["Gardening", "Garten", "Giardinaggio"],
+   "ice-fishing": ["Ice fishing", "Eisangeln", "Pesca sul ghiaccio"],
+   "sauna": ["Sauna", "Sauna", "Sauna"],
+   "retirement": ["Retired life", "Ruhestand", "Vita in pensione"],
+   "graduation": ["Class of 2027", "Abi 2027", "Diploma 2027"],
+   "mock-trial": ["Mock trial", "Gerichtssimulation", "Processo simulato"],
+   "anti-valentines": ["Single life", "Singleleben", "Vita da single"]
+  },
+  "mood": {
+   "competitive": ["Competitive", "Ehrgeizig", "Competitivo"],
+   "quiet": ["Slow mornings", "Gemütlich", "Mattine tranquille"],
+   "adventure": ["Always outdoors", "Draußen aktiv", "Sempre all’aperto"],
+   "cheeky": ["Cheeky", "Frech", "Ironico"],
+   "milestone": ["Nostalgic", "Nostalgisch", "Nostalgico"]
+  },
+  "store": {
+   "co.uk": ["Amazon.co.uk"],
+   "com": ["Amazon.com"],
+   "de": ["Amazon.de"],
+   "it": ["Amazon.it"]
+  },
+  "item": {
+   "tshirt": ["T-shirt", "T-Shirt", "T-shirt"],
+   "sweatshirt": ["Sweatshirt", "Sweatshirt", "Felpa"]
+  },
+  "language": {
+   "en": ["English", "Englisch", "Inglese"],
+   "de": ["German", "Deutsch", "Tedesco"],
+   "it": ["Italian", "Italienisch", "Italiano"]
+  }
+ },
+ "presets": [
+  ["who=dad&when=fathers&hobby=airsoft", ["Airsoft gifts for Dad", "Airsoft zum Vatertag", "Softair per papà"]],
+  ["when=retirement&who=colleague", ["A colleague’s retirement", "Abschied in den Ruhestand", "Pensione di un collega"]],
+  ["who=grandparents&hobby=gardening", ["A grandparent’s garden", "Gartenfreude für Großeltern", "L’orto dei nonni"]],
+  ["when=winter&hobby=ice-fishing", ["Winter on the ice", "Winter auf dem Eis", "Inverno sul ghiaccio"]]
+ ]
+}
