@@ -5,7 +5,7 @@ Sources: src/site.json (designs, niches, gift collections, base url),
 src/i18n.json (translations), src/guides.json (articles), src/site.css,
 src/images/<design>/ (1.jpg main photo, more jpgs, artwork.png),
 src/cutouts/<design>.webp (the studio photo with its background removed),
-src/fonts/ (self-hosted fonts and their licences).
+src/site.js (motion), src/fx/ (pieces cut out of the prints), src/fonts/ (self-hosted fonts and their licences).
 
 English lives at the root, German under /de/, Italian under /it/.
 Run:  pip install pillow && python3 build.py
@@ -24,6 +24,7 @@ LASTMOD_FILE = os.path.join(SRC, "lastmod.json")
 BASE = cfg["base_url"].rstrip("/")
 BRAND = cfg["brand"]
 PIN = cfg["pinterest"]
+JS_V = hashlib.sha1(open(os.path.join(SRC, "site.js"), "rb").read()).hexdigest()[:8]
 CSS_V = hashlib.sha1(open(os.path.join(SRC, "site.css"), "rb").read()).hexdigest()[:8]
 TODAY = datetime.date.today().isoformat()
 YEAR = datetime.date.today().year
@@ -74,7 +75,7 @@ def picon(prod):
     return f'<svg class="pi" viewBox="0 0 24 25" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">{PICONS.get(prod, "")}</svg>'
 
 T = {
- "en": dict(view="Get it on {m}", soon="Coming soon to {m}", more="More {n} designs", also="You may also like",
+ "en": dict(asks=["Coming out tonight?", "Free on Saturday?", "Can you help me move?", "Quick call?", "Family lunch on Sunday?"], hint="Go on, tap the page.", view="Get it on {m}", soon="Coming soon to {m}", more="More {n} designs", also="You may also like",
    available="Available as a {p} on {m}.", buy_opt="{p} on {m}", available_multi="Available on {m}. Pick your store and style:", home="Home", artwork="The artwork", forr="Great for", read="Read the guide",
    soon_long="This design is being published on {m}. The link appears here as soon as it is live.",
    note="Sold and shipped by Amazon. Sizes, colours and prices are on the product page.",
@@ -97,7 +98,7 @@ T = {
    bar="This page is also available in English.", bar_go="Switch to English",
    hub_guides="{n} guides and gift ideas", hub_gifts="Gift ideas", hub_faq="{n}: questions and answers", hub_other="More hobbies", hub_all="All {n} designs, guides and gift ideas", hub_more="More about {n}", gift_guides="Gift guides", gift_hobbies="Browse these hobbies",
    notfound="Sorry, can’t find it.", notfound_p="That page has wandered off to the allotment.", back="Back to all designs"),
- "de": dict(view="Auf {m} ansehen", soon="Bald auf {m}", more="Mehr {n} Motive", also="Das könnte dir auch gefallen",
+ "de": dict(asks=["Kommst du heute mit?", "Hast du Samstag Zeit?", "Hilfst du mir beim Umzug?", "Kurz telefonieren?", "Sonntag Familienessen?"], hint="Tipp ruhig mal auf die Seite.", view="Auf {m} ansehen", soon="Bald auf {m}", more="Mehr {n} Motive", also="Das könnte dir auch gefallen",
    available="Erhältlich als {p} auf {m}.", buy_opt="{p} auf {m}", available_multi="Erhältlich auf {m}. Wähle Shop und Modell:", home="Startseite", artwork="Das Motiv", forr="Passt zu", read="Zum Ratgeber",
    soon_long="Dieses Motiv wird gerade auf {m} veröffentlicht. Der Link erscheint hier, sobald es live ist.",
    note="Verkauf und Versand durch Amazon. Größen, Farben und Preise stehen auf der Produktseite.",
@@ -120,7 +121,7 @@ T = {
    bar="Diese Seite gibt es auch auf Deutsch.", bar_go="Auf Deutsch ansehen",
    hub_guides="{n}: Ratgeber und Geschenkideen", hub_gifts="Geschenkideen", hub_faq="{n}: Fragen und Antworten", hub_other="Weitere Hobbys", hub_all="Alle {n} Motive, Ratgeber und Geschenkideen", hub_more="Mehr zum Thema {n}", gift_guides="Geschenk-Ratgeber", gift_hobbies="Diese Hobbys entdecken",
    notfound="Seite nicht gefunden", notfound_p="Diese Seite ist wohl im Schrebergarten.", back="Zu allen Motiven"),
- "it": dict(view="Vedi su {m}", soon="Presto su {m}", more="Altre grafiche {n}", also="Potrebbe piacerti anche",
+ "it": dict(asks=["Esci stasera?", "Sei libero sabato?", "Mi aiuti col trasloco?", "Una chiamata veloce?", "Domenica pranzo in famiglia?"], hint="Dai, tocca la pagina.", view="Vedi su {m}", soon="Presto su {m}", more="Altre grafiche {n}", also="Potrebbe piacerti anche",
    available="Disponibile come {p} su {m}.", buy_opt="{p} su {m}", available_multi="Disponibile su {m}. Scegli negozio e modello:", home="Home", artwork="La grafica", forr="Ideale per", read="Leggi la guida",
    soon_long="Questa grafica è in pubblicazione su {m}. Il link apparirà qui appena sarà online.",
    note="Venduto e spedito da Amazon. Taglie, colori e prezzi sono sulla pagina del prodotto.",
@@ -241,7 +242,7 @@ def localize(lang):
                 url, market = links[s], "Amazon." + s
                 break
         x["_url"], x["_market"] = url, market
-        x["_cut"], x["_world"] = d["_cut"], d.get("world", "#FFD23F")
+        x["_cut"], x["_world"], x["_fx"] = d["_cut"], d.get("world", "#FFD23F"), d.get("fx", "")
         x["_excuse"] = d.get("excuse", {}).get(lang) or x.get("quip") or x["name"]
         ds.append(x)
     ns = []
@@ -339,10 +340,11 @@ def page(key, lang, path, title, desc, body, og_img=None, og_type="website", ext
 <link rel="apple-touch-icon" href="{r}img/brand/logo-180.png">
 <link rel="preload" as="font" type="font/woff2" href="{r}assets/fonts/display.woff2" crossorigin>
 <link rel="stylesheet" href="{r}assets/site.css?v={CSS_V}">
+<script defer src="{r}assets/site.js?v={JS_V}"></script>
 {extra_head}
 {''.join('<script type="application/ld+json">' + json.dumps(j, ensure_ascii=False) + '</script>' for j in lds)}
 </head>
-<body style="--world:{world}">
+<body style="--world:{world}" data-days="{e(t['indays'])}">
 <div class="langbar" id="langbar"><div class="wrap"><span id="langmsg"></span><a id="langgo" href="#"></a><button type="button" id="langx" aria-label="Close">&times;</button></div></div>
 <header class="top"><div class="wrap">
 <a class="logo" href="{lp}"><img src="{r}img/brand/logo-192.png" alt="" width="44" height="44"><span>{e(BRAND)}</span></a>
@@ -424,6 +426,13 @@ def card(d, lang, lazy=True):
 <span class="say"><img class="art" src="{{R}}img/{d['slug']}/artwork.webp" alt="" width="{d['_art'][0]}" height="{d['_art'][1]}" loading="lazy">
 <b>{e(d.get('quip') or d['name'])}</b><span class="nm" lang="{d['lang']}">{e(d['name'])}</span><span class="mk">{e(d['product'])}, {e(where)}</span></span></a>"""
 
+TEE = '<path d="M72 14 28 34 4 86l34 18 10-18v142h124V86l10 18 34-18-24-52-44-20c-8 14-68 14-76 0z" fill="{c}"/><path d="M72 14c8 14 68 14 76 0l-9-4c-9 9-49 9-58 0z" fill="#fff" opacity=".22"/>'
+SWEAT = '<path d="M74 14 32 32C16 62 8 130 6 196l26 4 16-84v112h124V116l16 84 26-4c-2-66-10-134-26-164l-42-18c-8 13-64 13-72 0z" fill="{c}"/><path d="M74 14c8 13 64 13 72 0l-9-5c-8 9-46 9-54 0zM48 218h124v10H48zM7 188l26 4-1 8-26-4zM213 188l-26 4 1 8 26-4z" fill="#fff" opacity=".2"/>'
+def wear(d, lang):
+    """A shirt on the washing line."""
+    g = (TEE if d["product"].lower() in ("t-shirt", "tshirt") else SWEAT).format(c=d.get("garment", "#1c1a1e"))
+    return f"""<a class="wear" href="{{L}}designs/{d['slug']}/" data-tags="{e(' '.join(d.get('tags', [])))}"><span class="swing"><svg viewBox="0 0 220 232" aria-hidden="true">{g}</svg><img src="{{R}}img/{d['slug']}/artwork.webp" alt="{e(d['name'])}" width="{d['_art'][0]}" height="{d['_art'][1]}" loading="lazy"><i></i><i></i></span></a>"""
+
 def inline_design(d, lang):
     t = T[lang]
     go = t["view"].format(m=d["_market"]) if d["_url"] else t["soon"].format(m=d["_market"])
@@ -432,7 +441,8 @@ def inline_design(d, lang):
 def phead(h1, p="", crumb="", d=None, extra="", cls=""):
     """Coloured page header with the model standing on its lower edge."""
     fig = f'<div class="fig">{person(d, "", eager=True)}</div>' if d else ""
-    return f"""<div class="phead{' has' if d else ''}{cls}"><div class="wrap"><div class="tx">{f'<div class="crumbs">{crumb}</div>' if crumb else ''}<h1>{e(h1)}</h1>{f'<p>{e(p)}</p>' if p else ''}{extra}</div>{fig}</div></div>"""
+    fx = f' data-fx="{d["_fx"]}"' if d and d.get("_fx") else ""
+    return f"""<div class="phead{' has' if d else ''}{cls}"{fx}><div class="wrap"><div class="tx">{f'<div class="crumbs">{crumb}</div>' if crumb else ''}<h1>{e(h1)}</h1>{f'<p>{e(p)}</p>' if p else ''}{extra}</div>{fig}</div></div>"""
 
 def crew(by, imgs):
     return '<div class="crew" aria-hidden="true">' + "".join(person(by[i], "", "cutout-sm") for i in imgs if i in by) + "</div>"
@@ -461,23 +471,6 @@ def hobby_entity(slug, name):
     if HUBS.get(slug, {}).get("wiki"): x["sameAs"] = HUBS[slug]["wiki"]
     return x
 
-HERO_JS = """(function(){
-document.querySelectorAll('[data-date]').forEach(function(el){var d=Math.ceil((new Date(el.dataset.date)-new Date())/864e5);if(d>0&&d<200)el.textContent=@@DAYS@@.replace('{d}',d)});
-var ps=[].slice.call(document.querySelectorAll('#picks a')),i=0,ex=document.getElementById('excuse'),see=document.getElementById('see'),btn=document.getElementById('another'),fig=document.getElementById('fig'),strip=document.getElementById('picks'),n=0,say=document.getElementById('say');
-// largest headline that still fits next to the model
-function fit(){say.style.fontSize='';if(innerWidth<=860)return;var box=say.closest('.wrap'),tx=say.parentNode,z=Math.min(innerWidth*.088,150);
- for(;z>40;z-=3){say.style.fontSize=z+'px';if(tx.scrollHeight<=box.clientHeight&&say.scrollWidth<=say.clientWidth)break}}
-fit();if(document.fonts)document.fonts.ready.then(fit);addEventListener('resize',fit);
-function go(k){var a=ps[k],me=++n,im=new Image();i=k;im.src=a.dataset.src;
- function put(){if(me!==n)return;var img=fig.querySelector('img');img.src=a.dataset.src;img.alt=a.dataset.alt;ex.textContent=a.dataset.x;say.className=a.dataset.x.length>20?'long':'';fit();see.href=a.href;document.body.style.setProperty('--world',a.dataset.c);
-  ps.forEach(function(p,j){if(j===k)p.setAttribute('aria-current','true');else p.removeAttribute('aria-current')});
-  fig.classList.remove('in');void fig.offsetWidth;fig.classList.add('in');
-  if(strip.scrollWidth>strip.clientWidth)strip.scrollTo({left:a.offsetLeft-strip.clientWidth/2+a.offsetWidth/2,behavior:'smooth'})}
- (im.decode?im.decode():Promise.resolve()).then(put,put)}
-ps.forEach(function(a,k){a.addEventListener('click',function(ev){if(ev.metaKey||ev.ctrlKey||ev.shiftKey||k===i)return;ev.preventDefault();go(k)})});
-btn.hidden=false;btn.addEventListener('click',function(){go((i+1)%ps.length)});
-})();"""
-
 # ---------------------------------------------------------------- pages per language
 def build_lang(lang):
     t = T[lang]; P = PREFIX[lang]; HOME = f"{BASE}/{P}"
@@ -496,39 +489,38 @@ def build_lang(lang):
     show = sorted(live_first(ds), key=lambda d: order.index(d["img"]) if d["img"] in order else len(order))
     acts = [d for d in show if d["_cut"]]
     first = acts[0]
-    picks = "".join(f'<a href="{{L}}designs/{d["slug"]}/" style="--c:{d["_world"]}" data-c="{d["_world"]}" data-x="{e(d["_excuse"])}" data-src="{{R}}img/{d["slug"]}/cutout.webp" data-alt="{e(d.get("alt") or d["name"])}"{" aria-current=true" if d is first else ""}><img src="{{R}}img/{d["slug"]}/artwork.webp" alt="{e(d["_excuse"])}" width="{d["_art"][0]}" height="{d["_art"][1]}"></a>' for d in acts)
+    picks = "".join(f'<a href="{{L}}designs/{d["slug"]}/" style="--c:{d["_world"]}" data-c="{d["_world"]}" data-x="{e(d["_excuse"])}" data-fx="{d["_fx"]}" data-ask="{e(t["asks"][k % 5])}" data-src="{{R}}img/{d["slug"]}/cutout.webp" data-alt="{e(d.get("alt") or d["name"])}"{" aria-current=true" if d is first else ""}><img src="{{R}}img/{d["slug"]}/artwork.webp" alt="{e(d["_excuse"])}" width="{d["_art"][0]}" height="{d["_art"][1]}"></a>' for k, d in enumerate(acts))
     def rows(group):
         out = []
         for g in gs:
             if g["group"] != group: continue
-            gd = live_first(in_gift(g))
-            arts = "".join(f'<img src="{{R}}img/{d["slug"]}/artwork.webp" alt="" width="{d["_art"][0]}" height="{d["_art"][1]}" loading="lazy">' for d in gd[:4])
             date = g.get("dates", {}).get(lang) or g.get("date")
-            when = f'<small data-date="{date}"></small>' if date else ""
-            out.append(f'<li><a href="{{L}}gifts/{g["slug"]}/"><span class="w">{e(g["label"])}{when}</span><span class="arts">{arts}</span></a></li>')
-        return "".join(out)
+            when = f' <small data-date="{date}"></small>' if date else ""
+            out.append(f'<a href="{{L}}gifts/{g["slug"]}/" data-g="{g["slug"]}" data-t="{e(g["title"])}">{e(g["label"])}</a>{when}')
+        return " ".join(f"<span>{x}</span>" for x in out)
+    bits = "".join(f'<img src="{{R}}assets/fx/{n}.webp" alt="" width="{w}" height="{h}" loading="lazy">' for n, w, h in (("pizza", 120, 98), ("goggles", 150, 92), ("bell", 120, 123), ("boot", 130, 114)))
     hob = "".join(f'<a href="{{L}}niches/{n["slug"]}/" style="--c:{niche_ds(n["slug"])[0]["_world"]}">{e(n["name"])}</a> ' for n in ns)
     gds = "".join(gcard(g) for g in sorted(lp_guides, key=lambda g: lbase(g["lang"]) != lang)[:6])
-    body = f"""<section class="hero" id="hero"><div class="wrap">
-<div class="tx"><h1 id="say"{' class="long"' if len(first["_excuse"]) > 20 else ""}>{e(t['sorry'])} <span id="excuse" aria-live="polite">{e(first['_excuse'])}</span></h1>
+    body = f"""<section class="hero" id="hero"><div class="wipe" id="wipe" aria-hidden="true"></div><div class="wrap">
+<div class="tx"><p class="ask" id="ask">{e(t['asks'][0])}</p><h1 id="say"{' class="long"' if len(first["_excuse"]) > 20 else ""}><span id="sorry">{e(t['sorry'])}</span> <span id="excuse" aria-live="polite">{e(first['_excuse'])}</span></h1>
 <p>{e(t['hero_p'])}</p>
-<div class="act"><a class="btn" id="see" href="{{L}}designs/{first['slug']}/">{e(t['see'])}</a><button class="btn line" id="another" type="button" hidden>{e(t['another'])}</button></div></div>
+<div class="act"><a class="btn" id="see" href="{{L}}designs/{first['slug']}/">{e(t['see'])}</a><button class="btn line" id="another" type="button" hidden>{e(t['another'])}</button><span class="hint" id="hint" hidden>{e(t['hint'])}</span></div></div>
 <div class="fig" id="fig">{person(first, first.get('alt') or first['name'], eager=True)}</div>
 </div>
 <nav class="picks" id="picks" aria-label="{e(t['pick'])}">{picks}</nav></section>
 <section class="band" id="gifts"><div class="wrap">
 <div class="head"><h2>{e(t['finder_h'])}</h2><p>{e(t['finder_p'])}</p></div>
-<div class="who"><div><h3>{e(t['who_h'])}</h3><ul>{rows("who")}</ul></div><div><h3>{e(t['when_h'])}</h3><ul>{rows("when")}</ul></div></div>
-</div></section>
+<div class="for"><div><h3>{e(t['who_h'])}</h3><p>{rows("who")}</p></div><div><h3>{e(t['when_h'])}</h3><p>{rows("when")}</p></div></div>
+</div><div class="washline" id="line"><div class="pegs"><svg height="120" aria-hidden="true"><path d="M0 14H4000" fill="none" stroke="currentColor" stroke-width="4"/></svg>{''.join(wear(d, lang) for d in show)}</div><p class="wrap"><a class="btn" id="linego" href="{{L}}" hidden></a></p></div></section>
 <section id="designs" aria-label="{e(t['coll_h'])}"><div class="quilt">{''.join(card(d, lang) for d in show)}</div></section>
-<section class="band hob"><div class="wrap"><h2>{e(t['hobbies_h'])}</h2><div class="words">{hob}</div></div></section>
+<div class="ticker" aria-hidden="true"><p>{(T['en']['sorry'] + ' ' + T['de']['sorry'] + ' ' + T['it']['sorry'] + ' ') * 4}</p><p>{' '.join(d['_excuse'] for d in acts) + ' '}</p></div>
+<section class="band hob"><div class="wrap"><h2>{e(t['hobbies_h'])}</h2></div><div class="words" id="heap">{hob}{bits}</div></section>
 <section class="band ruled" id="guides"><div class="wrap">
 <div class="head"><h2>{e(t['guides_h'])}</h2><p>{e(t['guides_p'])}</p></div>
 <div class="guides">{gds}</div>
 <p class="all"><a class="btn" href="{{L}}blog/">{e(t['all_posts'])}</a></p>
 </div></section>
-<section class="pinband"><div class="wrap"><h2>{e(t['pin_h'])}</h2><p>{e(t['pin_p'])}</p><a class="btn" href="{PIN}" rel="me noopener">{e(t['pin_b'])}</a></div>{crew(dimg, CREW)}</section>
-<script>{HERO_JS.replace("@@DAYS@@", json.dumps(t["indays"], ensure_ascii=False))}</script>"""
+<section class="pinband"><div class="wrap"><h2>{e(t['pin_h'])}</h2><p>{e(t['pin_p'])}</p><a class="btn" href="{PIN}" rel="me noopener">{e(t['pin_b'])}</a></div>{crew(dimg, CREW)}</section>"""
     ld = [{"@context": "https://schema.org", "@type": "Organization", "@id": ORG_ID, "name": BRAND, "url": BASE + "/", "logo": BASE + "/img/brand/logo-512.png",
            "description": cfg.get("tagline", ""), "sameAs": [PIN],
            "knowsAbout": [hobby_entity(n["slug"], n["name"]) for n in ns]},
@@ -636,7 +628,7 @@ def build_lang(lang):
             rest += [x for x in ds if x is not d and x not in rest]
             htitle, rest = t["also"], rest[:4]
         more = f"""<section class="more"><div class="wrap"><h2>{e(htitle)}</h2></div><div class="quilt">{''.join(card(x, lang) for x in rest)}</div></section>"""
-        body = f"""<main class="dp"><div class="wrap">
+        body = f"""<main class="dp" data-fx="{d['_fx']}"><div class="wrap">
 <div class="crumbs"><a href="{{L}}">{e(t['home'])}</a> / <a href="{{L}}niches/{n['slug']}/">{e(n['name'])}</a> / {e(d['name'])}</div>
 <div class="prod">
 <div class="gal"><div class="main"><img id="mainimg" src="{{R}}img/{d['slug']}/1.webp" alt="{e(d.get('alt') or d['name'])}" width="800" height="1200" fetchpriority="high"></div><div class="thumbs">{thumbs}</div></div>
@@ -750,6 +742,8 @@ def main():
     if os.path.exists(OUT): shutil.rmtree(OUT)
     os.makedirs(os.path.join(OUT, "assets"))
     shutil.copy(os.path.join(SRC, "site.css"), os.path.join(OUT, "assets", "site.css"))
+    for f in ("site.js", "matter.min.js"): shutil.copy(os.path.join(SRC, f), os.path.join(OUT, "assets", f))
+    shutil.copytree(os.path.join(SRC, "fx"), os.path.join(OUT, "assets", "fx"))
     shutil.copytree(os.path.join(SRC, "fonts"), os.path.join(OUT, "assets", "fonts"))
     build_images()
     for l in LANGS: build_lang(l)

@@ -148,7 +148,9 @@
         "en": "It’s darts night.",
         "de": "Heute ist Dartsabend.",
         "it": "Stasera freccette."
-      }
+      },
+      "fx": "darts",
+      "garment": "#1c1a1e"
     },
     {
       "slug": "my-weekend-plan-airsoft",
@@ -178,7 +180,9 @@
         "en": "The weekend’s booked.",
         "de": "Das Wochenende ist verplant.",
         "it": "Il weekend è già preso."
-      }
+      },
+      "fx": "mud",
+      "garment": "#1c1a1e"
     },
     {
       "slug": "airsoft-papa",
@@ -207,7 +211,9 @@
         "en": "Dad’s got a game.",
         "de": "Papa hat Spieltag.",
         "it": "Papà ha una partita."
-      }
+      },
+      "fx": "mugs",
+      "garment": "#4a4f33"
     },
     {
       "slug": "my-allotment-is-where-im-happiest",
@@ -238,7 +244,9 @@
         "en": "The beans need me.",
         "de": "Die Bohnen brauchen mich.",
         "it": "L’orto mi aspetta."
-      }
+      },
+      "fx": "beans",
+      "garment": "#1c1a1e"
     },
     {
       "slug": "id-rather-be-ice-fishing",
@@ -270,7 +278,9 @@
         "en": "The fish are biting.",
         "de": "Die Fische beißen.",
         "it": "I pesci abboccano."
-      }
+      },
+      "fx": "fish",
+      "garment": "#1b2547"
     },
     {
       "slug": "ich-komme-nur-zum-aufguss",
@@ -300,7 +310,9 @@
         "en": "It’s sauna night.",
         "de": "Gleich ist Aufguss.",
         "it": "Sta per iniziare l’Aufguss."
-      }
+      },
+      "fx": "steam",
+      "garment": "#1c1a1e"
     },
     {
       "slug": "rentner-2027",
@@ -331,7 +343,9 @@
         "en": "I’m retired.",
         "de": "Ich bin in Rente.",
         "it": "Sono in pensione."
-      }
+      },
+      "fx": "days",
+      "garment": "#55525b"
     },
     {
       "slug": "abi-2027",
@@ -361,7 +375,9 @@
         "en": "School’s nearly out.",
         "de": "Ich mach grad Abi.",
         "it": "Ho la maturità."
-      }
+      },
+      "fx": "bell",
+      "garment": "#8fb4e6"
     },
     {
       "slug": "objection-im-in-mock-trial",
@@ -391,7 +407,9 @@
         "en": "I’m due in court.",
         "de": "Ich muss vor Gericht.",
         "it": "Ho un’udienza."
-      }
+      },
+      "fx": "objection",
+      "garment": "#1c1a1e"
     },
     {
       "slug": "cupid-missed",
@@ -421,7 +439,9 @@
         "en": "I’ve got plans. With me.",
         "de": "Ich hab ein Date. Mit mir.",
         "it": "Ho un impegno. Con me."
-      }
+      },
+      "fx": "cupid",
+      "garment": "#1c1a1e"
     }
   ],
   "gifts": [
