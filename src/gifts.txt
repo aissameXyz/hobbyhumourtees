@@ -1,0 +1,1198 @@
+# Gift ideas for the gift finder. One block per idea:
+#   id; icon (Phosphor name); price band; ages; flags; interests; occasions
+#   English name | why      German name | why      Italian name | why
+# price band: 1 under 20, 2 20 to 40, 3 40 to 80, 4 above 80
+# ages: b baby, k child, t teenager, a adult, s senior
+# flags: f makes them laugh, s happy tears, p gets used, l a treat to show off, c takes no space,
+#        d can be ready today, w has to be made or sent first, x nothing to buy (no shop link), g works for almost anyone, n too personal for a colleague
+# occasions: "+" fits especially well, "!" only for these
+
+kneeler; plant; 2; as; p; garden;
+Garden kneeler and seat | Saves the knees, and turns into a stool for the tea break.
+Garten-Kniebank | Schont die Knie und wird für die Teepause zum Hocker.
+Inginocchiatoio sgabello da giardino | Salva le ginocchia e diventa uno sgabello per la pausa.
+
+gardentools; shovel; 2; as; pl; garden; +retire +home
+Copper hand trowel | A small tool that ages beautifully and gets used every week.
+Handschaufel aus Kupfer | Ein kleines Werkzeug, das schön altert und jede Woche gebraucht wird.
+Paletta da giardino in rame | Un piccolo attrezzo che invecchia bene e si usa ogni settimana.
+
+seeds; flower-tulip; 1; kas; csd; garden bees birds kidsout; +thanks +home
+Wildflower seed mix | Costs little, fills a corner with colour and feeds the bees.
+Wildblumen Samenmischung | Kostet wenig, bringt Farbe in die Ecke und füttert die Bienen.
+Miscuglio di semi di fiori selvatici | Costa poco, colora un angolo e nutre le api.
+
+fruittree; tree; 3; as; sl; garden; +retire +home +wedding +newbaby
+Young apple tree | Plant it together. It will be there for decades.
+Junger Apfelbaum | Pflanzt ihn zusammen. Er bleibt Jahrzehnte.
+Giovane albero di mele | Piantatelo insieme. Resterà lì per decenni.
+
+birdcam; bird; 4; kas; lw; birds garden;
+Bird feeder with camera | Sends the morning visitors straight to their phone.
+Vogelfutterhaus mit Kamera | Schickt die Morgengäste direkt aufs Handy.
+Mangiatoia per uccelli con telecamera | Manda i visitatori del mattino direttamente sul telefono.
+
+binoculars; binoculars; 3; tas; p; birds hike travel;
+Compact binoculars | Light enough to live in a jacket pocket.
+Kompaktes Fernglas | Leicht genug, um in der Jackentasche zu wohnen.
+Binocolo compatto | Così leggero che resta sempre in tasca.
+
+birdhouse; house-simple; 2; kas; s; birds garden kidsout;
+Wooden nest box | Hang it before spring and wait for the tenants.
+Nistkasten aus Holz | Vor dem Frühling aufhängen und auf die Mieter warten.
+Nido in legno per uccelli | Da appendere prima della primavera, aspettando gli inquilini.
+
+beejars; jar; 1; as; pw; bees;
+Honey jars with printed labels | Makes the next harvest look as good as it tastes.
+Honiggläser mit Etiketten | So sieht die nächste Ernte so gut aus, wie sie schmeckt.
+Vasetti per miele con etichette | Il prossimo raccolto sarà bello quanto buono.
+
+beewax; flower; 2; as; p; bees craft;
+Beeswax candle making kit | Turns leftover wax into presents of their own.
+Set zum Kerzengießen mit Bienenwachs | Macht aus übrigem Wachs eigene Geschenke.
+Kit per candele in cera d'api | Trasforma la cera avanzata in altri regali.
+
+beebook; notebook; 1; as; p; bees garden;
+Weatherproof field notebook | For hive notes and planting plans that survive the rain.
+Wetterfestes Notizbuch | Für Stockkarten und Pflanzpläne, die Regen überstehen.
+Taccuino impermeabile | Per gli appunti sulle arnie e sull'orto, anche sotto la pioggia.
+
+socks; sock; 1; tas; pc; hike camp run ski icefish cycle airsoft; +xmas
+Merino hiking socks | Nobody buys the good ones for themselves.
+Wandersocken aus Merinowolle | Die guten kauft sich keiner selbst.
+Calze da trekking in lana merino | Quelle buone non se le compra mai nessuno.
+
+headlamp; flashlight; 2; tas; p; camp hike run fish airsoft diy cars;
+Rechargeable head torch | Both hands free, on the trail and under the sink.
+Aufladbare Stirnlampe | Beide Hände frei, auf dem Weg und unter der Spüle.
+Lampada frontale ricaricabile | Mani libere sul sentiero e sotto il lavandino.
+
+thermos; thermometer-hot; 2; tas; p; hike camp fish icefish swim ski airsoft football;
+Insulated flask with two cups | The second cup is the nice part.
+Thermoskanne mit zwei Bechern | Der zweite Becher ist das Schöne daran.
+Thermos con due tazze | La parte bella è la seconda tazza.
+
+hammock; tree-palm; 2; tas; l; camp hike garden travel;
+Travel hammock | Packs down to the size of an apple. The nap does not.
+Reisehängematte | Klein wie ein Apfel verpackt. Das Nickerchen wird größer.
+Amaca da viaggio | Chiusa è grande come una mela. Il pisolino è più grande.
+
+campstove; campfire; 3; as; p; camp hike bbq;
+Compact camping stove | Hot coffee in places without a kitchen.
+Kompakter Campingkocher | Heißer Kaffee an Orten ohne Küche.
+Fornello da campeggio compatto | Caffè caldo dove la cucina non c'è.
+
+trailmap; map-trifold; 2; as; sl; hike travel cycle;
+Scratch map of the world | Every trip earns a new colour.
+Rubbelweltkarte | Jede Reise bekommt ihre Farbe.
+Mappa del mondo da grattare | Ogni viaggio guadagna un colore.
+
+hikeday; mountains; 1; ktas; scdx; hike birds kidsout photo; +birthday +thanks
+A day out, planned by you | Pick the trail, pack the lunch and write the date on a card.
+Ein Ausflug, von dir geplant | Route aussuchen, Brotzeit packen, Datum auf die Karte schreiben.
+Una gita organizzata da te | Scegli il sentiero, prepara il pranzo e scrivi la data sul biglietto.
+
+tacklebox; toolbox; 2; tas; p; fish icefish;
+Tackle box with dividers | Everything has a place, at least until the first cast.
+Angelkoffer mit Fächern | Alles hat seinen Platz, zumindest bis zum ersten Wurf.
+Cassetta da pesca con scomparti | Tutto al suo posto, almeno fino al primo lancio.
+
+fishpliers; fish; 2; as; p; fish icefish;
+Fishing pliers with holster | The tool every angler borrows from someone else.
+Angelzange mit Holster | Das Werkzeug, das sich jeder Angler leiht.
+Pinza da pesca con fodero | L'attrezzo che ogni pescatore chiede in prestito.
+
+icewarm; flame; 2; as; p; icefish ski fish;
+Rechargeable hand warmers | Longer sessions, warmer fingers.
+Aufladbare Handwärmer | Längere Sitzungen, warme Finger.
+Scaldamani ricaricabili | Sessioni più lunghe, dita calde.
+
+foldchair; chair; 3; as; p; fish icefish camp airsoft football;
+Comfortable folding chair | One with a cup holder. Do not underestimate the cup holder.
+Bequemer Klappstuhl | Mit Getränkehalter. Unterschätze den Getränkehalter nicht.
+Sedia pieghevole comoda | Con portabicchiere. Mai sottovalutare il portabicchiere.
+
+fishday; boat; 4; as; lcx; fish icefish; +retire +birthday
+Guided day on the water | A local guide knows where they bite.
+Tag auf dem Wasser mit Guide | Ein Guide vor Ort weiß, wo sie beißen.
+Giornata di pesca con guida | Una guida del posto sa dove abboccano.
+
+bikelight; bicycle; 2; tas; p; cycle;
+Bright bike light set | Practical, and it says "come home safely".
+Helles Fahrradlicht Set | Praktisch, und es sagt: Komm gut heim.
+Set di luci per bici | Utile, e dice: torna a casa sano e salvo.
+
+biketool; wrench; 2; tas; p; cycle;
+Bike multitool | Fits in the jersey pocket and saves the ride.
+Fahrrad Multitool | Passt ins Trikot und rettet die Tour.
+Multiutensile per bici | Sta nella tasca della maglia e salva il giro.
+
+framebag; handbag; 2; as; p; cycle;
+Waterproof frame bag | For snacks, spares and the jacket they swore they would not need.
+Wasserdichte Rahmentasche | Für Snacks, Ersatzteile und die Jacke, die ja nicht nötig war.
+Borsa da telaio impermeabile | Per snack, ricambi e la giacca che non sarebbe servita.
+
+bikeservice; gear; 3; tas; pcx; cycle;
+Full service at the local bike shop | The bike comes back like new. So does the mood.
+Komplette Inspektion beim Radladen | Das Rad kommt wie neu zurück. Die Laune auch.
+Tagliando completo dal ciclista | La bici torna come nuova. Anche l'umore.
+
+changerobe; hoodie; 3; tas; plw; swim;
+Hooded changing robe | Changing outside in January, with some dignity left.
+Umziehponcho mit Kapuze | Umziehen im Januar, mit einem Rest Würde.
+Poncho con cappuccio per cambiarsi | Cambiarsi all'aperto a gennaio, con un po' di dignità.
+
+drybag; drop; 1; tas; p; swim camp travel;
+Dry bag | Keeps the warm clothes warm and the phone alive.
+Wasserdichter Packsack | Hält die Kleidung trocken und das Handy am Leben.
+Sacca impermeabile | Vestiti asciutti e telefono salvo.
+
+beanie; beanie; 1; tas; p; swim ski icefish hike; +xmas
+Thick knitted bobble hat | The uniform of everyone who says the water is lovely.
+Dicke Bommelmütze | Die Uniform aller, die sagen, das Wasser sei herrlich.
+Berretto spesso col pompon | La divisa di chi dice che l'acqua è bellissima.
+
+patch; shield-star; 1; ta; fw; airsoft;
+Funny morale patches | Small, cheap and argued about all Sunday.
+Lustige Klett-Patches | Klein, günstig und am Sonntag Gesprächsthema.
+Patch divertenti in velcro | Piccole, economiche e se ne parla tutta la domenica.
+
+kitbag; backpack; 3; tas; p; airsoft hike camp travel gym football handball;
+Tough kit bag | Survives mud, car boots and other people's shoes.
+Robuste Sporttasche | Übersteht Matsch, Kofferraum und fremde Schuhe.
+Borsone resistente | Sopravvive a fango, bagagliai e scarpe altrui.
+
+fieldday; users-three; 3; ta; lcx; airsoft football padel handball;
+Game day paid for | Cover the pitch or field fee for them and a friend.
+Ein bezahlter Spieltag | Übernimm Platz- oder Spielfeldgebühr für zwei.
+Una giornata di gioco pagata | Offri il campo a chi riceve il regalo e a un amico.
+
+dartflights; target; 1; tas; p; darts;
+Set of dart flights and stems | Always needed, never bought in time.
+Dart Flights und Schäfte im Set | Immer gebraucht, nie rechtzeitig gekauft.
+Set di alette e astine per freccette | Servono sempre, non si comprano mai in tempo.
+
+dartsurround; circle-dashed; 2; tas; pf; darts;
+Dartboard surround | Kind to the wall behind the board.
+Dartscheiben Auffangring | Gut für die Wand hinter der Scheibe.
+Protezione da parete per bersaglio | Un regalo anche per il muro dietro al bersaglio.
+
+dartlight; lightbulb; 3; as; pl; darts;
+Ring light for the dartboard | No more blaming the shadows.
+Ringbeleuchtung für die Dartscheibe | Der Schatten taugt nicht mehr als Ausrede.
+Luce ad anello per bersaglio | Basta dare la colpa all'ombra.
+
+matchticket; ticket; 3; ktas; slcx; football handball padel darts; +birthday
+Two tickets to a match | One for them and one for whoever gives the best commentary.
+Zwei Karten für ein Spiel | Eine für sie, eine für die Person mit dem besten Kommentar.
+Due biglietti per una partita | Uno per chi festeggia, uno per chi commenta meglio.
+
+ballpump; soccer-ball; 2; kta; p; football kidsout;
+A really good football | The right size, for the park this afternoon.
+Ein richtig guter Fußball | In der richtigen Größe, für heute Nachmittag im Park.
+Un pallone da calcio fatto bene | Della misura giusta, per il parco di oggi pomeriggio.
+
+footbook; book-open; 2; tas; ls; football;
+Illustrated history of football | For the hour before kick-off.
+Illustrierte Geschichte des Fußballs | Für die Stunde vor dem Anpfiff.
+Storia illustrata del calcio | Per l'ora prima del fischio d'inizio.
+
+padelballs; tennis-ball; 1; tas; pc; padel;
+Tubes of fresh balls | The person with new balls is always invited.
+Dosen mit frischen Bällen | Wer neue Bälle mitbringt, wird immer eingeladen.
+Tubi di palline nuove | Chi porta le palline nuove è sempre invitato.
+
+racketgrip; racquet; 1; tas; p; padel;
+Set of racket grips | A fresh grip feels like a new racket.
+Griffbänder im Set | Ein frischer Griff fühlt sich an wie ein neuer Schläger.
+Set di overgrip | Un grip nuovo e la racchetta sembra nuova.
+
+padellesson; student; 3; tas; pcx; padel golf;
+Lesson with a coach | One hour that fixes what ten matches could not.
+Trainerstunde | Eine Stunde behebt, was zehn Spiele nicht geschafft haben.
+Lezione con un maestro | Un'ora che risolve quello che dieci partite non hanno risolto.
+
+handballresin; hand-soap; 1; ta; p; handball;
+Resin remover and hand balm | The other half of every handball player's life.
+Harzentferner und Handbalsam | Die andere Hälfte des Handballerlebens.
+Detergente per resina e balsamo mani | L'altra metà della vita di chi gioca a pallamano.
+
+handballball; volleyball; 2; kta; p; handball;
+Match-size handball | For the garage door, sorry, for training.
+Handball in Spielgröße | Für das Garagentor, Verzeihung, fürs Training.
+Pallone da pallamano regolamentare | Per la porta del garage. Scusa, per allenarsi.
+
+foamroller; barbell; 2; tas; p; run gym yoga cycle football handball;
+Foam roller | Hated for ten minutes, loved for the rest of the day.
+Faszienrolle | Zehn Minuten gehasst, den Rest des Tages geliebt.
+Rullo in schiuma | Odiato per dieci minuti, amato per tutto il giorno.
+
+runbelt; person-simple-run; 1; tas; p; run;
+Slim running belt | Phone, key and gel, without the rattling.
+Schmaler Laufgürtel | Handy, Schlüssel und Gel, ohne Klappern.
+Cintura sottile da corsa | Telefono, chiave e gel, senza rumore.
+
+medalhanger; medal; 2; ta; slw; run cycle;
+Medal display for the wall | The medals deserve better than a drawer.
+Medaillenhalter für die Wand | Medaillen verdienen mehr als eine Schublade.
+Porta medaglie da parete | Le medaglie meritano più di un cassetto.
+
+raceentry; flag-checkered; 3; ta; lcx; run cycle;
+Entry for a fun race | Sign up too, or at least hold the banner.
+Startplatz für einen Spaßlauf | Lauf mit oder halte wenigstens das Plakat.
+Iscrizione a una corsa divertente | Iscriviti anche tu, o almeno porta lo striscione.
+
+gymtowel; towel; 1; tas; p; gym run padel;
+Quick-dry sports towel | Small, light and always missing.
+Schnelltrocknendes Sporthandtuch | Klein, leicht und immer gesucht.
+Asciugamano sportivo microfibra | Piccolo, leggero e sempre introvabile.
+
+bands; person-arms-spread; 1; as; p; gym yoga run;
+Set of resistance bands | A gym that fits in a drawer.
+Fitnessbänder im Set | Ein Fitnessstudio für die Schublade.
+Set di elastici fitness | Una palestra che sta in un cassetto.
+
+yogamat; person-simple-tai-chi; 3; tas; pl; yoga gym;
+Thick yoga mat | The knees notice the difference on day one.
+Dicke Yogamatte | Die Knie merken den Unterschied am ersten Tag.
+Tappetino yoga spesso | Le ginocchia notano la differenza dal primo giorno.
+
+yogaclass; flower-lotus; 3; as; scx; yoga sauna;
+Class pass for a studio | Ten quiet hours, already paid for.
+Zehnerkarte für ein Yogastudio | Zehn ruhige Stunden, schon bezahlt.
+Carnet di lezioni di yoga | Dieci ore di calma, già pagate.
+
+golfballs; golf; 2; as; fcw; golf;
+Personalised golf balls | They will lose them anyway, so make the finder laugh.
+Golfbälle mit eigenem Aufdruck | Sie gehen eh verloren, also soll der Finder lachen.
+Palline da golf personalizzate | Le perderà comunque: almeno chi le trova ride.
+
+golfround; flag-pennant; 4; as; lcx; golf; +retire
+Green fee for a new course | A course they have never cursed before.
+Greenfee für einen neuen Platz | Ein Platz, über den noch nie geflucht wurde.
+Green fee per un campo nuovo | Un campo su cui non hanno mai imprecato.
+
+skigoggles; goggles; 3; tas; p; ski;
+Ski goggles for bad light | For the days when the slope is only a rumour.
+Skibrille für schlechte Sicht | Für Tage, an denen die Piste nur ein Gerücht ist.
+Maschera da sci per scarsa visibilità | Per i giorni in cui la pista è solo una voce.
+
+skisocks; person-simple-ski; 2; tas; pc; ski; +xmas
+Padded ski socks | Good boots start with the socks.
+Gepolsterte Skisocken | Gute Skischuhe fangen bei den Socken an.
+Calze da sci imbottite | Gli scarponi comodi cominciano dalle calze.
+
+booklight; book-open-text; 1; ktas; p; read stories;
+Clip-on reading light | One more chapter, without waking anybody.
+Leselampe zum Anklemmen | Noch ein Kapitel, ohne jemanden zu wecken.
+Luce da lettura a clip | Ancora un capitolo, senza svegliare nessuno.
+
+bookvoucher; books; 2; ktas; cdx; read stories; +thanks +graduation
+Afternoon at an independent bookshop | You pay for one book. They choose, slowly.
+Nachmittag im Buchladen um die Ecke | Du zahlst ein Buch. Ausgesucht wird in Ruhe.
+Pomeriggio in una libreria indipendente | Tu paghi un libro, loro lo scelgono con calma.
+
+bookfavourite; book-bookmark; 1; ktas; scd; read; +thanks +getwell
+Your favourite book, with notes | Write in the margins why you thought of them.
+Dein Lieblingsbuch mit Notizen | Schreib an den Rand, warum du an sie gedacht hast.
+Il tuo libro preferito con note | Scrivi a margine perché ti ha fatto pensare a loro.
+
+bookstand; note-blank; 2; as; p; read cook music;
+Wooden book stand | Holds the novel, the recipe or the sheet music.
+Buchständer aus Holz | Hält den Roman, das Rezept oder die Noten.
+Leggio in legno | Tiene il romanzo, la ricetta o lo spartito.
+
+puzzlemat; rug; 2; as; p; jigsaw;
+Roll-up jigsaw mat | Gives the dining table back to the family.
+Puzzlematte zum Aufrollen | Gibt der Familie den Esstisch zurück.
+Tappetino arrotolabile per puzzle | Restituisce il tavolo da pranzo alla famiglia.
+
+photopuzzle; puzzle-piece; 2; kas; sfw; jigsaw; +xmas
+Jigsaw made from a photo | Use a picture they have not seen yet.
+Puzzle aus einem Foto | Nimm ein Bild, das sie noch nicht kennen.
+Puzzle da una foto | Usa una foto che non hanno ancora visto.
+
+puzzle1000; squares-four; 1; tas; p; jigsaw; +getwell
+A 1000-piece jigsaw | Pick a picture with very little sky.
+Puzzle mit 1000 Teilen | Nimm ein Motiv mit möglichst wenig Himmel.
+Puzzle da 1000 pezzi | Scegli un'immagine con pochissimo cielo.
+
+popcorn; popcorn; 1; ktas; cfd; film gaming;
+Film night in a box | Popcorn, sweets and a list of three films to choose from.
+Filmabend in der Kiste | Popcorn, Süßes und eine Liste mit drei Filmen.
+Serata cinema in scatola | Popcorn, dolci e una lista di tre film tra cui scegliere.
+
+projector; projector-screen; 4; tas; l; film gaming tech;
+Mini projector | Turns the wall into a cinema and the garden into an event.
+Mini Beamer | Macht aus der Wand ein Kino und aus dem Garten ein Ereignis.
+Mini proiettore | Trasforma il muro in cinema e il giardino in un evento.
+
+cinema; film-slate; 2; ktas; cdx; film; +thanks
+Cinema evening, seats booked | You bring the snacks. They choose the film.
+Kinoabend mit reservierten Plätzen | Du bringst die Snacks, sie wählen den Film.
+Serata al cinema già prenotata | Tu porti gli snack, loro scelgono il film.
+
+headset; headphones; 3; tas; p; gaming music travel;
+Comfortable headphones | For them, and also for everyone else in the house.
+Bequeme Kopfhörer | Für sie, und auch für alle anderen im Haus.
+Cuffie comode | Per loro, e anche per tutti gli altri in casa.
+
+controllerstand; game-controller; 1; kta; p; gaming;
+Controller stand with charger | No more searching between the cushions.
+Controller-Halter mit Ladefunktion | Kein Suchen mehr zwischen den Kissen.
+Supporto per controller con ricarica | Basta cercarlo tra i cuscini.
+
+gamepass; device-mobile; 2; kta; cdx; gaming;
+Gift card for their game store | Boring to wrap, never boring to get.
+Guthaben für ihren Spieleshop | Langweilig zu verpacken, nie langweilig zu bekommen.
+Credito per il loro negozio di giochi | Noioso da incartare, mai da ricevere.
+
+vinyl; vinyl-record; 2; tas; sl; music;
+The album from their best year | On vinyl, even if they only look at the cover.
+Das Album aus ihrem besten Jahr | Auf Vinyl, auch wenn sie nur das Cover ansehen.
+Il disco del loro anno migliore | In vinile, anche solo per guardare la copertina.
+
+concert; microphone-stage; 4; tas; lscx; music concerts dance; +birthday
+Two concert tickets | Ask which song they always play in the car.
+Zwei Konzertkarten | Frag, welches Lied im Auto immer läuft.
+Due biglietti per un concerto | Chiedi quale canzone mettono sempre in macchina.
+
+playlist; playlist; 1; tas; scdx; music concerts dance; +valentine +thanks +wedding
+A playlist with a letter | One song per memory, and a line about each.
+Eine Playlist mit Brief | Ein Lied pro Erinnerung und ein Satz dazu.
+Una playlist con una lettera | Una canzone per ogni ricordo, con una riga per ognuna.
+
+tuner; guitar; 1; tas; p; music;
+Clip-on instrument tuner | The neighbours thank you too.
+Stimmgerät zum Anklemmen | Auch die Nachbarn danken.
+Accordatore a clip | Ringraziano anche i vicini.
+
+speaker; speaker-hifi; 3; ktas; p; music camp dance garden;
+Small waterproof speaker | Shower, garden, beach. In that order.
+Kleiner wasserdichter Lautsprecher | Dusche, Garten, Strand. In dieser Reihenfolge.
+Piccola cassa impermeabile | Doccia, giardino, spiaggia. In quest'ordine.
+
+yarn; yarn; 2; as; pclw; craft;
+Hand-dyed wool | Enough for one project, from a small dyer.
+Handgefärbte Wolle | Genug für ein Projekt, aus einer kleinen Färberei.
+Lana tinta a mano | Abbastanza per un progetto, da una piccola tintoria.
+
+sewbox; needle; 2; as; p; craft;
+Sewing box with compartments | An end to biscuit tins full of thread.
+Nähkasten mit Fächern | Schluss mit Garn in der Keksdose.
+Scatola da cucito con scomparti | Basta filo nella scatola dei biscotti.
+
+craftclass; scissors; 3; tas; lcx; craft art; +birthday
+Pottery class for two | You both go home with a crooked bowl.
+Töpferkurs für zwei | Ihr geht beide mit einer schiefen Schale heim.
+Corso di ceramica per due | Tornate a casa entrambi con una ciotola storta.
+
+watercolour; palette; 2; ktas; pl; art travel; +retire
+Pocket watercolour set | Fits in a bag and slows down any holiday.
+Aquarellkasten für unterwegs | Passt in jede Tasche und entschleunigt jeden Urlaub.
+Set di acquerelli tascabile | Sta in borsa e rallenta ogni vacanza.
+
+sketchbook; pencil-simple; 1; ktas; pd; art drawing;
+Good sketchbook and pencils | Paper nice enough to start, not too nice to use.
+Gutes Skizzenbuch mit Stiften | Papier, das einlädt und trotzdem benutzt wird.
+Album da disegno e matite | Carta bella, ma non troppo bella per usarla.
+
+museum; bank; 2; ktas; cdx; art travel photo;
+Museum day, lunch included | They set the pace. You carry the coats.
+Museumstag mit Mittagessen | Sie bestimmen das Tempo, du trägst die Jacken.
+Giornata al museo con pranzo | Loro decidono il ritmo, tu porti i cappotti.
+
+plantpot; potted-plant; 2; tas; pl; plants; +home +thanks
+Self-watering plant pot | Holidays without a plant sitter.
+Blumentopf mit Bewässerung | Urlaub ohne Pflanzensitter.
+Vaso autoirrigante | Vacanze senza babysitter per le piante.
+
+plantcutting; plant; 1; ktas; scdx; plants garden; +home +thanks
+A cutting from your own plant | Free, alive and impossible to find in a shop.
+Ein Ableger von deiner Pflanze | Kostenlos, lebendig und in keinem Laden zu finden.
+Una talea della tua pianta | Gratis, viva e introvabile in negozio.
+
+growlight; sun-dim; 2; tas; p; plants;
+Clip-on grow light | For the dark corner where plants go to give up.
+Pflanzenlampe zum Anklemmen | Für die dunkle Ecke, in der Pflanzen aufgeben.
+Luce a clip per piante | Per l'angolo buio dove le piante si arrendono.
+
+saunahat; cowboy-hat; 1; as; fpw; sauna;
+Felt sauna hat | Looks silly, works brilliantly.
+Saunahut aus Filz | Sieht albern aus, funktioniert großartig.
+Cappello da sauna in feltro | Sembra buffo, funziona benissimo.
+
+saunaoil; drop-half; 1; as; pc; sauna;
+Sauna oils for the infusion | Birch, eucalyptus or pine. Choose a forest.
+Saunaöle für den Aufguss | Birke, Eukalyptus oder Kiefer. Such dir einen Wald aus.
+Oli essenziali per sauna | Betulla, eucalipto o pino. Scegli un bosco.
+
+bathtowel; bathtub; 3; as; pl; sauna swim; +home +wedding
+Huge, heavy bath towel | The size hotels only promise.
+Riesiges, schweres Saunatuch | So groß, wie Hotels es nur versprechen.
+Telo bagno enorme e pesante | Grande come gli hotel promettono soltanto.
+
+spaday; flower-lotus; 4; as; lcx; sauna; +retire +wedding +thanks +valentine +birthday
+Day pass for a spa | Leave the phone in the locker. That is the present.
+Tageskarte für die Therme | Das Handy bleibt im Spind. Das ist das Geschenk.
+Ingresso giornaliero alle terme | Il telefono resta nell'armadietto. È quello il regalo.
+
+chefknife; knife; 3; as; pl; cook bbq; +home +wedding
+A proper chef's knife | One good knife beats a block of bad ones.
+Ein richtiges Kochmesser | Ein gutes Messer schlägt einen Block voll schlechter.
+Un vero coltello da chef | Un coltello buono batte un ceppo di coltelli mediocri.
+
+spices; pepper; 2; as; pc; cook bbq food; +home +thanks
+Set of whole spices | The fastest upgrade for dinners they already cook.
+Set mit ganzen Gewürzen | Die schnellste Verbesserung für ihr Lieblingsessen.
+Set di spezie intere | Il modo più rapido di migliorare le cene di sempre.
+
+oliveoil; drop-simple; 2; as; cl; cook food; +thanks +home
+Excellent olive oil | The kind they would never open on a Tuesday. Tell them to.
+Hervorragendes Olivenöl | Eins, das sie nie an einem Dienstag öffnen würden. Sollen sie aber.
+Olio extravergine eccellente | Quello che non aprirebbero mai di martedì. Dì loro di farlo.
+
+castpan; cooking-pot; 3; as; p; cook camp bbq; +home +wedding
+Cast iron pan | Gets better every year. Few presents do.
+Gusseiserne Pfanne | Wird jedes Jahr besser. Das schaffen wenige Geschenke.
+Padella in ghisa | Migliora ogni anno. Pochi regali ci riescono.
+
+cookdinner; chef-hat; 1; ktas; scdx; cook food; +thanks +birthday +getwell +valentine +newbaby
+Dinner cooked by you | Three courses, their favourite first. You wash up.
+Ein Abendessen, von dir gekocht | Drei Gänge, das Lieblingsessen zuerst. Du spülst.
+Una cena cucinata da te | Tre portate, prima la preferita. I piatti li lavi tu.
+
+cookclass; cheese; 4; as; lcx; cook food bake; +wedding +birthday
+Cooking class for two | Learn one dish properly and eat the homework.
+Kochkurs für zwei | Ein Gericht richtig lernen und die Hausaufgaben aufessen.
+Corso di cucina per due | Impari bene un piatto e mangi i compiti.
+
+familyrecipes; notebook; 2; as; s; cook bake; +wedding +home +retire
+Family recipe book | Collect one recipe per relative, stains included.
+Familienkochbuch | Sammle ein Rezept pro Verwandtem, Flecken inklusive.
+Ricettario di famiglia | Raccogli una ricetta per parente, macchie comprese.
+
+bannetton; bread; 2; as; p; bake;
+Sourdough starter kit | A pet that ends up as breakfast.
+Sauerteig Starterset | Ein Haustier, aus dem Frühstück wird.
+Kit per lievito madre | Un animale domestico che diventa colazione.
+
+caketin; cake; 2; ktas; p; bake;
+Fancy bundt tin | Even a simple sponge looks like an event.
+Schöne Gugelhupfform | Selbst ein einfacher Rührteig sieht nach Fest aus.
+Stampo decorato per ciambella | Anche la torta più semplice sembra una festa.
+
+kitchenscale; scales; 1; tas; p; bake coffee cook;
+Precise kitchen scale | Bakers and coffee people both care about one gram.
+Genaue Küchenwaage | Beim Backen und beim Kaffee zählt jedes Gramm.
+Bilancia da cucina precisa | Nel pane e nel caffè conta ogni grammo.
+
+coffeebeans; coffee-bean; 1; as; pcg; coffee; +thanks +home
+Beans from a local roaster | Ask for something new and let them judge.
+Bohnen aus einer kleinen Rösterei | Frag nach etwas Neuem und lass sie urteilen.
+Caffè in grani di una torrefazione locale | Chiedi qualcosa di nuovo e lascia giudicare loro.
+
+grinder; coffee; 3; as; p; coffee camp;
+Hand coffee grinder | Two minutes of cranking, one much better cup.
+Handkaffeemühle | Zwei Minuten kurbeln, eine viel bessere Tasse.
+Macinacaffè manuale | Due minuti di manovella, una tazza molto migliore.
+
+coffeesub; package; 3; as; clw; coffee; +retire
+Coffee subscription for three months | You get thanked three times.
+Kaffee-Abo für drei Monate | Du bekommst dreimal Dank.
+Abbonamento al caffè per tre mesi | Ti ringrazieranno tre volte.
+
+tealeaf; tea-bag; 1; tas; pcg; tea; +thanks +getwell
+Loose leaf tea sampler | Six small tins and no wrong answer.
+Probierset mit losem Tee | Sechs kleine Dosen und keine falsche Antwort.
+Assaggi di tè in foglia | Sei scatoline e nessuna risposta sbagliata.
+
+teapot; coffee; 2; as; pl; tea; +home
+Glass teapot with strainer | Watching it brew is half the break.
+Glasteekanne mit Sieb | Beim Ziehen zusehen ist die halbe Pause.
+Teiera in vetro con filtro | Guardare l'infusione è metà della pausa.
+
+hugemug; tea-bag; 1; ktas; pf; tea coffee read; +thanks
+A ridiculously large mug | Fewer trips to the kitchen.
+Eine lächerlich große Tasse | Weniger Wege in die Küche.
+Una tazza esageratamente grande | Meno viaggi in cucina.
+
+bbqthermo; thermometer; 2; as; p; bbq cook;
+Wireless meat thermometer | Ends the "is it done yet" debate.
+Kabelloses Fleischthermometer | Beendet die Frage, ob es schon durch ist.
+Termometro wireless per carne | Chiude il dibattito su quanto manca alla cottura.
+
+bbqbox; fire; 2; as; cp; bbq;
+Smoking wood and rub set | A whole summer of experiments.
+Räucherholz und Rubs im Set | Ein ganzer Sommer voller Experimente.
+Set di legni da affumicatura e spezie | Un'estate intera di esperimenti.
+
+apronfun; chef-hat; 2; as; fp; bbq cook bake;
+Heavy canvas apron | Makes anyone look as if they know what they are doing.
+Schwere Schürze aus Canvas | Damit sieht jeder aus wie ein Profi.
+Grembiule pesante in tela | Fa sembrare chiunque un professionista.
+
+wine; wine; 2; as; cl; drinks food; +home +wedding +thanks
+A good bottle and its story | Buy it from someone who can tell you about the grower.
+Eine gute Flasche samt Geschichte | Kauf sie dort, wo man dir vom Winzer erzählen kann.
+Una buona bottiglia con la sua storia | Comprala da chi sa raccontarti il produttore.
+
+tasting; brandy; 3; as; lcx; drinks food; +birthday
+Tasting for two | Wine, whisky or gin, with someone who explains it.
+Verkostung für zwei | Wein, Whisky oder Gin, mit jemandem, der es erklärt.
+Degustazione per due | Vino, whisky o gin, con qualcuno che spiega.
+
+cocktailkit; martini; 3; as; pl; drinks; +home
+Cocktail shaker set | Works with alcohol-free drinks too.
+Cocktail Shaker Set | Funktioniert auch ohne Alkohol.
+Set shaker per cocktail | Funziona anche con le bevande analcoliche.
+
+beerglasses; beer-stein; 2; as; p; drinks football darts;
+Set of proper beer glasses | Four, so that guests are part of the plan.
+Set richtiger Biergläser | Vier Stück, denn Gäste gehören zum Plan.
+Set di veri bicchieri da birra | Quattro, perché gli ospiti fanno parte del piano.
+
+multitool; screwdriver; 3; tas; p; diy camp cars moto cycle; +home
+Pocket multitool | The answer to "has anyone got a screwdriver?"
+Multitool für die Hosentasche | Die Antwort auf: Hat jemand einen Schraubenzieher?
+Multiutensile tascabile | La risposta a: qualcuno ha un cacciavite?
+
+bitset; toolbox; 2; as; p; diy cars tech models; +home
+Precision screwdriver set | For glasses, watches, toys and anything with tiny screws.
+Feinmechaniker Schraubendreher Set | Für Brillen, Uhren, Spielzeug und alle winzigen Schrauben.
+Set di cacciaviti di precisione | Per occhiali, orologi, giocattoli e viti minuscole.
+
+magnetband; magnet; 1; as; pf; diy cars moto;
+Magnetic wristband for screws | A third hand that never complains.
+Magnetarmband für Schrauben | Eine dritte Hand, die sich nie beschwert.
+Bracciale magnetico per viti | Una terza mano che non si lamenta mai.
+
+laserlevel; ruler; 3; as; pl; diy; +home
+Laser level | Every picture in the house will be straightened again.
+Laser Wasserwaage | Danach wird jedes Bild im Haus neu ausgerichtet.
+Livella laser | Ogni quadro di casa verrà raddrizzato di nuovo.
+
+workshopstool; hammer; 2; as; p; diy cars moto;
+Good work gloves and hand cream | Before and after, in one parcel.
+Gute Arbeitshandschuhe und Handcreme | Vorher und nachher in einem Paket.
+Buoni guanti da lavoro e crema mani | Prima e dopo, in un solo pacco.
+
+carcare; spray-bottle; 2; as; pc; cars moto;
+Car care set | A whole Sunday morning in one bucket.
+Autopflege Set | Ein ganzer Sonntagmorgen in einem Eimer.
+Set per la cura dell'auto | Un'intera domenica mattina in un secchio.
+
+inflator; tire; 3; as; p; cars moto cycle; +graduation
+Cordless tyre inflator | Used twice a year and praised every time.
+Akku Reifenpumpe | Zweimal im Jahr gebraucht und jedes Mal gelobt.
+Compressore portatile per gomme | Si usa due volte l'anno e si benedice ogni volta.
+
+trackday; steering-wheel; 4; as; lcx; cars moto; +birthday +retire
+Driving experience | A few laps in something they will never park at home.
+Fahrerlebnis auf der Rennstrecke | Ein paar Runden in etwas, das nie zu Hause parken wird.
+Esperienza di guida in pista | Qualche giro su qualcosa che non parcheggeranno mai a casa.
+
+motobuff; motorcycle; 1; as; p; moto cycle ski;
+Warm neck tube | Small, washable and missed only when it is not there.
+Warmer Schlauchschal | Klein, waschbar und erst vermisst, wenn er fehlt.
+Scaldacollo tecnico | Piccolo, lavabile e ne senti la mancanza solo se non c'è.
+
+powerbank; battery-charging; 2; tas; pg; tech travel camp concerts photo; +graduation
+Slim power bank | The most borrowed present of all.
+Flache Powerbank | Das meistgeliehene Geschenk überhaupt.
+Power bank sottile | Il regalo più chiesto in prestito di sempre.
+
+tracker; map-pin; 2; tas; pg; tech travel pets;
+Key finder tag | For someone who is late because of the keys.
+Schlüsselfinder | Für alle, die wegen der Schlüssel zu spät kommen.
+Localizzatore per chiavi | Per chi arriva tardi per colpa delle chiavi.
+
+kitelectronics; circuitry; 3; kta; p; tech models science;
+Electronics building kit | An evening of soldering, or at least of plugging things in.
+Elektronik Bausatz | Ein Abend mit Löten oder wenigstens mit Zusammenstecken.
+Kit di elettronica da costruire | Una serata a saldare, o almeno a collegare fili.
+
+deskorganiser; plugs; 2; tas; p; tech gaming;
+Charging station for the desk | One cable instead of a nest.
+Ladestation für den Schreibtisch | Ein Kabel statt Kabelnest.
+Stazione di ricarica da scrivania | Un cavo invece di un nido.
+
+photobook; images; 2; as; sgw; photo travel; +wedding +retire +graduation +mum
+Photo book of the last year | Twenty pictures are enough if they are the right ones.
+Fotobuch vom letzten Jahr | Zwanzig Bilder reichen, wenn es die richtigen sind.
+Fotolibro dell'ultimo anno | Venti foto bastano, se sono quelle giuste.
+
+instaxfilm; camera; 2; ta; cp; photo;
+Instant film pack | Empty in one evening, on the fridge for years.
+Sofortbildfilm | An einem Abend leer, jahrelang am Kühlschrank.
+Pellicola istantanea | Finita in una sera, sul frigo per anni.
+
+tripod; aperture; 3; tas; p; photo birds;
+Light travel tripod | Now the photographer can be in the picture too.
+Leichtes Reisestativ | Endlich ist auch die Person hinter der Kamera im Bild.
+Treppiede leggero da viaggio | Finalmente anche chi scatta è nella foto.
+
+photowalk; camera; 1; tas; scdx; photo birds;
+A photo walk at sunrise | You bring coffee and get up without complaining.
+Ein Fotospaziergang zum Sonnenaufgang | Du bringst Kaffee mit und stehst ohne Murren auf.
+Una passeggiata fotografica all'alba | Tu porti il caffè e ti alzi senza lamentarti.
+
+modelkit; airplane-tilt; 2; ktas; p; models;
+Scale model kit | Ask which shelf still has space first.
+Modellbausatz | Frag vorher, in welchem Regal noch Platz ist.
+Kit di modellismo | Prima chiedi su quale mensola c'è ancora posto.
+
+modellamp; lamp; 3; as; p; models craft jigsaw art;
+Magnifier lamp for the workbench | Tiny parts, suddenly visible.
+Lupenlampe für den Basteltisch | Winzige Teile, plötzlich sichtbar.
+Lampada con lente da banco | Pezzi minuscoli, all'improvviso visibili.
+
+boardgame; dice-five; 2; ktas; pg; board; +xmas +home
+Cooperative board game | Everybody wins or loses together. Saves the friendship.
+Kooperatives Brettspiel | Alle gewinnen oder verlieren zusammen. Rettet Freundschaften.
+Gioco da tavolo cooperativo | Si vince o si perde insieme. Salva le amicizie.
+
+partygame; confetti; 1; ktas; fpg; board quiz; +xmas
+Quick party game | Explained in one minute, played until midnight.
+Schnelles Partyspiel | In einer Minute erklärt, bis Mitternacht gespielt.
+Gioco di società veloce | Si spiega in un minuto, si gioca fino a mezzanotte.
+
+gamenight; users-four; 1; ktas; fscdx; board cards chess quiz; +thanks
+Games night, organised by you | You invite, you cook, you lose politely.
+Ein Spieleabend, von dir organisiert | Du lädst ein, du kochst, du verlierst höflich.
+Una serata giochi organizzata da te | Inviti, cucini e perdi con educazione.
+
+playingcards; cards; 1; tas; pl; cards travel;
+Beautiful playing cards | Linen finish, for hands that deserve better.
+Schöne Spielkarten | Mit Leinenstruktur, für Blätter, die mehr verdienen.
+Carte da gioco di qualità | Finitura telata, per mani che meritano di meglio.
+
+scorebook; note-pencil; 1; as; f; cards darts board golf;
+Scorebook for a long rivalry | So that nobody "remembers it differently" again.
+Schreibblock für ewige Tabellen | Damit sich keiner mehr anders erinnert.
+Quaderno segnapunti | Così nessuno si ricorda più un altro risultato.
+
+chessset; crown-simple; 3; ktas; pl; chess; +retire
+Wooden folding chess set | For the park, the train and the kitchen table.
+Klappbares Schachspiel aus Holz | Für den Park, den Zug und den Küchentisch.
+Scacchiera pieghevole in legno | Per il parco, il treno e il tavolo di cucina.
+
+chessclock; timer; 2; tas; p; chess;
+Digital chess clock | Puts an end to twenty-minute moves.
+Digitale Schachuhr | Schluss mit Zügen von zwanzig Minuten.
+Orologio digitale per scacchi | Basta con le mosse da venti minuti.
+
+chesspuzzles; strategy; 1; ktas; pc; chess;
+Book of chess puzzles | One before breakfast, one instead of sleeping.
+Buch mit Schachrätseln | Eins vor dem Frühstück, eins statt Schlaf.
+Libro di problemi di scacchi | Uno prima di colazione, uno al posto di dormire.
+
+quizbook; question; 1; tas; fp; quiz read;
+Big quiz book | Secret training for the next pub quiz.
+Dickes Quizbuch | Heimliches Training für den nächsten Quizabend.
+Grande libro di quiz | Allenamento segreto per la prossima serata quiz.
+
+quiznight; microphone; 1; tas; fscdx; quiz; +birthday +retire
+A quiz about their life | Twenty questions, answered by everybody who loves them.
+Ein Quiz über ihr Leben | Zwanzig Fragen, beantwortet von allen, die sie lieben.
+Un quiz sulla loro vita | Venti domande per tutte le persone che gli vogliono bene.
+
+gavel; gavel; 1; ta; f; debate; +graduation
+Wooden gavel | For winning arguments at the dinner table.
+Richterhammer aus Holz | Für gewonnene Diskussionen am Esstisch.
+Martelletto da giudice in legno | Per vincere le discussioni a tavola.
+
+nicepen; pen-nib; 2; tas; plg; debate read; +graduation +retire
+A fountain pen for beginners | Makes every signature look important.
+Ein Füller für Einsteiger | Damit sieht jede Unterschrift wichtig aus.
+Una penna stilografica facile | Ogni firma sembra importante.
+
+rhetoric; quotes; 1; ta; p; debate;
+Book on the art of arguing | You may regret this one.
+Buch über die Kunst des Streitens | Dieses Geschenk bereust du vielleicht.
+Libro sull'arte di argomentare | Di questo potresti pentirti.
+
+packingcubes; suitcase-rolling; 2; tas; p; travel; +graduation
+Set of packing cubes | Converts chaotic packers within one trip.
+Packwürfel im Set | Bekehrt Chaospacker nach einer Reise.
+Set di cubi per valigia | Converte i disordinati in un solo viaggio.
+
+traveladapter; plugs-connected; 2; tas; p; travel tech;
+Universal travel adapter | The thing everyone buys too late, at the airport.
+Universal Reiseadapter | Das, was alle zu spät am Flughafen kaufen.
+Adattatore da viaggio universale | Quello che tutti comprano troppo tardi in aeroporto.
+
+citytrip; airplane-takeoff; 4; as; lscxn; travel food; +wedding +valentine +birthday
+A surprise weekend away | Tell them only what to pack.
+Ein Überraschungswochenende | Verrate nur, was in den Koffer muss.
+Un weekend a sorpresa | Di' soltanto cosa mettere in valigia.
+
+journal; notebook; 1; tas; sg; travel read; +graduation +retire
+Notebook with your first page | Write page one yourself. The rest is theirs.
+Notizbuch mit deiner ersten Seite | Die erste Seite schreibst du. Der Rest gehört ihnen.
+Taccuino con la tua prima pagina | La prima pagina la scrivi tu. Il resto è loro.
+
+restaurant; fork-knife; 3; as; lcdxg; food; +birthday +thanks +valentine +wedding
+Table at a place they keep mentioning | Book it, pay it, and let them order dessert first.
+Ein Tisch in ihrem Wunschrestaurant | Reservieren, bezahlen und den Nachtisch zuerst bestellen lassen.
+Un tavolo nel posto di cui parlano sempre | Prenota, paga e lascia ordinare prima il dolce.
+
+chocolates; cookie; 1; ktas; clg; food; +thanks +valentine +getwell
+Chocolates from a real chocolatier | A small box of very good ones beats a big one.
+Pralinen aus einer echten Chocolaterie | Eine kleine Schachtel sehr guter schlägt eine große.
+Cioccolatini di un vero cioccolatiere | Una scatola piccola e ottima batte una grande.
+
+hotsauce; pepper; 2; tas; fcw; food bbq cook;
+Hot sauce tasting set | From "nice" to "please call someone".
+Probierset scharfe Saucen | Von „angenehm“ bis „ruf bitte jemanden an“.
+Assaggi di salse piccanti | Da «buona» a «chiama qualcuno».
+
+scarf; coat-hanger; 3; as; pl; style; +xmas +mum
+Soft wool scarf | Choose a colour they already wear.
+Weicher Wollschal | Nimm eine Farbe, die sie schon tragen.
+Sciarpa morbida di lana | Scegli un colore che portano già.
+
+jewellerybox; diamond; 2; tas; p; style travel;
+Travel jewellery case | Untangles the necklaces for good.
+Schmucketui für die Reise | Nie wieder verknotete Ketten.
+Portagioie da viaggio | Mai più collane annodate.
+
+swapday; handbag-simple; 1; ta; fscdx; style;
+A second-hand shopping tour | Set a tiny budget and dress each other.
+Eine Tour durch Secondhand-Läden | Kleines Budget, und ihr zieht euch gegenseitig an.
+Un giro nei negozi di seconda mano | Budget minimo, e vi vestite a vicenda.
+
+handcream; hand-heart; 1; tas; pcg; style garden craft; +thanks +mum
+Hand cream that smells good | Small, kind and used up by spring.
+Handcreme, die gut riecht | Klein, nett und im Frühling aufgebraucht.
+Crema mani profumata | Piccola, gentile e finita entro primavera.
+
+petportrait; paw-print; 3; ktas; sfw; pets; +birthday
+Portrait of their pet | From a photo, in a very serious frame.
+Porträt ihres Haustiers | Nach einem Foto, in einem sehr ernsten Rahmen.
+Ritratto del loro animale | Da una foto, in una cornice molto seria.
+
+pettoy; bone; 1; ktas; fp; pets;
+A present for the pet | Everyone knows who the favourite is.
+Ein Geschenk für das Haustier | Alle wissen, wer der Liebling ist.
+Un regalo per il loro animale | Tutti sanno chi è il preferito.
+
+petsitting; dog; 1; ktas; pscdx; pets travel; +thanks
+A weekend of pet sitting | From you, with photos every evening.
+Ein Wochenende Tiersitting | Von dir, mit Fotos jeden Abend.
+Un weekend da pet sitter | Lo fai tu, con foto ogni sera.
+
+danceclass; disco-ball; 3; tas; lcx; dance; +wedding +valentine
+Dance course for two | Salsa, swing or ballroom. Sensible shoes not required.
+Tanzkurs für zwei | Salsa, Swing oder Standard. Vernünftige Schuhe nicht nötig.
+Corso di ballo per due | Salsa, swing o liscio. Scarpe sagge non richieste.
+
+earplugs; ear; 2; ta; p; concerts dance travel music;
+Concert earplugs | The music stays clear and the ears stay useful.
+Ohrstöpsel für Konzerte | Die Musik bleibt klar und die Ohren bleiben brauchbar.
+Tappi per concerti | La musica resta chiara e le orecchie anche.
+
+ticketbook; ticket; 2; ta; s; concerts film travel football;
+Album for old tickets | A home for the shoebox under the bed.
+Album für alte Eintrittskarten | Ein Zuhause für den Schuhkarton unterm Bett.
+Album per vecchi biglietti | Una casa per la scatola sotto il letto.
+
+blanket; bed; 3; tas; pg; read film; +getwell +home +xmas
+Heavy, soft blanket | The end of most evening plans.
+Schwere, weiche Decke | Das Ende der meisten Abendpläne.
+Coperta pesante e morbida | La fine di quasi tutti i programmi serali.
+
+candle; flame; 2; tas; lcg; read sauna; +home +thanks
+Candle with a scent they know | Fig, fresh laundry or a wood fire.
+Kerze mit vertrautem Duft | Feige, frische Wäsche oder Kaminfeuer.
+Candela con un profumo familiare | Fico, bucato fresco o legna che brucia.
+
+slippers; footprints; 2; tas; pgn; read film; +xmas +getwell
+Proper felt slippers | Quietly the best thing in the house.
+Richtige Filzpantoffeln | Heimlich das Beste im ganzen Haus.
+Vere pantofole in feltro | In silenzio, la cosa migliore della casa.
+
+letter; envelope-open; 1; ktas; scdxg; ; +mum +thanks +wedding +valentine +retire +graduation +birthday +getwell
+A letter, by hand | One page about a day you will not forget.
+Ein Brief, von Hand | Eine Seite über einen Tag, den du nicht vergisst.
+Una lettera scritta a mano | Una pagina su un giorno che non dimentichi.
+
+coupons; ticket; 1; ktas; fscdxgn; ; +mum +valentine +birthday
+Book of vouchers from you | Breakfast in bed, one lift to the airport, one lost argument.
+Gutscheinheft von dir | Frühstück ans Bett, einmal Flughafen, ein verlorener Streit.
+Blocchetto di buoni firmati da te | Colazione a letto, un passaggio in aeroporto, una lite persa.
+
+helpday; hand-heart; 1; as; pscdxg; diy; +home +newbaby +getwell +thanks +mum
+One day of your help | Painting, moving or sorting the cellar. No complaining.
+Ein Tag deine Hilfe | Streichen, Umzug oder Keller. Ohne Murren.
+Un giorno del tuo aiuto | Pittura, trasloco o cantina. Senza lamentele.
+
+framedphoto; image; 2; ktas; sg; ; +mum +retire +wedding +graduation +xmas
+One framed photo | Printed large. The phone has enough small ones.
+Ein gerahmtes Foto | Groß gedruckt. Kleine hat das Handy genug.
+Una foto incorniciata | Stampata in grande. Di piccole ne ha già il telefono.
+
+flowersub; flower-tulip; 2; as; clg; plants; +mum +thanks +valentine +getwell +birthday
+Flowers, but two weeks later | Everyone sends them on the day. Yours arrive when the vases are empty.
+Blumen, aber zwei Wochen später | Alle schenken sie am selben Tag. Deine kommen, wenn die Vasen leer sind.
+Fiori, ma due settimane dopo | Tutti li mandano quel giorno. I tuoi arrivano quando i vasi sono vuoti.
+
+waterbottle; drop; 2; ktas; pg; gym run hike yoga cycle;
+Insulated water bottle | Cold in August, on the desk every day.
+Isolierte Trinkflasche | Im August kalt, jeden Tag auf dem Schreibtisch.
+Borraccia termica | Fresca ad agosto, ogni giorno sulla scrivania.
+
+lunchbox; bowl-food; 2; tas; p; ; +graduation
+A lunch box that closes | You would be surprised how rare that is.
+Eine Lunchbox, die dicht ist | Du glaubst nicht, wie selten das ist.
+Un portapranzo che chiude davvero | Non immagini quanto sia raro.
+
+donation; hand-coins; 2; tas; cdxsg; pets birds; +retire +thanks
+Donation in their name | To the cause they always talk about, with a card.
+Eine Spende in ihrem Namen | Für das Thema, von dem sie immer reden, mit Karte.
+Una donazione a loro nome | Per la causa di cui parlano sempre, con un biglietto.
+
+timecapsule; hourglass; 1; ktas; sfdx; ; !newbaby !wedding !graduation !retire
+Time capsule box | Notes, coins and predictions. Open in ten years.
+Eine Zeitkapsel | Zettel, Münzen und Vorhersagen. In zehn Jahren öffnen.
+Una capsula del tempo | Biglietti, monete e previsioni. Da aprire tra dieci anni.
+
+retirecal; clock-countdown; 1; as; fw; ; !retire
+Clock that shows only the weekday | The only thing left to check.
+Uhr, die nur den Wochentag zeigt | Mehr muss man jetzt nicht wissen.
+Orologio che segna solo i giorni | L'unica cosa che resta da controllare.
+
+retiremenu; list-checks; 1; as; sfdx; ; !retire
+A list of 50 free Mondays | Colleagues write one idea each for a Monday off.
+Eine Liste für 50 freie Montage | Alle aus dem Team schreiben eine Idee für einen freien Montag auf.
+Una lista per 50 lunedì liberi | Ogni collega scrive un'idea per un lunedì libero.
+
+teambook; users-three; 2; as; sw; ; !retire
+Memory book from the team | One page each. Someone will draw the coffee machine.
+Erinnerungsbuch vom Team | Eine Seite pro Person. Jemand malt die Kaffeemaschine.
+Libro dei ricordi dei colleghi | Una pagina a testa. Qualcuno disegnerà la macchinetta del caffè.
+
+gradmoney; piggy-bank; 2; ta; pcd; ; !graduation
+Money, folded into something silly | A tiny shirt or a boat. The internet shows you how.
+Geld, albern gefaltet | Ein winziges Hemd oder ein Boot. Anleitungen gibt es genug.
+Soldi piegati in modo buffo | Una camicia minuscola o una barchetta. Le istruzioni si trovano online.
+
+firsttools; toolbox; 3; ta; p; ; !graduation !home
+First toolbox | Hammer, screwdrivers, tape measure. Welcome to adulthood.
+Der erste Werkzeugkasten | Hammer, Schraubendreher, Maßband. Willkommen im Erwachsenenleben.
+La prima cassetta degli attrezzi | Martello, cacciaviti, metro. Benvenuti tra gli adulti.
+
+breadsalt; bread; 1; as; scd; ; !home
+Bread, salt and a good knife | The old housewarming wish, ready to eat.
+Brot, Salz und ein gutes Messer | Der alte Einzugswunsch, sofort essbar.
+Pane, sale e un buon coltello | L'augurio antico per la casa nuova, pronto da mangiare.
+
+doormat; door-open; 2; as; fp; ; !home
+Funny doormat | The house's first opinion about visitors.
+Lustige Fußmatte | Die erste Meinung des Hauses über Besucher.
+Zerbino divertente | La prima opinione della casa sugli ospiti.
+
+houseprint; house-line; 3; as; slw; ; !home
+Drawing of the new front door | Commissioned from a photo, framed for the hall.
+Zeichnung der neuen Haustür | Nach einem Foto, gerahmt für den Flur.
+Disegno della nuova porta di casa | Da una foto, incorniciato per l'ingresso.
+
+starmap; star; 3; as; slnw; ; !wedding !valentine
+Star map of one night | The sky above the place where it began.
+Sternenkarte einer Nacht | Der Himmel über dem Ort, an dem alles anfing.
+Mappa stellare di una notte | Il cielo sopra il posto in cui è cominciato tutto.
+
+picnicset; picnic-table; 3; as; p; food; +wedding +valentine
+Picnic basket for two | Includes an excuse to leave the house.
+Picknickkorb für zwei | Mit eingebauter Ausrede, rauszugehen.
+Cestino da picnic per due | Con la scusa per uscire inclusa.
+
+anniversarybox; calendar-heart; 1; as; scdxn; ; !wedding !valentine
+Your first date again | Same place, same order, better conversation.
+Euer erstes Date noch einmal | Gleicher Ort, gleiche Bestellung, bessere Gespräche.
+Il primo appuntamento, di nuovo | Stesso posto, stesso ordine, conversazione migliore.
+
+massage; hand-palm; 1; as; scdxn; ; !valentine
+Massage voucher from you | With no expiry date and no small print.
+Massagegutschein von dir | Ohne Ablaufdatum und ohne Kleingedrucktes.
+Buono massaggio firmato da te | Senza scadenza e senza clausole.
+
+sleepvoucher; moon-stars; 1; a; scdx; ; !newbaby
+One night of babysitting | The present new parents really want.
+Eine Nacht Babysitten | Das, was frische Eltern wirklich wollen.
+Una notte da babysitter | Il regalo che i neogenitori vogliono davvero.
+
+mealtrain; bowl-steam; 2; a; pcd; ; !newbaby !getwell
+A freezer full of dinners | Labelled, with heating instructions for tired people.
+Ein Gefrierfach voller Essen | Beschriftet, mit Anleitung für müde Menschen.
+Un freezer pieno di cene | Etichettate, con istruzioni per persone stanche.
+
+babybook; baby; 2; ab; sw; ; !newbaby
+First year memory book | Short prompts, because time will be short.
+Erinnerungsbuch fürs erste Jahr | Mit kurzen Fragen, denn die Zeit wird knapp.
+Libro dei ricordi del primo anno | Domande brevi, perché il tempo sarà poco.
+
+babyblanket; bed; 2; b; ps; ; +newbaby +xmas
+Soft cotton baby blanket | The one that later needs a name.
+Weiche Babydecke aus Baumwolle | Die, die später einen Namen bekommt.
+Copertina morbida in cotone | Quella che un giorno avrà un nome.
+
+stackblocks; cube; 1; b; p; ; +birthday +xmas
+Wooden stacking blocks | Built up by you, knocked down by them.
+Stapelsteine aus Holz | Du baust auf, das Baby wirft um.
+Blocchi impilabili in legno | Tu costruisci, il bebè demolisce.
+
+clothbook; book-open; 1; b; p; ; +birthday +xmas
+Crinkly cloth book | May be read, chewed and washed.
+Knisterbuch aus Stoff | Darf gelesen, gekaut und gewaschen werden.
+Libro di stoffa che scricchiola | Si legge, si mastica e si lava.
+
+musicbox; music-notes; 2; b; s; ; +newbaby +birthday
+Small music box | One melody for every bedtime.
+Kleine Spieluhr | Eine Melodie für jeden Abend.
+Piccolo carillon | Una melodia per ogni sera.
+
+ridealong; baby-carriage; 3; b; pl; ; +birthday +xmas
+Wooden push-along cart | First steps, with something to hold.
+Lauflernwagen aus Holz | Erste Schritte mit etwas zum Festhalten.
+Carrellino primi passi in legno | I primi passi, con qualcosa a cui tenersi.
+
+handprint; hand; 1; b; sw; ; +newbaby +birthday +xmas
+Hand and footprint kit | They will never be this small again.
+Hand- und Fußabdruck Set | So klein sind sie nie wieder.
+Kit impronte mani e piedi | Così piccoli non lo saranno mai più.
+
+bricks; lego; 2; k; pg; building; +birthday +xmas
+Box of building bricks | Loose, without instructions. That is the point.
+Kiste mit Bausteinen | Lose und ohne Anleitung. Genau darum geht es.
+Scatola di mattoncini | Sfusi e senza istruzioni. È proprio il bello.
+
+marblerun; path; 3; k; pl; building science; +birthday
+Marble run | Physics, disguised as noise.
+Kugelbahn | Physik, als Lärm verkleidet.
+Pista per biglie | Fisica travestita da rumore.
+
+denkit; tent; 2; k; fpg; building kidsout pretend;
+Den building kit | Blankets, clips and a torch. The sofa is lost anyway.
+Set zum Höhlenbauen | Decken, Klammern und eine Taschenlampe. Das Sofa ist eh verloren.
+Kit per costruire una tana | Coperte, mollette e una torcia. Il divano è già perso.
+
+giantroll; paint-brush; 1; k; pcg; drawing;
+Giant roll of drawing paper | Longer than the hallway.
+Riesige Rolle Malpapier | Länger als der Flur.
+Rotolo gigante di carta da disegno | Più lungo del corridoio.
+
+windowpens; paint-brush-broad; 1; k; fpc; drawing;
+Washable window pens | The only drawings allowed on the glass.
+Abwaschbare Fensterstifte | Die einzigen Bilder, die auf die Scheibe dürfen.
+Pennarelli lavabili per vetri | Gli unici disegni permessi sulla finestra.
+
+magnifier; magnifying-glass; 1; k; p; science kidsout animals;
+Explorer set with magnifier | Snails have never been so popular.
+Forscherset mit Lupe | Schnecken waren noch nie so beliebt.
+Set da esploratore con lente | Le lumache non sono mai state così popolari.
+
+volcano; flask; 2; k; fp; science; +birthday
+Kitchen experiments kit | It foams. Put a tray under it.
+Experimentierkasten für die Küche | Es schäumt. Stell ein Tablett drunter.
+Kit di esperimenti da cucina | Fa la schiuma. Mettici sotto un vassoio.
+
+telescope; planet; 4; kta; l; science; +birthday +xmas
+Beginner's telescope | Start with the moon. It never disappoints.
+Teleskop für Einsteiger | Fangt mit dem Mond an. Der enttäuscht nie.
+Telescopio per principianti | Cominciate dalla luna. Non delude mai.
+
+zoo; horse; 2; k; lcdx; animals; +birthday
+A day at a wildlife park | They lead the way, even past the exit.
+Ein Tag im Tierpark | Das Kind bestimmt den Weg, auch am Ausgang vorbei.
+Una giornata in un parco faunistico | Decidono loro la strada, anche oltre l'uscita.
+
+stuffed; rabbit; 2; bk; sg; animals pretend; +getwell +newbaby
+A soft toy with a name tag | Give it a name and a short biography.
+Ein Kuscheltier mit Namensschild | Gib ihm einen Namen und einen kleinen Lebenslauf.
+Un peluche con la targhetta | Dagli un nome e una piccola biografia.
+
+costume; mask-happy; 2; k; fg; pretend;
+Dressing-up box | Old hats, scarves and one good cape.
+Verkleidungskiste | Alte Hüte, Tücher und ein richtig guter Umhang.
+Baule dei travestimenti | Vecchi cappelli, sciarpe e un bel mantello.
+
+puppet; hand-grabbing; 1; k; f; pretend stories;
+Hand puppets | The audience is already on the sofa.
+Handpuppen | Das Publikum sitzt schon auf dem Sofa.
+Burattini a mano | Il pubblico è già sul divano.
+
+storyrecord; microphone; 1; bk; scdxg; stories; +xmas +newbaby
+Their story, read by you | Record a picture book on a phone, voices included.
+Ihre Geschichte, von dir gelesen | Nimm ein Bilderbuch mit dem Handy auf, mit allen Stimmen.
+La loro storia, letta da te | Registra un libro illustrato col telefono, voci comprese.
+
+picturebook; book-open; 1; k; pg; stories; +thanks +xmas
+A picture book about their obsession | Diggers, dinosaurs or cheese. Ask the parents.
+Ein Bilderbuch über ihr Lieblingsthema | Bagger, Dinos oder Käse. Frag die Eltern.
+Un libro illustrato sulla loro passione | Ruspe, dinosauri o formaggio. Chiedi ai genitori.
+
+ukulele; guitar; 3; kt; p; music kidsmusic; +birthday
+Beginner's ukulele | Three chords are enough for most songs.
+Ukulele für Einsteiger | Drei Akkorde reichen für die meisten Lieder.
+Ukulele per principianti | Tre accordi bastano per quasi tutte le canzoni.
+
+shaker; metronome; 1; bk; f; kidsmusic;
+Box of small percussion | A lovely present, best given to other people's children.
+Kiste mit kleinen Rhythmusinstrumenten | Schön, am besten für die Kinder anderer Leute.
+Scatola di piccole percussioni | Un regalo stupendo per i figli degli altri.
+
+kite; wind; 2; ktas; pf; kidsout; +birthday
+A simple kite | Adults always want a turn.
+Ein einfacher Drachen | Die Erwachsenen wollen immer auch mal.
+Un aquilone semplice | Anche gli adulti vogliono sempre provarci.
+
+jumprope; sneaker-move; 1; k; p; kidsout;
+Playground set: rope, chalk, ball | Three things and a whole summer.
+Hofset: Seil, Kreide, Ball | Drei Dinge und ein ganzer Sommer.
+Set da cortile: corda, gessetti, palla | Tre cose e un'estate intera.
+
+ledstrip; lightning; 1; t; lg; gaming music tech;
+LED strip for the room | Every teenager's room, but in their colour.
+LED Streifen fürs Zimmer | Jedes Jugendzimmer, aber in ihrer Farbe.
+Striscia LED per la camera | La camera di ogni adolescente, ma nel loro colore.
+
+teenvoucher; shopping-bag; 2; t; cdxg; style; +birthday +xmas
+Their pick, no questions asked | A voucher, plus a promise not to comment on it.
+Freie Wahl ohne Kommentar | Ein Gutschein und das Versprechen, nichts dazu zu sagen.
+Scelta libera, senza domande | Un buono e la promessa di non commentare.
+
+teenday; pizza; 2; t; fcdxg; food; +birthday
+Pizza night for four friends | You pay, then disappear for three hours.
+Pizzaabend für vier Freunde | Du zahlst und verschwindest dann drei Stunden.
+Serata pizza per quattro amici | Paghi e poi sparisci per tre ore.
+
+fishlures; hand-grabbing; 1; tas; p; fish icefish;
+Box of assorted lures | Ask which fish first, then let the shop choose.
+Kleine Köderbox | Erst fragen, welcher Fisch, dann den Laden aussuchen lassen.
+Scatola di esche assortite | Prima chiedi quale pesce, poi lascia scegliere al negozio.
+
+fishlog; note-pencil; 1; tas; fp; fish icefish;
+Fishing log book | Date, place, weight. The fish may still grow a little.
+Fangbuch | Datum, Ort, Gewicht. Der Fisch darf später noch wachsen.
+Diario di pesca | Data, luogo, peso. Il pesce può ancora crescere un po'.
+
+stickerpack; soccer-ball; 1; kt; fpc; football;
+Football sticker album | Comes with playground trading skills.
+Fußball Stickeralbum | Tauschgeschäfte auf dem Schulhof inklusive.
+Album di figurine di calcio | Con lezione di trattativa in cortile inclusa.
+
+halftime; popcorn; 1; ktas; fcd; football handball darts film;
+Match night snack box | Everything within reach, so nobody misses a goal.
+Snackbox für den Spielabend | Alles in Reichweite, damit niemand ein Tor verpasst.
+Scatola di snack per la partita | Tutto a portata di mano, così nessuno perde un gol.
+
+golftees; golf; 1; as; pc; golf;
+Wooden tees and a ball marker | Cheap, vanishing and always needed.
+Holztees und ein Ballmarker | Günstig, ständig verschwunden, immer gebraucht.
+Tee in legno e marcapallina | Costano poco, spariscono e servono sempre.
+
+yogablock; cube; 1; tas; p; yoga gym;
+Cork yoga block | Brings the floor a little closer.
+Yogablock aus Kork | Holt den Boden ein Stück näher.
+Mattoncino yoga in sughero | Avvicina un po' il pavimento.
+
+puzzletrays; tray; 1; as; p; jigsaw models craft;
+Stacking sorting trays | Edge pieces in one, sky in all the others.
+Stapelbare Sortierschalen | Randteile in eine, Himmel in alle anderen.
+Vassoi impilabili per smistare | I bordi in uno, il cielo in tutti gli altri.
+
+stitchmarkers; scissors; 1; as; p; craft;
+Embroidery scissors and stitch markers | Pretty, sharp and forbidden for paper.
+Stickschere und Maschenmarkierer | Hübsch, scharf und für Papier verboten.
+Forbicine da ricamo e segnapunti | Belle, affilate e vietate per la carta.
+
+brushpens; paint-brush; 1; ktas; pl; art drawing;
+Set of brush pens | Ten colours, no water glass to knock over.
+Pinselstifte im Set | Zehn Farben, kein Wasserglas zum Umwerfen.
+Set di pennarelli a pennello | Dieci colori e nessun bicchiere d'acqua da rovesciare.
+
+plantmister; spray-bottle; 1; tas; pl; plants;
+Glass plant mister | Looks good on the shelf between the ferns.
+Pflanzensprüher aus Glas | Sieht auch zwischen den Farnen gut aus.
+Spruzzino in vetro per piante | Sta bene sulla mensola, tra le felci.
+
+cookiecutters; cookie; 1; ktas; fp; bake;
+Oddly specific cookie cutter | A dachshund, a tractor, whatever they love.
+Sehr spezieller Ausstecher | Ein Dackel, ein Traktor, was immer sie lieben.
+Formina per biscotti molto specifica | Un bassotto, un trattore, quello che amano.
+
+marinade; jar; 1; as; pcdx; bbq cook;
+Jar of your secret barbecue rub | Six spices, a label and no recipe.
+Ein Glas mit deiner geheimen Grillmischung | Sechs Gewürze, ein Etikett, kein Rezept.
+Un vasetto del tuo mix segreto per grigliate | Sei spezie, un'etichetta e nessuna ricetta.
+
+craftbeer; beer-bottle; 1; as; cl; drinks bbq football;
+Three bottles from a small brewery | One safe, one strange, one with a good label.
+Drei Flaschen aus einer kleinen Brauerei | Eine sichere, eine seltsame, eine mit schönem Etikett.
+Tre bottiglie di un piccolo birrificio | Una sicura, una strana, una con una bella etichetta.
+
+bottleopener; key; 1; as; pf; drinks diy bbq;
+Solid wall bottle opener | Screwed on once, used at every party.
+Stabiler Flaschenöffner für die Wand | Einmal festgeschraubt, bei jeder Feier benutzt.
+Apribottiglie da parete | Si avvita una volta, si usa a ogni festa.
+
+cablekit; plugs-connected; 1; tas; pg; tech gaming photo travel;
+Tidy pouch with the right cables | Label them. They will think you are a genius.
+Täschchen mit den richtigen Kabeln | Beschrifte sie. Man wird dich für ein Genie halten.
+Astuccio con i cavi giusti | Mettici le etichette. Penseranno che sei un genio.
+
+retrogame; game-controller; 1; kta; f; tech gaming;
+Tiny handheld with old games | Five minutes of nostalgia, or a whole evening.
+Winzige Konsole mit alten Spielen | Fünf Minuten Nostalgie oder ein ganzer Abend.
+Mini console con vecchi giochi | Cinque minuti di nostalgia, o tutta la sera.
+
+modelpaint; paint-bucket; 1; ktas; p; models art;
+Fine brushes and model paint | The tiny ones always wear out first.
+Feine Pinsel und Modellfarbe | Die winzigen sind immer zuerst hin.
+Pennelli sottili e colori per modellismo | Quelli minuscoli si consumano sempre per primi.
+
+icescraper; snowflake; 1; ta; f; cars;
+Ice scraper that means business | Best given in October.
+Ein Eiskratzer, der es ernst meint | Am besten im Oktober verschenken.
+Un raschiaghiaccio serio | Da regalare a ottobre.
+
+setlist; music-notes; 1; tas; sdx; concerts music;
+Handwritten setlist of their life | The ten songs you would play at their concert.
+Handgeschriebene Setlist ihres Lebens | Die zehn Lieder für ihr eigenes Konzert.
+La scaletta della loro vita, scritta a mano | Le dieci canzoni per il loro concerto.
+
+kitchendisco; disco-ball; 1; ktas; fl; dance kidsmusic music;
+Small disco light | The kitchen has been waiting for this.
+Kleine Discokugel mit Licht | Darauf hat die Küche gewartet.
+Piccola luce da discoteca | La cucina aspettava solo questa.
+
+papercraft; airplane; 1; k; pc; building drawing;
+Paper aeroplane book | Forty models and one landing in the soup.
+Buch mit Papierfliegern | Vierzig Modelle und eine Landung in der Suppe.
+Libro di aeroplani di carta | Quaranta modelli e un atterraggio nella minestra.
+
+cardboardbox; package; 1; k; fcdx; building pretend;
+A huge box and good tape | Ask any furniture shop. It will be a rocket by noon.
+Ein riesiger Karton und gutes Klebeband | Frag im Möbelhaus. Bis Mittag ist es eine Rakete.
+Uno scatolone e un buon nastro adesivo | Chiedilo in un negozio di mobili. A mezzogiorno sarà un razzo.
+
+crystals; diamond; 1; k; l; science;
+Crystal growing kit | Teaches chemistry and waiting.
+Kristalle zum Züchten | Lehrt Chemie und Geduld.
+Kit per far crescere i cristalli | Insegna chimica e pazienza.
+
+animalfigures; paw-print; 1; k; p; animals pretend;
+Set of realistic animal figures | They all need a name, a family and a home by tonight.
+Realistische Tierfiguren im Set | Bis heute Abend brauchen alle Namen, Familie und Zuhause.
+Set di animali realistici | Entro stasera avranno tutti un nome, una famiglia e una casa.
+
+harmonica; music-note; 1; k; f; kidsmusic;
+A real harmonica | Fits in a pocket. Sadly, also in the car.
+Eine echte Mundharmonika | Passt in die Hosentasche. Leider auch ins Auto.
+Una vera armonica | Sta in tasca. Purtroppo anche in macchina.
+
+sportstape; bandaids; 1; ta; p; handball gym run;
+Sports tape and a cold pack | For the shot that went wrong.
+Sporttape und ein Kühlpack | Für den Wurf, der danebenging.
+Nastro sportivo e ghiaccio istantaneo | Per il tiro finito male.
