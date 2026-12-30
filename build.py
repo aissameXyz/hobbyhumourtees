@@ -3,7 +3,9 @@
 
 Sources: src/site.json (designs, niches, gift collections, base url),
 src/i18n.json (translations), src/guides.json (articles), src/site.css,
-src/images/<design>/ (1.jpg main photo, more jpgs, artwork.png).
+src/images/<design>/ (1.jpg main photo, more jpgs, artwork.png),
+src/cutouts/<design>.webp (the studio photo with its background removed),
+src/fonts/ (self-hosted fonts and their licences).
 
 English lives at the root, German under /de/, Italian under /it/.
 Run:  pip install pillow && python3 build.py
@@ -22,6 +24,7 @@ LASTMOD_FILE = os.path.join(SRC, "lastmod.json")
 BASE = cfg["base_url"].rstrip("/")
 BRAND = cfg["brand"]
 PIN = cfg["pinterest"]
+CSS_V = hashlib.sha1(open(os.path.join(SRC, "site.css"), "rb").read()).hexdigest()[:8]
 TODAY = datetime.date.today().isoformat()
 YEAR = datetime.date.today().year
 e = html.escape
@@ -77,8 +80,8 @@ T = {
    note="Sold and shipped by Amazon. Sizes, colours and prices are on the product page.",
    abroad="This design is sold on {m}. Amazon ships many items abroad: check delivery to your country at checkout.",
    nav_gifts="Gift finder", nav_designs="Designs", nav_guides="Blog", nav_about="About",
-   hero_h1="Wear the hobby. <em>Get the laugh.</em>",
-   hero_p="Original funny shirts and jumpers for darts nights, airsoft weekends, the allotment, the sauna, the ice shack, the last school bell and the first day of retirement.",
+   sorry="Sorry, can’t.", another="Another excuse", see="See this shirt", pick="Pick an excuse", who_h="For a person", when_h="For an occasion", hobbies_h="What’s keeping you busy?",
+   hero_p="Funny shirts and jumpers for people whose hobby comes first. Pick your excuse and wear it.",
    cta_gift="Find a gift", cta_all="See all designs", sticker="10 designs<br>4 countries",
    finder_k="Gift finder", finder_h="Who's it for?", finder_p="Pick the person. We'll show the jokes they'll actually wear.",
    occasion_h="Or pick the occasion", design1="design", designs="designs",
@@ -93,15 +96,15 @@ T = {
    desc_home="Funny shirts and jumpers for darts, airsoft, allotment, ice fishing, sauna, retirement and graduation. Find a gift by person or occasion.",
    bar="This page is also available in English.", bar_go="Switch to English",
    hub_guides="{n} guides and gift ideas", hub_gifts="Gift ideas", hub_faq="{n}: questions and answers", hub_other="More hobbies", hub_all="All {n} designs, guides and gift ideas", hub_more="More about {n}", gift_guides="Gift guides", gift_hobbies="Browse these hobbies",
-   notfound="Page not found", notfound_p="That page has wandered off to the allotment.", back="Back to all designs"),
+   notfound="Sorry, can’t find it.", notfound_p="That page has wandered off to the allotment.", back="Back to all designs"),
  "de": dict(view="Auf {m} ansehen", soon="Bald auf {m}", more="Mehr {n} Motive", also="Das könnte dir auch gefallen",
    available="Erhältlich als {p} auf {m}.", buy_opt="{p} auf {m}", available_multi="Erhältlich auf {m}. Wähle Shop und Modell:", home="Startseite", artwork="Das Motiv", forr="Passt zu", read="Zum Ratgeber",
    soon_long="Dieses Motiv wird gerade auf {m} veröffentlicht. Der Link erscheint hier, sobald es live ist.",
    note="Verkauf und Versand durch Amazon. Größen, Farben und Preise stehen auf der Produktseite.",
    abroad="Dieses Motiv gibt es auf {m}. Amazon liefert viele Artikel ins Ausland: Prüfe die Lieferung an der Kasse.",
    nav_gifts="Geschenkfinder", nav_designs="Motive", nav_guides="Blog", nav_about="Über uns",
-   hero_h1="Trag dein Hobby. <em>Ernte die Lacher.</em>",
-   hero_p="Originelle, lustige Shirts und Pullover für Dartsabende, Airsoft Wochenenden, den Schrebergarten, die Sauna, das Eisangeln, die letzte Schulglocke und den ersten Tag der Rente.",
+   sorry="Sorry, keine Zeit.", another="Andere Ausrede", see="Zum Shirt", pick="Ausrede aussuchen", who_h="Für eine Person", when_h="Für einen Anlass", hobbies_h="Was hält dich auf Trab?",
+   hero_p="Lustige Shirts und Pullover für alle, bei denen das Hobby zuerst kommt. Such dir deine Ausrede aus und zieh sie an.",
    cta_gift="Geschenk finden", cta_all="Alle Motive", sticker="10 Motive<br>4 Länder",
    finder_k="Geschenkfinder", finder_h="Für wen ist es?", finder_p="Wähle die Person. Wir zeigen die Sprüche, die sie wirklich tragen würde.",
    occasion_h="Oder wähle den Anlass", design1="Motiv", designs="Motive",
@@ -123,8 +126,8 @@ T = {
    note="Venduto e spedito da Amazon. Taglie, colori e prezzi sono sulla pagina del prodotto.",
    abroad="Questa grafica è in vendita su {m}. Amazon spedisce molti articoli all'estero: controlla la consegna al checkout.",
    nav_gifts="Trova regali", nav_designs="Grafiche", nav_guides="Blog", nav_about="Chi siamo",
-   hero_h1="Indossa il tuo hobby. <em>Strappa una risata.</em>",
-   hero_p="Magliette e felpe originali e divertenti per le serate di freccette, il softair del weekend, l'orto, la sauna, la pesca sul ghiaccio, l'ultima campanella e il primo giorno di pensione.",
+   sorry="Scusa, non posso.", another="Un’altra scusa", see="Vedi questa maglia", pick="Scegli una scusa", who_h="Per una persona", when_h="Per un’occasione", hobbies_h="Che cosa ti tiene occupato?",
+   hero_p="Magliette e felpe divertenti per chi mette l’hobby al primo posto. Scegli la tua scusa e indossala.",
    cta_gift="Trova un regalo", cta_all="Tutte le grafiche", sticker="10 grafiche<br>4 paesi",
    finder_k="Trova regali", finder_h="Per chi è?", finder_p="Scegli la persona. Ti mostriamo le battute che indosserebbe davvero.",
    occasion_h="Oppure scegli l'occasione", design1="grafica", designs="grafiche",
@@ -238,6 +241,8 @@ def localize(lang):
                 url, market = links[s], "Amazon." + s
                 break
         x["_url"], x["_market"] = url, market
+        x["_cut"], x["_world"] = d["_cut"], d.get("world", "#FFD23F")
+        x["_excuse"] = d.get("excuse", {}).get(lang) or x.get("quip") or x["name"]
         ds.append(x)
     ns = []
     for n in cfg["niches"]:
@@ -274,6 +279,13 @@ def build_images():
                 W, H = im.size
                 face = im.crop((int(W * .25), int(H * .01), int(W * .75), int(H * .01 + W * .5)))
                 face.resize((240, 240), Image.LANCZOS).save(os.path.join(dst, "face.webp"), quality=80, method=6)
+        cut = os.path.join(SRC, "cutouts", d["img"] + ".webp")
+        d["_cut"] = None
+        if os.path.exists(cut):
+            im = Image.open(cut).convert("RGBA")
+            for name, cw in (("cutout", 900), ("cutout-sm", 420)):
+                im.resize((cw, int(im.height * cw / im.width)), Image.LANCZOS).save(os.path.join(dst, name + ".webp"), quality=82, method=6)
+            d["_cut"] = (900, int(im.height * 900 / im.width))
         art = Image.open(os.path.join(src, "artwork.png")).convert("RGBA")
         art.thumbnail((640, 640), Image.LANCZOS)
         art.save(os.path.join(dst, "artwork.webp"), quality=85, method=6)
@@ -295,9 +307,9 @@ PAGES = {}   # key -> {lang: (path, html_without_alternates)}
 def url_of(path):
     return BASE + "/" + (path[:-10] if path.endswith("index.html") else path)
 
-def page(key, lang, path, title, desc, body, og_img=None, og_type="website", extra_head="", jsonld=None, html_lang=None):
+def page(key, lang, path, title, desc, body, og_img=None, og_type="website", extra_head="", jsonld=None, html_lang=None, world="#FFD23F"):
     depth = path.count("/")
-    r = "../" * depth
+    r = "/" if path == "404.html" else "../" * depth  # the 404 page is served at any depth
     lp = r + PREFIX[lang]
     t = T[lang]
     url = url_of(path)
@@ -322,28 +334,29 @@ def page(key, lang, path, title, desc, body, og_img=None, og_type="website", ext
 <meta property="og:locale" content="{LOCALE[lang]}">
 <meta name="twitter:card" content="summary_large_image">
 {('<meta name="p:domain_verify" content="' + e(verify) + '">') if verify else ''}
-<meta name="theme-color" content="#42033f">
+<meta name="theme-color" content="{world}">
 <link rel="icon" type="image/png" sizes="32x32" href="{r}img/brand/logo-32.png">
 <link rel="apple-touch-icon" href="{r}img/brand/logo-180.png">
-<link rel="stylesheet" href="{r}assets/site.css">
+<link rel="preload" as="font" type="font/woff2" href="{r}assets/fonts/display.woff2" crossorigin>
+<link rel="stylesheet" href="{r}assets/site.css?v={CSS_V}">
 {extra_head}
 {''.join('<script type="application/ld+json">' + json.dumps(j, ensure_ascii=False) + '</script>' for j in lds)}
 </head>
-<body>
+<body style="--world:{world}">
 <div class="langbar" id="langbar"><div class="wrap"><span id="langmsg"></span><a id="langgo" href="#"></a><button type="button" id="langx" aria-label="Close">&times;</button></div></div>
 <header class="top"><div class="wrap">
-<a class="logo" href="{lp}"><img src="{r}img/brand/logo-192.png" alt="" width="36" height="36">{e(BRAND)}</a>
+<a class="logo" href="{lp}"><img src="{r}img/brand/logo-192.png" alt="" width="44" height="44"><span>{e(BRAND)}</span></a>
 <nav class="main" aria-label="Main"><a href="{lp}#gifts">{t['nav_gifts']}</a><a href="{lp}#designs">{t['nav_designs']}</a><a href="{lp}blog/">{t['nav_guides']}</a><a href="{lp}about/">{t['nav_about']}</a>@@SWITCH@@</nav>
 </div></header>
 """
     ds, ns, gs = localize(lang)
-    nl = " &middot; ".join(f'<a href="{lp}niches/{n["slug"]}/">{e(n["name"])}</a>' for n in ns)
-    gl = " &middot; ".join(f'<a href="{lp}gifts/{g["slug"]}/">{e(g["title"])}</a>' for g in gs)
+    nl = "".join(f'<li><a href="{lp}niches/{n["slug"]}/">{e(n["name"])}</a></li>' for n in ns)
+    gl = "".join(f'<li><a href="{lp}gifts/{g["slug"]}/">{e(g["title"])}</a></li>' for g in gs)
     legal_t = LEGAL[lang]["t"]
     foot = f"""<footer><div class="wrap">
-<div class="fn">{nl}<br>{gl}</div>
-<div>&copy; {YEAR} {e(BRAND)}.</div>
-<div><a href="{lp}about/">{ABOUT[lang][0]}</a> &middot; <a href="{lp}legal/">{e(legal_t)}</a> &middot; <a href="{PIN}" rel="me noopener">Pinterest</a></div>
+<div class="fcols"><div><h2>{e(t['hob_h'])}</h2><ul>{nl}</ul></div><div class="wide"><h2>{e(t['finder_k'])}</h2><ul>{gl}</ul></div>
+<div><h2>{e(BRAND)}</h2><ul><li><a href="{lp}about/">{ABOUT[lang][0]}</a></li><li><a href="{lp}blog/">Blog</a></li><li><a href="{PIN}" rel="me noopener">Pinterest</a></li><li><a href="{lp}legal/">{e(legal_t)}</a></li></ul></div></div>
+<p>&copy; {YEAR} {e(BRAND)}</p>
 </div></footer>
 @@LANGJS@@
 </body></html>
@@ -390,21 +403,40 @@ def finalize():
     return urls
 
 # ---------------------------------------------------------------- components
-def marker(d, lang):
-    if d["_url"]:
-        return f'<span class="mk">{e(d["_market"])}</span>'
-    return f'<span class="mk soon">{e(T[lang]["soon"].format(m=d["_market"]))}</span>'
+def person(d, alt="", size="cutout", eager=False):
+    """The model cut out of the studio photo; the plain artwork until a design has a cut-out."""
+    load = ' fetchpriority="high"' if eager else ' loading="lazy"'
+    if d["_cut"]:
+        return f'<img class="person" src="{{R}}img/{d["slug"]}/{size}.webp" alt="{e(alt)}" width="{d["_cut"][0]}" height="{d["_cut"][1]}"{load}>'
+    return f'<img class="person flat" src="{{R}}img/{d["slug"]}/artwork.webp" alt="{e(alt)}" width="{d["_art"][0]}" height="{d["_art"][1]}"{load}>'
 
 def card(d, lang, lazy=True):
+    """Patchwork tile: a photo (or the cut-out model) next to the print on its own colour."""
+    alt = d.get("alt") or d["name"]
     ld = ' loading="lazy"' if lazy else ''
-    return f"""<a class="card" href="{{L}}designs/{d['slug']}/">
-<div class="ph">{marker(d, lang)}<img src="{{R}}img/{d['slug']}/1-sm.webp" alt="{e(d.get('alt') or d['name'])}" width="480" height="720"{ld}><img class="art" src="{{R}}img/{d['slug']}/artwork.webp" alt="" width="{d['_art'][0]}" height="{d['_art'][1]}" loading="lazy"></div>
-<div class="quip">{e(d.get('quip') or d['name'])}</div><div class="nm">{e(d['name'])} &middot; {e(d['product'])}</div></a>"""
+    if d.get("scene"):
+        pic = f'<img src="{{R}}img/{d["slug"]}/{d["scene"]}.webp" alt="{e(alt)}" width="800" height="1200"{ld}>'
+    else:
+        pic = person(d, alt)
+    where = d["_market"] if d["_url"] else T[lang]["soon"].format(m=d["_market"])
+    return f"""<a class="tile{'' if d.get('scene') else ' cut'}" style="--c:{d['_world']}" href="{{L}}designs/{d['slug']}/">
+<span class="pic">{pic}</span>
+<span class="say"><img class="art" src="{{R}}img/{d['slug']}/artwork.webp" alt="" width="{d['_art'][0]}" height="{d['_art'][1]}" loading="lazy">
+<b>{e(d.get('quip') or d['name'])}</b><span class="nm" lang="{d['lang']}">{e(d['name'])}</span><span class="mk">{e(d['product'])}, {e(where)}</span></span></a>"""
 
 def inline_design(d, lang):
     t = T[lang]
     go = t["view"].format(m=d["_market"]) if d["_url"] else t["soon"].format(m=d["_market"])
-    return f"""<a class="inline-design" href="{{L}}designs/{d['slug']}/"><img src="{{R}}img/{d['slug']}/1-sm.webp" alt="{e(d.get('alt') or d['name'])}" width="120" height="180" loading="lazy"><span><b>{e(d['name'])}</b>{e(d['summary'])}<br><span class="go">&rarr; {e(go)}</span></span></a>"""
+    return f"""<a class="inline-design" style="--c:{d['_world']}" href="{{L}}designs/{d['slug']}/"><span class="th">{person(d, d.get('alt') or d['name'], 'cutout-sm')}</span><span><b>{e(d['name'])}</b>{e(d['summary'])}<br><span class="go">{e(go)}</span></span></a>"""
+
+def phead(h1, p="", crumb="", d=None, extra="", cls=""):
+    """Coloured page header with the model standing on its lower edge."""
+    fig = f'<div class="fig">{person(d, "", eager=True)}</div>' if d else ""
+    return f"""<div class="phead{' has' if d else ''}{cls}"><div class="wrap"><div class="tx">{f'<div class="crumbs">{crumb}</div>' if crumb else ''}<h1>{e(h1)}</h1>{f'<p>{e(p)}</p>' if p else ''}{extra}</div>{fig}</div></div>"""
+
+def crew(by, imgs):
+    return '<div class="crew" aria-hidden="true">' + "".join(person(by[i], "", "cutout-sm") for i in imgs if i in by) + "</div>"
+CREW = ["darts-180", "allotment", "airsoft-papa", "cupid-missed", "rentner-2027", "sauna-aufguss", "ice-fishing", "abi-2027"]
 
 def crumbs(items):
     return {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": n, "item": u} for i, (n, u) in enumerate(items)]}
@@ -429,6 +461,23 @@ def hobby_entity(slug, name):
     if HUBS.get(slug, {}).get("wiki"): x["sameAs"] = HUBS[slug]["wiki"]
     return x
 
+HERO_JS = """(function(){
+document.querySelectorAll('[data-date]').forEach(function(el){var d=Math.ceil((new Date(el.dataset.date)-new Date())/864e5);if(d>0&&d<200)el.textContent=@@DAYS@@.replace('{d}',d)});
+var ps=[].slice.call(document.querySelectorAll('#picks a')),i=0,ex=document.getElementById('excuse'),see=document.getElementById('see'),btn=document.getElementById('another'),fig=document.getElementById('fig'),strip=document.getElementById('picks'),n=0,say=document.getElementById('say');
+// largest headline that still fits next to the model
+function fit(){say.style.fontSize='';if(innerWidth<=860)return;var box=say.closest('.wrap'),tx=say.parentNode,z=Math.min(innerWidth*.088,150);
+ for(;z>40;z-=3){say.style.fontSize=z+'px';if(tx.scrollHeight<=box.clientHeight&&say.scrollWidth<=say.clientWidth)break}}
+fit();if(document.fonts)document.fonts.ready.then(fit);addEventListener('resize',fit);
+function go(k){var a=ps[k],me=++n,im=new Image();i=k;im.src=a.dataset.src;
+ function put(){if(me!==n)return;var img=fig.querySelector('img');img.src=a.dataset.src;img.alt=a.dataset.alt;ex.textContent=a.dataset.x;say.className=a.dataset.x.length>20?'long':'';fit();see.href=a.href;document.body.style.setProperty('--world',a.dataset.c);
+  ps.forEach(function(p,j){if(j===k)p.setAttribute('aria-current','true');else p.removeAttribute('aria-current')});
+  fig.classList.remove('in');void fig.offsetWidth;fig.classList.add('in');
+  if(strip.scrollWidth>strip.clientWidth)strip.scrollTo({left:a.offsetLeft-strip.clientWidth/2+a.offsetWidth/2,behavior:'smooth'})}
+ (im.decode?im.decode():Promise.resolve()).then(put,put)}
+ps.forEach(function(a,k){a.addEventListener('click',function(ev){if(ev.metaKey||ev.ctrlKey||ev.shiftKey||k===i)return;ev.preventDefault();go(k)})});
+btn.hidden=false;btn.addEventListener('click',function(){go((i+1)%ps.length)});
+})();"""
+
 # ---------------------------------------------------------------- pages per language
 def build_lang(lang):
     t = T[lang]; P = PREFIX[lang]; HOME = f"{BASE}/{P}"
@@ -438,65 +487,55 @@ def build_lang(lang):
     niche_ds = lambda s: [d for d in ds if d["niche"] == s]
     lp_guides = [g for g in guides]
     def gcard(g):
-        return f'<a class="gcard" href="{{R}}{PREFIX[lbase(g["lang"])]}blog/{g["slug"]}/" lang="{g["lang"]}"><img src="{{R}}img/{dimg[g["cover"]]["slug"]}/1-sm.webp" alt="" width="110" height="140" loading="lazy"><span><span class="eyebrow">{e(t["cat_" + g.get("cat", "gifts")])}<span class="gl">{lbase(g["lang"]).upper()}</span></span><h3>{e(g["title"])}</h3></span></a>'
+        c = dimg[g["cover"]]; gl_ = lbase(g["lang"])
+        other = f' <span class="gl">{gl_.upper()}</span>' if gl_ != lang else ""
+        return f'<a class="gcard" style="--c:{c["_world"]}" href="{{R}}{PREFIX[gl_]}blog/{g["slug"]}/" lang="{g["lang"]}"><span class="th">{person(c, "", "cutout-sm")}</span><span><h3>{e(g["title"])}</h3><small>{e(t["cat_" + g.get("cat", "gifts")])}{other}</small></span></a>'
 
     # ---------- home
-    words = ["DARTS", "AIRSOFT", "ALLOTMENT", "SAUNA", "ICE FISHING", "ABI 2027", "RENTE 2027", "MOCK TRIAL", "CUPID MISSED"]
-    mq = "".join(f"<span>{w}</span><span>&#10022;</span>" for w in words) * 2
-    stack = "".join(f'<a href="{{L}}designs/{dimg[s]["slug"]}/"><img src="{{R}}img/{dimg[s]["slug"]}/1-sm.webp" alt="{e(dimg[s]["alt"])}" width="480" height="720"{" fetchpriority=\"high\"" if i == 1 else ""}></a>' for i, s in enumerate(["rentner-2027", "darts-180", "cupid-missed"]))
-    def chips(group):
+    order = ["darts-180", "sauna-aufguss", "airsoft-weekend", "cupid-missed", "rentner-2027", "allotment", "abi-2027", "ice-fishing", "mock-trial-objection", "airsoft-papa"]
+    show = sorted(live_first(ds), key=lambda d: order.index(d["img"]) if d["img"] in order else len(order))
+    acts = [d for d in show if d["_cut"]]
+    first = acts[0]
+    picks = "".join(f'<a href="{{L}}designs/{d["slug"]}/" style="--c:{d["_world"]}" data-c="{d["_world"]}" data-x="{e(d["_excuse"])}" data-src="{{R}}img/{d["slug"]}/cutout.webp" data-alt="{e(d.get("alt") or d["name"])}"{" aria-current=true" if d is first else ""}><img src="{{R}}img/{d["slug"]}/artwork.webp" alt="{e(d["_excuse"])}" width="{d["_art"][0]}" height="{d["_art"][1]}"></a>' for d in acts)
+    def rows(group):
         out = []
         for g in gs:
             if g["group"] != group: continue
-            f = dimg[g["face"]]["slug"]; c = len(in_gift(g))
-            out.append(f'<a class="chip" href="{{L}}gifts/{g["slug"]}/"><img src="{{R}}img/{f}/face.webp" alt="" width="116" height="116" loading="lazy"><span>{e(g["label"])}<small>{c} {t["design1"] if c == 1 else t["designs"]}</small></span></a>')
+            gd = live_first(in_gift(g))
+            arts = "".join(f'<img src="{{R}}img/{d["slug"]}/artwork.webp" alt="" width="{d["_art"][0]}" height="{d["_art"][1]}" loading="lazy">' for d in gd[:4])
+            date = g.get("dates", {}).get(lang) or g.get("date")
+            when = f'<small data-date="{date}"></small>' if date else ""
+            out.append(f'<li><a href="{{L}}gifts/{g["slug"]}/"><span class="w">{e(g["label"])}{when}</span><span class="arts">{arts}</span></a></li>')
         return "".join(out)
-    seasons = [("valentines", "cupid-missed", t["s_val"], "2027-02-14"), ("graduation", "abi-2027", t["s_grad"], None),
-               ("retirement", "rentner-2027", t["s_ret"], None), ("winter", "ice-fishing", t["s_win"], None)]
-    sea = "".join(f"""<a class="season" href="{{L}}gifts/{g}/"><img src="{{R}}img/{dimg[img]['slug']}/1-sm.webp" alt="" width="480" height="720" loading="lazy"><div><span class="pill"{f' data-date="{dt}"' if dt else ''}>{e(s[0])}</span><h3>{e(s[1])}</h3><p>{e(s[2])}</p></div></a>""" for g, img, s, dt in seasons)
-    hob = "".join(f'<a class="hobby" href="{{L}}niches/{n["slug"]}/"><img src="{{R}}img/{niche_ds(n["slug"])[0]["slug"]}/1-sm.webp" alt="" width="480" height="720" loading="lazy"><span>{e(n["name"])}</span></a>' for n in ns)
+    hob = "".join(f'<a href="{{L}}niches/{n["slug"]}/" style="--c:{niche_ds(n["slug"])[0]["_world"]}">{e(n["name"])}</a> ' for n in ns)
     gds = "".join(gcard(g) for g in sorted(lp_guides, key=lambda g: lbase(g["lang"]) != lang)[:6])
-    days = json.dumps(t["indays"])
-    body = f"""<section class="hero"><div class="wrap">
-<div><span class="eyebrow">{e(BRAND)}</span>
-<h1>{t['hero_h1']}</h1>
+    body = f"""<section class="hero" id="hero"><div class="wrap">
+<div class="tx"><h1 id="say"{' class="long"' if len(first["_excuse"]) > 20 else ""}>{e(t['sorry'])} <span id="excuse" aria-live="polite">{e(first['_excuse'])}</span></h1>
 <p>{e(t['hero_p'])}</p>
-<a class="btn" href="#gifts">{e(t['cta_gift'])}</a> <a class="btn ghost" href="#designs">{e(t['cta_all'])}</a></div>
-<div class="stack">{stack}<span class="sticker">{t['sticker']}</span></div>
-</div></section>
-<div class="marquee" aria-hidden="true"><div>{mq}</div></div>
+<div class="act"><a class="btn" id="see" href="{{L}}designs/{first['slug']}/">{e(t['see'])}</a><button class="btn line" id="another" type="button" hidden>{e(t['another'])}</button></div></div>
+<div class="fig" id="fig">{person(first, first.get('alt') or first['name'], eager=True)}</div>
+</div>
+<nav class="picks" id="picks" aria-label="{e(t['pick'])}">{picks}</nav></section>
 <section class="band" id="gifts"><div class="wrap">
-<div class="head"><div><span class="eyebrow">{e(t['finder_k'])}</span><h2>{e(t['finder_h'])}</h2></div><p>{e(t['finder_p'])}</p></div>
-<div class="finder">{chips("who")}</div>
-<div class="head" style="margin-top:44px"><div><h2 style="font-size:1.6rem">{e(t['occasion_h'])}</h2></div></div>
-<div class="finder">{chips("when")}</div>
+<div class="head"><h2>{e(t['finder_h'])}</h2><p>{e(t['finder_p'])}</p></div>
+<div class="who"><div><h3>{e(t['who_h'])}</h3><ul>{rows("who")}</ul></div><div><h3>{e(t['when_h'])}</h3><ul>{rows("when")}</ul></div></div>
 </div></section>
-<section class="band alt"><div class="wrap">
-<div class="head"><div><span class="eyebrow">{e(t['season_k'])}</span><h2>{e(t['season_h'])}</h2></div><p>{e(t['season_p'])}</p></div>
-<div class="seasons">{sea}</div>
-</div></section>
-<section class="band" id="designs"><div class="wrap">
-<div class="head"><div><span class="eyebrow">{e(t['coll_k'])}</span><h2>{e(t['coll_h'])}</h2></div><p>{e(t['coll_p'])}</p></div>
-<div class="grid">{''.join(card(d, lang) for d in live_first(ds))}</div>
-</div></section>
-<section class="band alt"><div class="wrap">
-<div class="head"><div><span class="eyebrow">{e(t['hob_k'])}</span><h2>{e(t['hob_h'])}</h2></div></div>
-<div class="hobbies">{hob}</div>
-</div></section>
-<section class="band" id="guides"><div class="wrap">
-<div class="head"><div><span class="eyebrow">{e(t['guides_k'])}</span><h2>{e(t['guides_h'])}</h2></div><p>{e(t['guides_p'])}</p></div>
+<section id="designs" aria-label="{e(t['coll_h'])}"><div class="quilt">{''.join(card(d, lang) for d in show)}</div></section>
+<section class="band hob"><div class="wrap"><h2>{e(t['hobbies_h'])}</h2><div class="words">{hob}</div></div></section>
+<section class="band ruled" id="guides"><div class="wrap">
+<div class="head"><h2>{e(t['guides_h'])}</h2><p>{e(t['guides_p'])}</p></div>
 <div class="guides">{gds}</div>
-<p style="margin-top:24px"><a class="btn dark" href="{{L}}blog/">{e(t['all_posts'])} &rarr;</a></p>
+<p class="all"><a class="btn" href="{{L}}blog/">{e(t['all_posts'])}</a></p>
 </div></section>
-<section class="pinband"><h2>{e(t['pin_h'])}</h2><p>{e(t['pin_p'])}</p><a class="btn" href="{PIN}" rel="me noopener">{e(t['pin_b'])}</a></section>
-<script>document.querySelectorAll('[data-date]').forEach(function(el){{var d=Math.ceil((new Date(el.dataset.date)-new Date())/864e5);if(d>0&&d<120)el.textContent={days}.replace('{{d}}',d);}});</script>"""
+<section class="pinband"><div class="wrap"><h2>{e(t['pin_h'])}</h2><p>{e(t['pin_p'])}</p><a class="btn" href="{PIN}" rel="me noopener">{e(t['pin_b'])}</a></div>{crew(dimg, CREW)}</section>
+<script>{HERO_JS.replace("@@DAYS@@", json.dumps(t["indays"], ensure_ascii=False))}</script>"""
     ld = [{"@context": "https://schema.org", "@type": "Organization", "@id": ORG_ID, "name": BRAND, "url": BASE + "/", "logo": BASE + "/img/brand/logo-512.png",
            "description": cfg.get("tagline", ""), "sameAs": [PIN],
            "knowsAbout": [hobby_entity(n["slug"], n["name"]) for n in ns]},
           {"@context": "https://schema.org", "@type": "WebSite", "@id": SITE_ID, "name": BRAND, "url": BASE + "/", "inLanguage": LANGS, "publisher": {"@id": ORG_ID}},
           itemlist(live_first(ds), lang)]
     page("home", lang, f"{P}index.html", t["title_home"], t["desc_home"], body, jsonld=ld,
-         extra_head=f'<link rel="preload" as="image" href="{"../" * P.count("/")}img/im-only-here-for-the-180s/1-sm.webp">')
+         extra_head=f'<link rel="preload" as="image" href="{"../" * P.count("/")}img/{first["slug"]}/cutout.webp">', world=first["_world"])
 
     # ---------- niches = topic hubs (pillar page per hobby)
     for n in ns:
@@ -504,16 +543,15 @@ def build_lang(lang):
         hub_guides = guides_for([d["slug"] for d in nd], lang)
         hub_gifts = [g for g in gs if any(g["slug"] in d.get("tags", []) for d in nd)]
         faq = HUBS.get(n["slug"], {}).get("faq", {}).get(lang, [])
-        sec_guides = f"""<section style="margin-top:48px"><div class="head"><h2>{e(t['hub_guides'].format(n=n['name']))}</h2></div><div class="guides">{''.join(gcard(g) for g in hub_guides)}</div></section>""" if hub_guides else ""
-        sec_gifts = (f"""<section style="margin-top:40px"><h2 style="font-size:1.5rem">{e(t['hub_gifts'])}</h2><ul class="tags">"""
+        sec_guides = f"""<section class="blk"><div class="head"><h2>{e(t['hub_guides'].format(n=n['name']))}</h2></div><div class="guides">{''.join(gcard(g) for g in hub_guides)}</div></section>""" if hub_guides else ""
+        sec_gifts = (f"""<section class="blk"><h2 class="sub">{e(t['hub_gifts'])}</h2><ul class="tags">"""
                      + "".join(f'<li><a href="{{L}}gifts/{g["slug"]}/">{e(g["title"])}</a></li>' for g in hub_gifts) + "</ul></section>") if hub_gifts else ""
-        sec_faq = (f"""<section class="prose faq" style="margin-top:48px"><h2>{e(t['hub_faq'].format(n=n['name']))}</h2>"""
+        sec_faq = (f"""<section class="prose faq blk"><h2>{e(t['hub_faq'].format(n=n['name']))}</h2>"""
                    + "".join(f"<h3>{e(q)}</h3><p>{e(a)}</p>" for q, a in faq) + "</section>") if faq else ""
-        sec_other = (f"""<section style="margin-top:40px"><h2 style="font-size:1.5rem">{e(t['hub_other'])}</h2><ul class="tags">"""
+        sec_other = (f"""<section class="blk"><h2 class="sub">{e(t['hub_other'])}</h2><ul class="tags">"""
                      + "".join(f'<li><a href="{{L}}niches/{x["slug"]}/">{e(x["title"])}</a></li>' for x in ns if x is not n) + "</ul></section>")
-        body = f"""<div class="phead"><div class="wrap"><div class="crumbs"><a href="{{L}}">{e(t['home'])}</a> / {e(n['name'])}</div>
-<span class="eyebrow">{e(n['name'])}</span><h1>{e(n['title'])}</h1><p>{e(n['intro'])}</p></div></div>
-<main><div class="wrap"><div class="grid">{''.join(card(d, lang, lazy=False) for d in nd)}</div>
+        body = f"""{phead(n['title'], n['intro'], f'<a href="{{L}}">{e(t["home"])}</a> / {e(n["name"])}', nd[0])}
+<main><div class="quilt">{''.join(card(d, lang, lazy=False) for d in nd)}</div><div class="wrap">
 <div class="prose" style="margin-top:36px"><p>{e(n.get('more', ''))}</p></div>
 {sec_guides}{sec_gifts}{sec_faq}{sec_other}</div></main>"""
         u = f"{HOME}niches/{n['slug']}/"
@@ -528,31 +566,30 @@ def build_lang(lang):
             ld.append({"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": lang, "mainEntity": [
                 {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]})
         page(f"niche:{n['slug']}", lang, f"{P}niches/{n['slug']}/index.html", n.get("seo_title") or f"{n['title']} | {BRAND}",
-             ndesc, body, og_img=f"{BASE}/img/{nd[0]['slug']}/1.jpg", jsonld=ld)
+             ndesc, body, og_img=f"{BASE}/img/{nd[0]['slug']}/1.jpg", jsonld=ld, world=nd[0]["_world"])
 
     # ---------- gift collections
     def gift_extra(gd):
         gl = guides_for([d["slug"] for d in gd], lang)[:6]
         hl = [x for x in ns if any(d["niche"] == x["slug"] for d in gd)]
         out = ""
-        if gl: out += f"""<section style="margin-top:48px"><div class="head"><h2>{e(t['gift_guides'])}</h2></div><div class="guides">{''.join(gcard(x) for x in gl)}</div></section>"""
-        if hl: out += (f"""<section style="margin-top:40px"><h2 style="font-size:1.5rem">{e(t['gift_hobbies'])}</h2><ul class="tags">"""
+        if gl: out += f"""<section class="blk"><div class="head"><h2>{e(t['gift_guides'])}</h2></div><div class="guides">{''.join(gcard(x) for x in gl)}</div></section>"""
+        if hl: out += (f"""<section class="blk"><h2 class="sub">{e(t['gift_hobbies'])}</h2><ul class="tags">"""
                        + "".join(f'<li><a href="{{L}}niches/{x["slug"]}/">{e(x["title"])}</a></li>' for x in hl) + "</ul></section>")
         return out
     for g in gs:
         gd = live_first(in_gift(g))
-        body = f"""<div class="phead"><div class="wrap"><div class="crumbs"><a href="{{L}}">{e(t['home'])}</a> / <a href="{{L}}#gifts">{e(t['finder_k'])}</a> / {e(g['label'])}</div>
-<span class="eyebrow">{e(t['finder_k'])}</span><h1>{e(g['title'])}</h1><p>{e(g['intro'])}</p></div></div>
-<main><div class="wrap"><div class="grid">{''.join(card(d, lang, lazy=False) for d in gd)}</div>
+        body = f"""{phead(g['title'], g['intro'], f'<a href="{{L}}">{e(t["home"])}</a> / <a href="{{L}}#gifts">{e(t["finder_k"])}</a> / {e(g["label"])}', dimg[g['face']])}
+<main><div class="quilt">{''.join(card(d, lang, lazy=False) for d in gd)}</div><div class="wrap">
 {gift_extra(gd)}
-<p style="margin-top:36px"><a class="btn dark" href="{{L}}#gifts">&larr; {e(t['more_gifts'])}</a></p></div></main>"""
+<p style="margin-top:36px"><a class="btn" href="{{L}}#gifts">{e(t['more_gifts'])}</a></p></div></main>"""
         u = f"{HOME}gifts/{g['slug']}/"
         ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "@id": u, "url": u, "name": g["title"], "description": g["intro"][:158], "inLanguage": lang,
                "isPartOf": {"@id": SITE_ID}, "publisher": {"@id": ORG_ID},
                "about": [hobby_entity(x["slug"], x["name"]) for x in ns if any(d["niche"] == x["slug"] for d in gd)],
                "breadcrumb": crumbs([(t["home"], HOME), (g["label"], u)])}, itemlist(gd, lang)]
         page(f"gift:{g['slug']}", lang, f"{P}gifts/{g['slug']}/index.html", f"{g['title']} | {BRAND}", g["intro"][:158], body,
-             og_img=f"{BASE}/img/{gd[0]['slug']}/1.jpg", jsonld=ld)
+             og_img=f"{BASE}/img/{gd[0]['slug']}/1.jpg", jsonld=ld, world=dimg[g["face"]]["_world"])
 
     # ---------- designs
     for d in ds:
@@ -569,7 +606,7 @@ def build_lang(lang):
                 groups.setdefault(b["store"], []).append(b)
             cards = []
             for k, (st, items) in enumerate(groups.items()):
-                prods = "".join(f'<a class="pbtn" href="{e(b["url"])}" rel="nofollow noopener" target="_blank" aria-label="{e(t["buy_opt"].format(p=PRODUCT_NAMES[lang][b["product"]], m="Amazon." + st))}">{picon(b["product"])}<span>{e(PRODUCT_NAMES[lang][b["product"]])}</span><i aria-hidden="true">&rarr;</i></a>' for b in items)
+                prods = "".join(f'<a class="pbtn" href="{e(b["url"])}" rel="nofollow noopener" target="_blank" aria-label="{e(t["buy_opt"].format(p=PRODUCT_NAMES[lang][b["product"]], m="Amazon." + st))}">{picon(b["product"])}<span>{e(PRODUCT_NAMES[lang][b["product"]])}</span></a>' for b in items)
                 cards.append(f'<div class="store{" pick" if k == 0 else ""}"><div class="sh">{flag(st)}<div><b>Amazon.{e(st)}</b><small>{e(STORE_SUB.get(st, {}).get(lang, ""))}</small></div></div><div class="prods">{prods}</div></div>')
             abroad = "" if any(b["store"] in pref for b in buys) else f'<small class="note">{e(t["abroad"].format(m=mtxt))}</small>'
             cta = f"""<p>{e(t['available_multi'].format(m=mtxt))}</p>
@@ -581,16 +618,16 @@ def build_lang(lang):
             if store not in STORE_PREF[lang]:
                 abroad = f'<small class="note">{e(t["abroad"].format(m=d["_market"]))}</small>'
             cta = f"""<p>{e(t['available'].format(p=d['product'], m=d['_market']))}</p>
-<div class="cta"><a class="btn" href="{e(d['_url'])}" rel="nofollow noopener" target="_blank">{e(t['view'].format(m=d['_market']))} &rarr;</a></div>
+<div class="cta"><a class="btn" href="{e(d['_url'])}" rel="nofollow noopener" target="_blank">{e(t['view'].format(m=d['_market']))}</a></div>
 <small class="note">{e(t['note'])}</small>{abroad}"""
         else:
             cta = f"""<p>{e(t['soon_long'].format(m=d['_market']))}</p>
 <div class="cta"><span class="btn off" aria-disabled="true">{e(t['soon'].format(m=d['_market']))}</span></div>"""
         tl = [f'<li><a href="{{L}}gifts/{x}/">{e(gby[x]["label"])}</a></li>' for x in d.get("tags", []) if x in gby]
         tags = f'<ul class="tags"><li><b>{e(t["forr"])}:</b></li>{"".join(tl)}</ul>' if tl else ""
-        gl = [g for g in guides if d["slug"] in g["designs"]]
-        hub_link = f'<p style="margin-top:18px"><a href="{{L}}niches/{n["slug"]}/"><b>{e(t["hub_all"].format(n=n["name"]))}</b> &rarr;</a></p>'
-        guide_link = hub_link + "".join(f'<p style="margin-top:18px"><a href="{{R}}{PREFIX[lbase(g["lang"])]}blog/{g["slug"]}/"><b>{e(t["read"])}:</b> {e(g["title"])}</a></p>' for g in gl)
+        gl = sorted((g for g in guides if d["slug"] in g["designs"]), key=lambda g: lbase(g["lang"]) != lang)[:4]
+        hub_link = f'<p class="rl"><a href="{{L}}niches/{n["slug"]}/"><b>{e(t["hub_all"].format(n=n["name"]))}</b></a></p>'
+        guide_link = hub_link + "".join(f'<p class="rl"><a href="{{R}}{PREFIX[lbase(g["lang"])]}blog/{g["slug"]}/"><b>{e(t["read"])}:</b> {e(g["title"])}</a></p>' for g in gl)
         others = [x for x in ds if x["niche"] == d["niche"] and x is not d]
         if others:
             htitle, rest = t["more"].format(n=n["name"]), others
@@ -598,20 +635,19 @@ def build_lang(lang):
             rest = [x for x in ds if x is not d and lbase(x["lang"]) == lbase(d["lang"])]
             rest += [x for x in ds if x is not d and x not in rest]
             htitle, rest = t["also"], rest[:4]
-        more = f"""<section class="band alt" style="margin-top:56px"><div class="wrap"><div class="head"><h2>{e(htitle)}</h2></div><div class="grid">{''.join(card(x, lang) for x in rest)}</div></div></section>"""
-        body = f"""<main><div class="wrap">
-<div class="crumbs" style="opacity:1;color:var(--muted)"><a style="color:var(--muted)" href="{{L}}">{e(t['home'])}</a> / <a style="color:var(--muted)" href="{{L}}niches/{n['slug']}/">{e(n['name'])}</a> / {e(d['name'])}</div>
+        more = f"""<section class="more"><div class="wrap"><h2>{e(htitle)}</h2></div><div class="quilt">{''.join(card(x, lang) for x in rest)}</div></section>"""
+        body = f"""<main class="dp"><div class="wrap">
+<div class="crumbs"><a href="{{L}}">{e(t['home'])}</a> / <a href="{{L}}niches/{n['slug']}/">{e(n['name'])}</a> / {e(d['name'])}</div>
 <div class="prod">
 <div class="gal"><div class="main"><img id="mainimg" src="{{R}}img/{d['slug']}/1.webp" alt="{e(d.get('alt') or d['name'])}" width="800" height="1200" fetchpriority="high"></div><div class="thumbs">{thumbs}</div></div>
-<div class="info"><span class="eyebrow">{e(n['name'])} &middot; {e(d['product'])}</span>
-<p class="quipbig"><b>{e(d.get('quip') or d['summary'])}</b></p>
+<div class="info">
+<p class="quipbig">{e(d.get('quip') or d['summary'])}</p>
 <h1 class="nm" lang="{d['lang']}">{e(d['name'])}</h1>
 {''.join(f'<p>{e(p)}</p>' for p in d['body'])}
 {cta}
-{tags}
-{guide_link}
-<div class="art"><h2>{e(t['artwork'])}</h2><img src="{{R}}img/{d['slug']}/artwork.webp" alt="{e(d['name'])}" width="{d['_art'][0]}" height="{d['_art'][1]}" loading="lazy"></div>
 </div></div></div></main>
+<section class="band"><div class="wrap after"><div class="art"><h2>{e(t['artwork'])}</h2><img src="{{R}}img/{d['slug']}/artwork.webp" alt="{e(d['name'])}" width="{d['_art'][0]}" height="{d['_art'][1]}" loading="lazy"></div>
+<div>{guide_link}{tags}</div></div></section>
 {more}
 <script>document.querySelectorAll('.thumbs button').forEach(function(b){{b.addEventListener('click',function(){{document.getElementById('mainimg').src=b.dataset.src;document.querySelectorAll('.thumbs button').forEach(function(x){{x.setAttribute('aria-current',x===b)}})}})}});</script>"""
         desc = d.get("seo_desc") or (d["summary"] + " " + d["body"][0])[:158]
@@ -629,7 +665,7 @@ def build_lang(lang):
         rr = "../" * (P.count("/") + 2)
         extra = f'<link rel="preload" as="image" href="{rr}img/{d["slug"]}/1.webp" fetchpriority="high">'
         page(f"design:{d['slug']}", lang, f"{P}designs/{d['slug']}/index.html", d.get("seo_title") or f"{d['name']} {d['product']} | {BRAND}",
-             desc, body, og_img=f"{BASE}/img/{d['slug']}/1.jpg", extra_head=extra, jsonld=ld)
+             desc, body, og_img=f"{BASE}/img/{d['slug']}/1.jpg", extra_head=extra, jsonld=ld, world=d["_world"])
 
     # ---------- guides written in this language
     for g in guides:
@@ -642,20 +678,18 @@ def build_lang(lang):
             elif k == "h3": parts.append(f"<h3>{e(v)}</h3>")
             elif k == "ul": parts.append("<ul>" + "".join(f"<li>{e(x)}</li>" for x in v) + "</ul>")
             elif k == "design": parts.append(inline_design(dby[v], lang))
-            elif k == "a": parts.append(f'<p class="more-link"><a href="{{L}}{e(v[0])}">{e(v[1])} &rarr;</a></p>')
+            elif k == "a": parts.append(f'<p class="more-link"><a href="{{L}}{e(v[0])}">{e(v[1])}</a></p>')
         cover = dimg[g["cover"]]
         gn = guide_niche(g)
         hub = nby.get(gn)
         crumb_hub = f' / <a href="{{L}}niches/{hub["slug"]}/">{e(hub["name"])}</a>' if hub else ""
-        hub_more = f'<p class="more-link" style="margin-top:32px"><a href="{{L}}niches/{hub["slug"]}/">{e(t["hub_all"].format(n=hub["name"]))} &rarr;</a></p>' if hub else ""
+        hub_more = f'<p class="more-link" style="margin-top:32px"><a href="{{L}}niches/{hub["slug"]}/">{e(t["hub_all"].format(n=hub["name"]))}</a></p>' if hub else ""
         # related posts: same hobby first, then same language, then the rest
         rel = [x for x in guides if x is not g]
         rel.sort(key=lambda x: (guide_niche(x) != gn or gn is None, lbase(x["lang"]) != lang))
-        body = f"""<div class="phead"><div class="wrap"><div class="crumbs"><a href="{{L}}">{e(t['home'])}</a> / <a href="{{L}}blog/">Blog</a>{crumb_hub}</div>
-<span class="eyebrow">{e(g['kicker'])} &middot; {e(t['cat_' + g.get('cat', 'gifts')])}</span><h1>{e(g['title'])}</h1>
-<p><small><time datetime="{g.get('date', TODAY)}">{g.get('date', TODAY)}</time> &middot; {e(BRAND)}</small></p></div></div>
+        body = f"""{phead(g['title'], "", f'<a href="{{L}}">{e(t["home"])}</a> / <a href="{{L}}blog/">Blog</a>{crumb_hub}', cover, f'<p class="by">{e(t["cat_" + g.get("cat", "gifts")])} <time datetime="{g.get("date", TODAY)}">{g.get("date", TODAY)}</time></p>', " post")}
 <main><div class="wrap prose">{''.join(parts)}{hub_more}</div>
-<div class="wrap" style="margin-top:48px"><div class="head"><h2>{e(t['more_posts'])}</h2></div><div class="guides">{''.join(gcard(x) for x in rel[:3])}</div></div></main>"""
+<div class="wrap blk"><div class="head"><h2>{e(t['more_posts'])}</h2></div><div class="guides">{''.join(gcard(x) for x in rel[:3])}</div></div></main>"""
         u = f"{HOME}blog/{g['slug']}/"
         gd = [dby[s_] for s_ in g["designs"] if s_ in dby]
         topics = [nby[x] for x in dict.fromkeys(d["niche"] for d in gd)]
@@ -672,30 +706,29 @@ def build_lang(lang):
               {"@context": "https://schema.org", **crumbs(trail)}]
         page(f"guide:{g['slug']}", lang, f"{P}blog/{g['slug']}/index.html", g["title"], g["desc"], body,
              og_img=f"{BASE}/img/{cover['slug']}/1.jpg", og_type="article", html_lang=g["lang"],
-             extra_head=f'<meta property="article:published_time" content="{g.get("date", TODAY)}">' + (f'\n<meta property="article:section" content="{e(hub["name"])}">' if hub else ""), jsonld=ld)
+             extra_head=f'<meta property="article:published_time" content="{g.get("date", TODAY)}">' + (f'\n<meta property="article:section" content="{e(hub["name"])}">' if hub else ""), jsonld=ld, world=cover["_world"])
 
     # ---------- blog index
     def sec(title, posts):
-        return f'<h2 style="font-size:1.7rem;margin:36px 0 16px">{e(title)}</h2><div class="guides">{"".join(gcard(x) for x in posts)}</div>' if posts else ""
+        return f'<h2 class="sub">{e(title)}</h2><div class="guides">{"".join(gcard(x) for x in posts)}</div>' if posts else ""
     own = [x for x in guides if lbase(x["lang"]) == lang]
     oth = [x for x in guides if lbase(x["lang"]) != lang]
-    body = f"""<div class="phead"><div class="wrap"><div class="crumbs"><a href="{{L}}">{e(t['home'])}</a> / Blog</div>
-<span class="eyebrow">Blog</span><h1>{e(t['blog_title'])}</h1><p>{e(t['guides_p'])}</p></div></div>
+    body = f"""{phead(t['blog_title'], t['guides_p'], f'<a href="{{L}}">{e(t["home"])}</a> / Blog', dimg["sauna-aufguss"])}
 <main><div class="wrap">{sec(t['cat_hobbies'], [x for x in own if x.get('cat') == 'hobbies'])}{sec(t['cat_gifts'], [x for x in own if x.get('cat') != 'hobbies'])}{sec(t['other_lang'], oth)}</div></main>"""
     ld = [{"@context": "https://schema.org", "@type": "Blog", "@id": f"{HOME}blog/#blog", "name": f"{BRAND} Blog", "inLanguage": lang, "url": f"{HOME}blog/", "publisher": {"@id": ORG_ID},
            "blogPost": [{"@type": "BlogPosting", "headline": x["title"], "url": f"{BASE}/{PREFIX[lbase(x['lang'])]}blog/{x['slug']}/", "inLanguage": x["lang"]} for x in guides]}]
-    page("blog", lang, f"{P}blog/index.html", f"{t['blog_title']} | {BRAND}", t["blog_desc"], body, jsonld=ld)
+    page("blog", lang, f"{P}blog/index.html", f"{t['blog_title']} | {BRAND}", t["blog_desc"], body, jsonld=ld, world=dimg["sauna-aufguss"]["_world"])
 
     # ---------- about
     a = ABOUT[lang]
-    body = f"""<div class="phead"><div class="wrap"><span class="eyebrow">{e(a[0])}</span><h1>{e(a[1])}</h1><p>{e(a[2])}</p></div></div>
+    body = f"""{phead(a[1], a[2], cls=" about")}{crew(dimg, CREW)}
 <main><div class="wrap prose">{''.join(f'<p>{e(p)}</p>' for p in a[3])}
 <h2>{e(a[4])}</h2><p>{e(a[5])}</p><h2>{e(a[6])}</h2><p><a href="{PIN}" rel="me noopener">{e(a[7])}</a></p></div></main>"""
     page("about", lang, f"{P}about/index.html", f"{a[0]} | {BRAND}", a[8].format(b=BRAND), body)
 
     # ---------- legal (terms & privacy). Deliberately no personal name, address or email.
     L = LEGAL[lang]
-    body = f"""<div class="phead"><div class="wrap"><h1>{e(L['t'])}</h1></div></div>
+    body = f"""{phead(L['t'], cls=" plain")}
 <main><div class="wrap prose">
 <h2>{e(L['site_h'])}</h2><p>{e(L['site_p'])}</p>
 <p><b>{e(L['contact'])}</b> {e(L['contact_p'])} <a href="{PIN}" rel="me noopener">pinterest.com/hobbyhumourtees</a></p>
@@ -711,12 +744,13 @@ def build_lang(lang):
     # ---------- 404 (English only, at root)
     if lang == "en":
         page("404", "en", "404.html", f"{t['notfound']} | {BRAND}", t["notfound_p"],
-             f"""<div class="phead"><div class="wrap"><h1>{e(t['notfound'])}</h1><p>{e(t['notfound_p'])}</p></div></div><main><div class="wrap"><a class="btn dark" href="{BASE}/">{e(t['back'])}</a></div></main>""")
+             f"""{phead(t['notfound'], t['notfound_p'], d=dimg["allotment"], extra=f'<p><a class="btn" href="{BASE}/">{e(t["back"])}</a></p>')}""", world=dimg["allotment"]["_world"])
 
 def main():
     if os.path.exists(OUT): shutil.rmtree(OUT)
     os.makedirs(os.path.join(OUT, "assets"))
     shutil.copy(os.path.join(SRC, "site.css"), os.path.join(OUT, "assets", "site.css"))
+    shutil.copytree(os.path.join(SRC, "fonts"), os.path.join(OUT, "assets", "fonts"))
     build_images()
     for l in LANGS: build_lang(l)
     urls = finalize()

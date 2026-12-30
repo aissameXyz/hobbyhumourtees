@@ -141,7 +141,14 @@
           "product": "tshirt",
           "url": "https://www.amazon.com/dp/B0HVKYCL32"
         }
-      ]
+      ],
+      "world": "#FFD23F",
+      "scene": "2",
+      "excuse": {
+        "en": "It’s darts night.",
+        "de": "Heute ist Dartsabend.",
+        "it": "Stasera freccette."
+      }
     },
     {
       "slug": "my-weekend-plan-airsoft",
@@ -164,7 +171,14 @@
       "tags": [
         "for-him",
         "for-dad"
-      ]
+      ],
+      "world": "#9DB8FF",
+      "scene": "2",
+      "excuse": {
+        "en": "The weekend’s booked.",
+        "de": "Das Wochenende ist verplant.",
+        "it": "Il weekend è già preso."
+      }
     },
     {
       "slug": "airsoft-papa",
@@ -187,7 +201,13 @@
       "tags": [
         "for-dad",
         "fathers-day"
-      ]
+      ],
+      "world": "#C9D86A",
+      "excuse": {
+        "en": "Dad’s got a game.",
+        "de": "Papa hat Spieltag.",
+        "it": "Papà ha una partita."
+      }
     },
     {
       "slug": "my-allotment-is-where-im-happiest",
@@ -212,7 +232,13 @@
         "for-grandparents",
         "retirement",
         "winter"
-      ]
+      ],
+      "world": "#8CCF7E",
+      "excuse": {
+        "en": "The beans need me.",
+        "de": "Die Bohnen brauchen mich.",
+        "it": "L’orto mi aspetta."
+      }
     },
     {
       "slug": "id-rather-be-ice-fishing",
@@ -238,7 +264,13 @@
         "for-grandparents",
         "winter",
         "fathers-day"
-      ]
+      ],
+      "world": "#A9DDF3",
+      "excuse": {
+        "en": "The fish are biting.",
+        "de": "Die Fische beißen.",
+        "it": "I pesci abboccano."
+      }
     },
     {
       "slug": "ich-komme-nur-zum-aufguss",
@@ -262,7 +294,13 @@
         "for-her",
         "for-him",
         "winter"
-      ]
+      ],
+      "world": "#FFA35C",
+      "excuse": {
+        "en": "It’s sauna night.",
+        "de": "Gleich ist Aufguss.",
+        "it": "Sta per iniziare l’Aufguss."
+      }
     },
     {
       "slug": "rentner-2027",
@@ -286,7 +324,14 @@
         "retirement",
         "for-grandparents",
         "winter"
-      ]
+      ],
+      "world": "#6CCBD0",
+      "scene": "2",
+      "excuse": {
+        "en": "I’m retired.",
+        "de": "Ich bin in Rente.",
+        "it": "Sono in pensione."
+      }
     },
     {
       "slug": "abi-2027",
@@ -309,7 +354,14 @@
       "tags": [
         "for-students",
         "graduation"
-      ]
+      ],
+      "world": "#F47F5B",
+      "scene": "2",
+      "excuse": {
+        "en": "School’s nearly out.",
+        "de": "Ich mach grad Abi.",
+        "it": "Ho la maturità."
+      }
     },
     {
       "slug": "objection-im-in-mock-trial",
@@ -332,7 +384,14 @@
       "tags": [
         "for-students",
         "graduation"
-      ]
+      ],
+      "world": "#FF9FB6",
+      "scene": "2",
+      "excuse": {
+        "en": "I’m due in court.",
+        "de": "Ich muss vor Gericht.",
+        "it": "Ho un’udienza."
+      }
     },
     {
       "slug": "cupid-missed",
@@ -356,7 +415,13 @@
         "valentines",
         "for-her",
         "winter"
-      ]
+      ],
+      "world": "#C9ABF5",
+      "excuse": {
+        "en": "I’ve got plans. With me.",
+        "de": "Ich hab ein Date. Mit mir.",
+        "it": "Ho un impegno. Con me."
+      }
     }
   ],
   "gifts": [
@@ -432,7 +497,12 @@
       "face": "ice-fishing",
       "title": "Father's Day gifts for hobby dads",
       "intro": "Germany celebrates on 6 May 2027, the UK and US on 20 June 2027. Order a couple of weeks ahead.",
-      "date": "2027-05-06"
+      "date": "2027-05-06",
+      "dates": {
+        "en": "2027-06-20",
+        "de": "2027-05-06",
+        "it": "2027-03-19"
+      }
     },
     {
       "slug": "winter",
