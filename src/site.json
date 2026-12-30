@@ -94,9 +94,176 @@
       "seo_title": "Funny Anti Valentine's Day Jumpers | Happily Single Sweatshirts",
       "seo_desc": "Funny anti-Valentine's Day jumpers for the happily single: retro designs for 14 February, Galentine's nights and cosy nights in.",
       "more": "Valentine's Day is better on your own terms. Retro lettering, bright colours and a joke everyone gets."
+    },
+    {
+      "slug": "padel",
+      "lang": "en",
+      "name": "Padel",
+      "title": "Funny padel shirts",
+      "intro": "One more match, then home. Padel designs for players who said that three matches ago.",
+      "more": "Padel is played in pairs inside a glass court, so the walls are part of the game and so are the excuses.",
+      "seo_title": "Funny padel shirts | Hobby & Humour Tees",
+      "seo_desc": "One more match, then home. Padel designs for players who said that three matches ago."
+    },
+    {
+      "slug": "new-baby",
+      "lang": "en",
+      "name": "Baby 2027",
+      "title": "Baby 2027 announcement shirts",
+      "intro": "For dads and grandads to be in 2027. Two Italian designs that tell the family without a speech.",
+      "more": "Wear it to dinner and wait. Somebody will read the shirt before the soup arrives.",
+      "seo_title": "Baby 2027 announcement shirts | Hobby & Humour Tees",
+      "seo_desc": "For dads and grandads to be in 2027. Two Italian designs that tell the family without a speech. Wear it to dinner and wait."
+    },
+    {
+      "slug": "wild-swimming",
+      "lang": "en",
+      "name": "Wild swimming",
+      "title": "Funny cold water swimming jumpers",
+      "intro": "Two minutes in the water, two hours talking about it. Designs for dippers who earn their tea.",
+      "more": "For sea swimmers, lake dippers and anyone who owns more bobble hats than swimsuits.",
+      "seo_title": "Funny cold water swimming jumpers | Hobby & Humour Tees",
+      "seo_desc": "Two minutes in the water, two hours talking about it. Designs for dippers who earn their tea."
+    },
+    {
+      "slug": "beekeeping",
+      "lang": "en",
+      "name": "Beekeeping",
+      "title": "Funny beekeeper shirts",
+      "intro": "For people who bring up their hives within five minutes. Beekeeping humour, no sting.",
+      "more": "For the garden, the honey stall and the club meeting, wherever somebody asks: do they sting?",
+      "seo_title": "Funny beekeeper shirts | Hobby & Humour Tees",
+      "seo_desc": "For people who bring up their hives within five minutes. Beekeeping humour, no sting."
+    },
+    {
+      "slug": "gravel",
+      "lang": "en",
+      "name": "Gravel cycling",
+      "title": "Funny gravel bike jumpers",
+      "intro": "The road goes around the mountain. You don't. Designs for riders who prefer dirt.",
+      "more": "For gravel riders and bikepackers who measure a good day in mud, not in kilometres.",
+      "seo_title": "Funny gravel bike jumpers | Hobby & Humour Tees",
+      "seo_desc": "The road goes around the mountain. You don't. Designs for riders who prefer dirt. For gravel riders and bikepackers who measure a good day in mud, not in…"
+    },
+    {
+      "slug": "carp-fishing",
+      "lang": "en",
+      "name": "Carp fishing",
+      "title": "Funny carp fishing jumpers",
+      "intro": "Nights by the lake, one ear on the bite alarm. For anglers who sleep in their boots.",
+      "more": "Carp fishing is mostly waiting, and the people who love it would not change a minute of it.",
+      "seo_title": "Funny carp fishing jumpers | Hobby & Humour Tees",
+      "seo_desc": "Nights by the lake, one ear on the bite alarm. For anglers who sleep in their boots."
+    },
+    {
+      "slug": "card-games",
+      "lang": "en",
+      "name": "Card games",
+      "title": "Funny card game jumpers",
+      "intro": "Nobody loses alone at cards. That is what partners are for.",
+      "more": "For café tables, club tournaments and family evenings that end in a discussion about the third round.",
+      "seo_title": "Funny card game jumpers | Hobby & Humour Tees",
+      "seo_desc": "Nobody loses alone at cards. That is what partners are for. For café tables, club tournaments and family evenings that end in a discussion about the third…"
+    },
+    {
+      "slug": "pub-quiz",
+      "lang": "en",
+      "name": "Pub quiz",
+      "title": "Funny pub quiz jumpers",
+      "intro": "For teams who are remembered for the name, not for the result.",
+      "more": "For weekly quiz nights, work socials and anyone who has ever changed a right answer to a wrong one.",
+      "seo_title": "Funny pub quiz jumpers | Hobby & Humour Tees",
+      "seo_desc": "For teams who are remembered for the name, not for the result. For weekly quiz nights, work socials and anyone who has ever changed a right answer to a wrong…"
+    },
+    {
+      "slug": "electrician",
+      "lang": "en",
+      "name": "Electrician",
+      "title": "Funny electrician jumpers",
+      "intro": "Trade humour for people who stay relaxed under tension.",
+      "more": "For the site, the workshop and the family party where somebody always asks about a socket.",
+      "seo_title": "Funny electrician jumpers | Hobby & Humour Tees",
+      "seo_desc": "Trade humour for people who stay relaxed under tension. For the site, the workshop and the family party where somebody always asks about a socket."
+    },
+    {
+      "slug": "chess",
+      "lang": "en",
+      "name": "Chess",
+      "title": "Funny chess shirts",
+      "intro": "For people who think eight moves ahead and still blunder the queen.",
+      "more": "For the club, the park bench and the blitz game that was only going to take three minutes.",
+      "seo_title": "Funny chess shirts | Hobby & Humour Tees",
+      "seo_desc": "For people who think eight moves ahead and still blunder the queen. For the club, the park bench and the blitz game that was only going to take three minutes."
+    },
+    {
+      "slug": "jigsaw",
+      "lang": "en",
+      "name": "Jigsaw puzzles",
+      "title": "Funny jigsaw puzzle shirts",
+      "intro": "Edges first, then the sky, then the search under the couch.",
+      "more": "For puzzle clubs, rainy weekends and dining tables that nobody is allowed to use.",
+      "seo_title": "Funny jigsaw puzzle shirts | Hobby & Humour Tees",
+      "seo_desc": "Edges first, then the sky, then the search under the couch. For puzzle clubs, rainy weekends and dining tables that nobody is allowed to use."
+    },
+    {
+      "slug": "handball",
+      "lang": "en",
+      "name": "Handball",
+      "title": "Funny handball shirts",
+      "intro": "Fall, get up, run back in defence. Handball humour for the hall and for the sofa.",
+      "more": "One design from Germany and one from France, for players, coaches, parents in the stands and fans with a regular place on the couch.",
+      "seo_title": "Funny handball shirts | Hobby & Humour Tees",
+      "seo_desc": "Fall, get up, run back in defence. Handball humour for the hall and for the sofa. One design from Germany and one from France, for players, coaches, parents…"
     }
   ],
   "designs": [
+    {
+      "slug": "rentner-2027",
+      "img": "rentner-2027",
+      "niche": "retirement",
+      "lang": "de",
+      "name": "Rentner 2027",
+      "product": "Sweatshirt",
+      "market": "Amazon.de",
+      "amazon": "https://www.amazon.de/dp/B0HT6Q97KF",
+      "summary": "Retro Liegestuhl mit Sonne für den Ruhestand 2027.",
+      "body": [
+        "Ein retro Liegestuhl unter der Sonne und der Spruch Rentner 2027: endlich Feierabend für immer.",
+        "Für den letzten Arbeitstag, die Abschiedsfeier im Büro und alle, die die Tage bis zur Rente zählen."
+      ],
+      "seo_title": "Rentner 2027 Sweatshirt | Lustiger Pullover zum Ruhestand",
+      "seo_desc": "Rentner 2027 Pullover mit retro Liegestuhl und Sonne. Für den letzten Arbeitstag, die Abschiedsfeier und alle, die 2027 in Rente gehen. Auf Amazon.de.",
+      "alt": "Älterer Mann in grauem Rentner 2027 Sweatshirt mit Liegestuhl und Sonne",
+      "quip": "Ab jetzt ist jeden Tag Samstag.",
+      "tags": [
+        "retirement",
+        "for-grandparents",
+        "winter"
+      ],
+      "theme": "beach",
+      "sky": "#99e1e5",
+      "color": "#68d6c3",
+      "who": [
+        "grandparents",
+        "dad",
+        "colleague",
+        "him"
+      ],
+      "when": [
+        "retirement"
+      ],
+      "mood": "quiet",
+      "why": {
+        "en": "For a colleague or relative retiring in 2027. Check the year before ordering.",
+        "de": "Für den Ruhestand 2027. Prüfe vor der Bestellung das Jahr.",
+        "it": "Per chi va in pensione nel 2027. Controlla l’anno prima di ordinare."
+      },
+      "extra": {
+        "en": "Invite them to breakfast on their first free Monday.",
+        "de": "Lade zum Frühstück am ersten freien Montag ein.",
+        "it": "Invita a colazione il primo lunedì libero."
+      }
+    },
     {
       "slug": "im-only-here-for-the-180s",
       "img": "darts-180",
@@ -141,53 +308,32 @@
           "product": "tshirt",
           "url": "https://www.amazon.com/dp/B0HVKYCL32"
         }
-      ]
-    },
-    {
-      "slug": "my-weekend-plan-airsoft",
-      "img": "airsoft-weekend",
-      "niche": "airsoft",
-      "lang": "it",
-      "name": "My Weekend Plan: Airsoft. Mud. Pizza. Repeat.",
-      "product": "T-shirt",
-      "market": "Amazon.it",
-      "amazon": "https://www.amazon.it/dp/B0HT8LPY1N",
-      "summary": "Il piano del weekend di ogni giocatore di softair.",
-      "body": [
-        "Il piano del weekend è semplice: partita in campo, fango sugli anfibi, pizza con la squadra e poi si ricomincia.",
-        "Grafica divertente con occhiali protettivi, impronta di scarpone e trancio di pizza, per chi passa ogni domenica al campo di softair."
       ],
-      "seo_title": "Maglietta Softair Divertente: My Weekend Plan Airsoft Mud Pizza",
-      "seo_desc": "Maglietta divertente per giocatori di softair: airsoft, fango, pizza e si ricomincia. Grafica originale per il weekend al campo, su Amazon.it.",
-      "alt": "Ragazzo con maglietta nera softair My weekend plan: airsoft, mud, pizza, repeat",
-      "quip": "Il weekend ha già un programma.",
-      "tags": [
-        "for-him",
-        "for-dad"
-      ]
-    },
-    {
-      "slug": "airsoft-papa",
-      "img": "airsoft-papa",
-      "niche": "airsoft",
-      "lang": "de",
-      "name": "Airsoft Papa",
-      "product": "T-Shirt",
-      "market": "Amazon.de",
-      "amazon": "https://www.amazon.de/dp/B0HTC7XBQG",
-      "summary": "Campingstühle, Thermoskanne und Kaffee zwischen den Runden.",
-      "body": [
-        "Zwei Campingstühle, Schutzbrille, Thermoskanne und Kaffeebecher: so sieht die Pause zwischen den Runden aus.",
-        "Für Papas, die am Wochenende lieber auf dem Spielfeld stehen als auf dem Sofa sitzen, und für den Vatertag."
+      "theme": "pub",
+      "sky": "#ffcc83",
+      "color": "#ffb489",
+      "who": [
+        "dad",
+        "friend",
+        "grandparents",
+        "him"
       ],
-      "seo_title": "Airsoft Papa T-Shirt | Lustiges Shirt für Airsoft Väter",
-      "seo_desc": "Lustiges Airsoft Papa T-Shirt mit Campingstühlen, Thermoskanne und Kaffee zwischen den Runden. Für Väter, die am Wochenende Airsoft spielen.",
-      "alt": "Mann in olivgrünem Airsoft Papa T-Shirt mit Campingstühlen und Thermoskanne",
-      "quip": "Papa hat heute Spieltag.",
-      "tags": [
-        "for-dad",
-        "fathers-day"
-      ]
+      "when": [
+        "winter",
+        "fathers",
+        "birthday"
+      ],
+      "mood": "competitive",
+      "why": {
+        "en": "The friend who calls out the checkout before the commentator.",
+        "de": "Wer den Checkout vor dem Kommentator ansagt.",
+        "it": "Per chi chiama il checkout prima del telecronista."
+      },
+      "extra": {
+        "en": "Write a challenge for a best-of-three match on the card.",
+        "de": "Schreib eine Einladung zu einem Best-of-three aufs Kärtchen.",
+        "it": "Scrivi sul biglietto una sfida al meglio di tre."
+      }
     },
     {
       "slug": "my-allotment-is-where-im-happiest",
@@ -212,7 +358,79 @@
         "for-grandparents",
         "retirement",
         "winter"
-      ]
+      ],
+      "theme": "garden",
+      "sky": "#ffe7a6",
+      "color": "#bfd991",
+      "who": [
+        "grandparents",
+        "dad",
+        "friend",
+        "partner",
+        "her"
+      ],
+      "when": [
+        "winter",
+        "birthday",
+        "fathers"
+      ],
+      "mood": "quiet",
+      "why": {
+        "en": "The gardener who takes tea breaks beside the tomatoes.",
+        "de": "Wer seine Teepause am liebsten bei den Tomaten macht.",
+        "it": "Per chi beve il tè tra le piante di pomodoro."
+      },
+      "extra": {
+        "en": "Tuck a packet of their favourite seeds inside the card.",
+        "de": "Leg eine Tüte Lieblingssamen in die Karte.",
+        "it": "Infila nella busta i semi della loro varietà preferita."
+      }
+    },
+    {
+      "slug": "cupid-missed",
+      "img": "cupid-missed",
+      "niche": "anti-valentines",
+      "lang": "en-GB",
+      "name": "Cupid Missed",
+      "product": "Sweatshirt",
+      "market": "Amazon.co.uk",
+      "amazon": "https://www.amazon.co.uk/dp/B0HTBZFKCK",
+      "summary": "Groovy lettering and a heart arrow that flew right past.",
+      "body": [
+        "Retro groovy lettering with a looping heart arrow that flew right past. Cupid missed, and that's fine.",
+        "For 14 February, Galentine's nights, singles parties or a cosy night in on your own terms."
+      ],
+      "seo_title": "Cupid Missed Sweatshirt | Funny Anti Valentine's Day Jumper",
+      "seo_desc": "Funny anti-Valentine's jumper with retro groovy lettering and a heart arrow that flew right past. For the happily single. On Amazon.co.uk.",
+      "alt": "Woman wearing a black anti-Valentine's sweatshirt that says Cupid missed with a heart arrow",
+      "quip": "Cupid's aim: terrible. My weekend: great.",
+      "tags": [
+        "valentines",
+        "for-her",
+        "winter"
+      ],
+      "theme": "hearts",
+      "sky": "#ffbfcc",
+      "color": "#c8b5ff",
+      "who": [
+        "friend",
+        "student",
+        "her"
+      ],
+      "when": [
+        "valentines"
+      ],
+      "mood": "cheeky",
+      "why": {
+        "en": "For a happily single friend who already has plans for 14 February.",
+        "de": "Für glückliche Singles, die am 14. Februar schon etwas vorhaben.",
+        "it": "Per chi sta bene da single e ha già programmi per il 14 febbraio."
+      },
+      "extra": {
+        "en": "Add an invitation to a movie night with friends.",
+        "de": "Leg eine Einladung zum Filmabend im Freundeskreis dazu.",
+        "it": "Aggiungi un invito a una serata cinema tra amici."
+      }
     },
     {
       "slug": "id-rather-be-ice-fishing",
@@ -238,7 +456,212 @@
         "for-grandparents",
         "winter",
         "fathers-day"
-      ]
+      ],
+      "theme": "lake",
+      "sky": "#bfe6ff",
+      "color": "#a6d9ff",
+      "who": [
+        "dad",
+        "grandparents",
+        "friend",
+        "him"
+      ],
+      "when": [
+        "winter",
+        "fathers",
+        "birthday"
+      ],
+      "mood": "adventure",
+      "why": {
+        "en": "The angler who starts counting down to first ice in autumn.",
+        "de": "Für Angler, die schon im Herbst aufs erste Eis warten.",
+        "it": "Per chi in autunno aspetta già il primo ghiaccio."
+      },
+      "extra": {
+        "en": "Wrap it with a sachet of hot chocolate for the thermos.",
+        "de": "Leg Kakao für die Thermoskanne dazu.",
+        "it": "Aggiungi una bustina di cioccolata per il thermos."
+      }
+    },
+    {
+      "slug": "abi-2027",
+      "img": "abi-2027",
+      "niche": "graduation",
+      "lang": "de",
+      "name": "Abi 2027",
+      "product": "T-Shirt",
+      "market": "Amazon.de",
+      "amazon": "https://www.amazon.de/dp/B0HT6WBRD6",
+      "summary": "Rote Retro Schulglocke: das letzte Klingeln.",
+      "body": [
+        "Eine rote Retro Schulglocke mit ABI und 2027: das letzte Klingeln nach zwölf oder dreizehn Jahren Schule.",
+        "Groß und gut lesbar, damit die ganze Stufe im gleichen Look auftritt: Mottowoche, Abistreich, Abiball und der letzte Schultag."
+      ],
+      "seo_title": "Abi 2027 T-Shirt | Abschluss Shirt mit Retro Schulglocke",
+      "seo_desc": "Abi 2027 T-Shirt mit roter Retro Schulglocke für den Abschlussjahrgang: Mottowoche, Abistreich, Abiball und der letzte Schultag. Auf Amazon.de.",
+      "alt": "Schüler in hellblauem Abi 2027 T-Shirt mit roter Schulglocke",
+      "quip": "Die Glocke klingelt. Für uns zum letzten Mal.",
+      "tags": [
+        "for-students",
+        "graduation"
+      ],
+      "theme": "bell",
+      "sky": "#c6c0ff",
+      "color": "#9dd8ec",
+      "who": [
+        "student",
+        "her"
+      ],
+      "when": [
+        "graduation"
+      ],
+      "mood": "milestone",
+      "why": {
+        "en": "For the German Abitur class of 2027. Check the school year first.",
+        "de": "Für den Abiturjahrgang 2027. Prüfe zuerst den Jahrgang.",
+        "it": "Per chi fa l’Abitur tedesco nel 2027. Controlla prima l’anno scolastico."
+      },
+      "extra": {
+        "en": "Get classmates to sign a photo of the last school day.",
+        "de": "Lass die Klasse ein Foto vom letzten Schultag unterschreiben.",
+        "it": "Fai firmare ai compagni una foto dell’ultimo giorno di scuola."
+      }
+    },
+    {
+      "slug": "my-weekend-plan-airsoft",
+      "img": "airsoft-weekend",
+      "niche": "airsoft",
+      "lang": "it",
+      "name": "My Weekend Plan: Airsoft. Mud. Pizza. Repeat.",
+      "product": "T-shirt",
+      "market": "Amazon.it",
+      "amazon": "https://www.amazon.it/dp/B0HT8LPY1N",
+      "summary": "Il piano del weekend di ogni giocatore di softair.",
+      "body": [
+        "Il piano del weekend è semplice: partita in campo, fango sugli anfibi, pizza con la squadra e poi si ricomincia.",
+        "Grafica divertente con occhiali protettivi, impronta di scarpone e trancio di pizza, per chi passa ogni domenica al campo di softair."
+      ],
+      "seo_title": "Maglietta Softair Divertente: My Weekend Plan Airsoft Mud Pizza",
+      "seo_desc": "Maglietta divertente per giocatori di softair: airsoft, fango, pizza e si ricomincia. Grafica originale per il weekend al campo, su Amazon.it.",
+      "alt": "Ragazzo con maglietta nera softair My weekend plan: airsoft, mud, pizza, repeat",
+      "quip": "Il weekend ha già un programma.",
+      "tags": [
+        "for-him",
+        "for-dad"
+      ],
+      "theme": "trail",
+      "sky": "#b5ddca",
+      "color": "#f6d369",
+      "who": [
+        "friend",
+        "student",
+        "him"
+      ],
+      "when": [
+        "birthday"
+      ],
+      "mood": "adventure",
+      "why": {
+        "en": "The teammate who books the pizza table before the game.",
+        "de": "Für den Teamkollegen, der vor dem Spiel schon die Pizza bestellt.",
+        "it": "Per chi prenota la pizzeria prima della partita."
+      },
+      "extra": {
+        "en": "Add a handwritten pizza voucher for after the next game.",
+        "de": "Leg einen selbst geschriebenen Pizzagutschein fürs nächste Spiel dazu.",
+        "it": "Aggiungi un buono pizza per il dopo partita."
+      }
+    },
+    {
+      "slug": "objection-im-in-mock-trial",
+      "img": "mock-trial-objection",
+      "niche": "mock-trial",
+      "lang": "en-US",
+      "name": "Objection! I'm In Mock Trial",
+      "product": "T-shirt",
+      "market": "Amazon.com",
+      "amazon": "https://www.amazon.com/dp/B0HT6R642B",
+      "summary": "A green case binder with an OBJECTION! tab.",
+      "body": [
+        "A green case binder with an OBJECTION! tab says it all: weekends at competitions, evenings on case files.",
+        "For high school and college mock trial teams, attorneys, witnesses, timekeepers and the teacher who coaches them."
+      ],
+      "seo_title": "Objection! I'm In Mock Trial T-Shirt | Funny Mock Trial Shirt",
+      "seo_desc": "Funny mock trial shirt with a green case binder and an OBJECTION! tab. For high school and college mock trial teams, attorneys and coaches. On Amazon.com.",
+      "alt": "Student wearing a black t-shirt with a case binder that says Objection! I'm in mock trial",
+      "quip": "Objection sustained. Outfit approved.",
+      "tags": [
+        "for-students",
+        "graduation"
+      ],
+      "theme": "court",
+      "sky": "#ffcea5",
+      "color": "#ffb798",
+      "who": [
+        "student",
+        "friend",
+        "her"
+      ],
+      "when": [
+        "graduation",
+        "birthday"
+      ],
+      "mood": "competitive",
+      "why": {
+        "en": "The mock trial teammate who practises objections at dinner.",
+        "de": "Für alle, die beim Abendessen Einsprüche üben.",
+        "it": "Per chi si esercita a fare obiezione anche a cena."
+      },
+      "extra": {
+        "en": "Write the card like a verdict from the whole team.",
+        "de": "Schreib die Karte als Urteil des ganzen Teams.",
+        "it": "Scrivi il biglietto come una sentenza di tutta la squadra."
+      }
+    },
+    {
+      "slug": "airsoft-papa",
+      "img": "airsoft-papa",
+      "niche": "airsoft",
+      "lang": "de",
+      "name": "Airsoft Papa",
+      "product": "T-Shirt",
+      "market": "Amazon.de",
+      "amazon": "https://www.amazon.de/dp/B0HTC7XBQG",
+      "summary": "Campingstühle, Thermoskanne und Kaffee zwischen den Runden.",
+      "body": [
+        "Zwei Campingstühle, Schutzbrille, Thermoskanne und Kaffeebecher: so sieht die Pause zwischen den Runden aus.",
+        "Für Papas, die am Wochenende lieber auf dem Spielfeld stehen als auf dem Sofa sitzen, und für den Vatertag."
+      ],
+      "seo_title": "Airsoft Papa T-Shirt | Lustiges Shirt für Airsoft Väter",
+      "seo_desc": "Lustiges Airsoft Papa T-Shirt mit Campingstühlen, Thermoskanne und Kaffee zwischen den Runden. Für Väter, die am Wochenende Airsoft spielen.",
+      "alt": "Mann in olivgrünem Airsoft Papa T-Shirt mit Campingstühlen und Thermoskanne",
+      "quip": "Papa hat heute Spieltag.",
+      "tags": [
+        "for-dad",
+        "fathers-day"
+      ],
+      "theme": "camp",
+      "sky": "#ffdf91",
+      "color": "#a9dace",
+      "who": [
+        "dad",
+        "him"
+      ],
+      "when": [
+        "fathers",
+        "birthday"
+      ],
+      "mood": "adventure",
+      "why": {
+        "en": "A dad whose match-day kit always includes coffee.",
+        "de": "Für den Papa, der am Spieltag immer Kaffee dabei hat.",
+        "it": "Per il papà che porta sempre il caffè in campo."
+      },
+      "extra": {
+        "en": "Pack a bag of his usual coffee for the next game.",
+        "de": "Pack seinen Lieblingskaffee für den nächsten Spieltag ein.",
+        "it": "Aggiungi il suo caffè preferito per la prossima partita."
+      }
     },
     {
       "slug": "ich-komme-nur-zum-aufguss",
@@ -262,101 +685,780 @@
         "for-her",
         "for-him",
         "winter"
-      ]
+      ],
+      "theme": "cedar",
+      "sky": "#ffd1b9",
+      "color": "#ffadb4",
+      "who": [
+        "friend",
+        "partner",
+        "grandparents",
+        "him",
+        "her"
+      ],
+      "when": [
+        "winter",
+        "birthday"
+      ],
+      "mood": "quiet",
+      "why": {
+        "en": "The sauna regular who plans the day around the next infusion.",
+        "de": "Wer den Tag nach dem nächsten Aufguss plant.",
+        "it": "Per chi organizza la giornata in base alla prossima gettata di vapore."
+      },
+      "extra": {
+        "en": "Write a date for a sauna afternoon together.",
+        "de": "Schlag auf der Karte einen gemeinsamen Saunanachmittag vor.",
+        "it": "Proponi un pomeriggio in sauna insieme."
+      }
     },
     {
-      "slug": "rentner-2027",
-      "img": "rentner-2027",
-      "niche": "retirement",
-      "lang": "de",
-      "name": "Rentner 2027",
-      "product": "Sweatshirt",
-      "market": "Amazon.de",
-      "amazon": "https://www.amazon.de/dp/B0HT6Q97KF",
-      "summary": "Retro Liegestuhl mit Sonne für den Ruhestand 2027.",
+      "slug": "3-darts-0-points",
+      "img": "darts-zero-points",
+      "niche": "darts",
+      "lang": "en-GB",
+      "name": "3 Darts. 0 Points.",
+      "product": "T-shirt",
+      "market": "Amazon.co.uk",
+      "amazon": null,
+      "markets": {
+        "de": "Amazon.de",
+        "it": "Amazon.it"
+      },
+      "quip": "I hit the wood three times. That's consistency.",
+      "summary": "A comic dartboard with three darts, all of them in the surround.",
       "body": [
-        "Ein retro Liegestuhl unter der Sonne und der Spruch Rentner 2027: endlich Feierabend für immer.",
-        "Für den letzten Arbeitstag, die Abschiedsfeier im Büro und alle, die die Tage bis zur Rente zählen."
+        "Three darts thrown, three darts in the wood, zero points on the scoreboard.",
+        "For the player who aims at the treble twenty, hits the surround and still asks for one more leg."
       ],
-      "seo_title": "Rentner 2027 Sweatshirt | Lustiger Pullover zum Ruhestand",
-      "seo_desc": "Rentner 2027 Pullover mit retro Liegestuhl und Sonne. Für den letzten Arbeitstag, die Abschiedsfeier und alle, die 2027 in Rente gehen. Auf Amazon.de.",
-      "alt": "Älterer Mann in grauem Rentner 2027 Sweatshirt mit Liegestuhl und Sonne",
-      "quip": "Ab jetzt ist jeden Tag Samstag.",
+      "seo_title": "3 Darts. 0 Points. Funny Darts T-Shirt for Proud Bad Players",
+      "seo_desc": "A comic dartboard with three darts, all of them in the surround. For the player who aims at the treble twenty, hits the surround and still asks for one more…",
       "tags": [
-        "retirement",
-        "for-grandparents",
+        "for-dad",
+        "for-him",
+        "fathers-day"
+      ],
+      "theme": "pub",
+      "sky": "#ffd98a",
+      "color": "#f7c95c",
+      "who": [
+        "dad",
+        "friend",
+        "him",
+        "partner"
+      ],
+      "when": [
+        "birthday",
+        "fathers",
         "winter"
-      ]
-    },
-    {
-      "slug": "abi-2027",
-      "img": "abi-2027",
-      "niche": "graduation",
-      "lang": "de",
-      "name": "Abi 2027",
-      "product": "T-Shirt",
-      "market": "Amazon.de",
-      "amazon": "https://www.amazon.de/dp/B0HT6WBRD6",
-      "summary": "Rote Retro Schulglocke: das letzte Klingeln.",
-      "body": [
-        "Eine rote Retro Schulglocke mit ABI und 2027: das letzte Klingeln nach zwölf oder dreizehn Jahren Schule.",
-        "Groß und gut lesbar, damit die ganze Stufe im gleichen Look auftritt: Mottowoche, Abistreich, Abiball und der letzte Schultag."
       ],
-      "seo_title": "Abi 2027 T-Shirt | Abschluss Shirt mit Retro Schulglocke",
-      "seo_desc": "Abi 2027 T-Shirt mit roter Retro Schulglocke für den Abschlussjahrgang: Mottowoche, Abistreich, Abiball und der letzte Schultag. Auf Amazon.de.",
-      "alt": "Schüler in hellblauem Abi 2027 T-Shirt mit roter Schulglocke",
-      "quip": "Die Glocke klingelt. Für uns zum letzten Mal.",
-      "tags": [
-        "for-students",
-        "graduation"
-      ]
+      "mood": "cheeky",
+      "why": {
+        "en": "The league player who blames the lighting.",
+        "de": "Für den Ligaspieler, der dem Licht die Schuld gibt.",
+        "it": "Per chi dà la colpa alla luce."
+      },
+      "extra": {
+        "en": "Offer to keep score for one evening. Kindly.",
+        "de": "Biete an, einen Abend lang die Punkte zu zählen. Nachsichtig.",
+        "it": "Offriti di segnare i punti per una sera. Con indulgenza."
+      }
     },
     {
-      "slug": "objection-im-in-mock-trial",
-      "img": "mock-trial-objection",
-      "niche": "mock-trial",
+      "slug": "the-last-piece-is-missing",
+      "img": "jigsaw-last-piece",
+      "niche": "jigsaw",
       "lang": "en-US",
-      "name": "Objection! I'm In Mock Trial",
+      "name": "The Last Piece Is Missing And I'm Taking It Personally",
       "product": "T-shirt",
       "market": "Amazon.com",
-      "amazon": "https://www.amazon.com/dp/B0HT6R642B",
-      "summary": "A green case binder with an OBJECTION! tab.",
+      "amazon": null,
+      "quip": "Nobody leaves until I find it.",
+      "summary": "A magnifying glass searching a jigsaw for the one empty spot.",
       "body": [
-        "A green case binder with an OBJECTION! tab says it all: weekends at competitions, evenings on case files.",
-        "For high school and college mock trial teams, attorneys, witnesses, timekeepers and the teacher who coaches them."
+        "999 pieces on the table and one hole in the middle. The last piece is missing and I'm taking it personally.",
+        "For puzzlers who sort the edge pieces first and check under the couch twice."
       ],
-      "seo_title": "Objection! I'm In Mock Trial T-Shirt | Funny Mock Trial Shirt",
-      "seo_desc": "Funny mock trial shirt with a green case binder and an OBJECTION! tab. For high school and college mock trial teams, attorneys and coaches. On Amazon.com.",
-      "alt": "Student wearing a black t-shirt with a case binder that says Objection! I'm in mock trial",
-      "quip": "Objection sustained. Outfit approved.",
+      "seo_title": "The Last Piece Is Missing Funny Jigsaw Puzzle T-Shirt",
+      "seo_desc": "A magnifying glass searching a jigsaw for the one empty spot. For puzzlers who sort the edge pieces first and check under the couch twice.",
       "tags": [
-        "for-students",
-        "graduation"
-      ]
+        "for-her",
+        "for-grandparents",
+        "winter"
+      ],
+      "theme": "jigsaw",
+      "sky": "#ffd2a8",
+      "color": "#f4b07a",
+      "who": [
+        "her",
+        "grandparents",
+        "friend",
+        "partner"
+      ],
+      "when": [
+        "winter",
+        "birthday"
+      ],
+      "mood": "quiet",
+      "why": {
+        "en": "The puzzler who won't let anyone touch the dining table.",
+        "de": "Wer niemanden an den Esstisch lässt, bis das Puzzle fertig ist.",
+        "it": "Per chi non lascia toccare il tavolo finché il puzzle non è finito."
+      },
+      "extra": {
+        "en": "Hide one piece of a new puzzle in the card. Give it back.",
+        "de": "Versteck ein Teil eines neuen Puzzles in der Karte. Und gib es zurück.",
+        "it": "Nascondi un pezzo di un puzzle nuovo nel biglietto. Poi restituiscilo."
+      }
     },
     {
-      "slug": "cupid-missed",
-      "img": "cupid-missed",
-      "niche": "anti-valentines",
+      "slug": "in-for-the-dip-here-for-the-tea",
+      "img": "dip-tea",
+      "niche": "wild-swimming",
       "lang": "en-GB",
-      "name": "Cupid Missed",
+      "name": "In For The Dip, Here For The Tea",
       "product": "Sweatshirt",
       "market": "Amazon.co.uk",
-      "amazon": "https://www.amazon.co.uk/dp/B0HTBZFKCK",
-      "summary": "Groovy lettering and a heart arrow that flew right past.",
+      "amazon": null,
+      "quip": "The water's lovely. That's a lie.",
+      "summary": "A bobble hat on a steaming mug of tea, goggles hanging off the handle.",
       "body": [
-        "Retro groovy lettering with a looping heart arrow that flew right past. Cupid missed, and that's fine.",
-        "For 14 February, Galentine's nights, singles parties or a cosy night in on your own terms."
+        "A bobble hat, a pair of goggles and the real reason anyone gets in: the mug of tea afterwards.",
+        "For the Christmas Day swim, the New Year's Day dip and every sunrise with your dipping crew."
       ],
-      "seo_title": "Cupid Missed Sweatshirt | Funny Anti Valentine's Day Jumper",
-      "seo_desc": "Funny anti-Valentine's jumper with retro groovy lettering and a heart arrow that flew right past. For the happily single. On Amazon.co.uk.",
-      "alt": "Woman wearing a black anti-Valentine's sweatshirt that says Cupid missed with a heart arrow",
-      "quip": "Cupid's aim: terrible. My weekend: great.",
+      "seo_title": "In For The Dip, Here For The Tea Cold Water Swimming Jumper",
+      "seo_desc": "A bobble hat on a steaming mug of tea, goggles hanging off the handle. For the Christmas Day swim, the New Year's Day dip and every sunrise with your dipping…",
       "tags": [
-        "valentines",
         "for-her",
         "winter"
-      ]
+      ],
+      "theme": "sea",
+      "sky": "#b9e4ee",
+      "color": "#a9dfe0",
+      "who": [
+        "her",
+        "friend",
+        "partner"
+      ],
+      "when": [
+        "winter",
+        "birthday"
+      ],
+      "mood": "adventure",
+      "why": {
+        "en": "The friend who says 'just a quick dip' in January.",
+        "de": "Für die Freundin, die im Januar „nur kurz rein“ sagt.",
+        "it": "Per chi a gennaio dice “solo un tuffo veloce”."
+      },
+      "extra": {
+        "en": "Add a box of their favourite tea for the flask.",
+        "de": "Leg eine Packung Lieblingstee für die Thermoskanne dazu.",
+        "it": "Aggiungi una scatola del suo tè preferito per il thermos."
+      }
+    },
+    {
+      "slug": "our-team-name-was-better-than-our-score",
+      "img": "pub-quiz",
+      "niche": "pub-quiz",
+      "lang": "en-GB",
+      "name": "Our Team Name Was Better Than Our Score",
+      "product": "Sweatshirt",
+      "market": "Amazon.co.uk",
+      "amazon": null,
+      "quip": "We peaked at the team name.",
+      "summary": "A prize rosette with ribbons and the wooden spoon for last place.",
+      "body": [
+        "Twenty minutes on a brilliant team name, then last place. The rosette is for the effort, the wooden spoon is for the score.",
+        "For quiz night regulars who know the answer the second the sheets are handed in."
+      ],
+      "seo_title": "Our Team Name Was Better Than Our Score Pub Quiz Jumper",
+      "seo_desc": "A prize rosette with ribbons and the wooden spoon for last place. For quiz night regulars who know the answer the second the sheets are handed in.",
+      "tags": [
+        "for-him",
+        "for-her"
+      ],
+      "theme": "fair",
+      "sky": "#c9d7f5",
+      "color": "#b9c8f0",
+      "who": [
+        "friend",
+        "colleague",
+        "him",
+        "her"
+      ],
+      "when": [
+        "birthday",
+        "winter"
+      ],
+      "mood": "competitive",
+      "why": {
+        "en": "The teammate who writes the name first and the answers later.",
+        "de": "Wer zuerst den Namen schreibt und dann die Antworten.",
+        "it": "Per chi scrive prima il nome e poi le risposte."
+      },
+      "extra": {
+        "en": "Write five quiz questions about them in the card.",
+        "de": "Schreib fünf Quizfragen über die Person in die Karte.",
+        "it": "Scrivi nel biglietto cinque domande sulla persona."
+      }
+    },
+    {
+      "slug": "sieben-meter-bis-zum-kuehlschrank",
+      "img": "handball-siebenmeter",
+      "niche": "handball",
+      "lang": "de",
+      "name": "Sieben Meter bis zum Kühlschrank. Sicher verwandelt.",
+      "product": "T-Shirt",
+      "market": "Amazon.de",
+      "amazon": null,
+      "quip": "Halbzeit. Jetzt bin ich dran.",
+      "summary": "Ein Mann im Bademantel wirft den Siebenmeter auf den offenen Kühlschrank.",
+      "body": [
+        "Anlauf im Bademantel, Siebenmeter Richtung Kühlschrank, sicher verwandelt.",
+        "Für Handballfans mit Stammplatz auf dem Sofa, die in der Halbzeit zur Höchstform auflaufen."
+      ],
+      "seo_title": "Sieben Meter bis zum Kühlschrank T-Shirt | Lustiger Handball Spruch",
+      "seo_desc": "Ein Mann im Bademantel wirft den Siebenmeter auf den offenen Kühlschrank. Für Handballfans mit Stammplatz auf dem Sofa, die in der Halbzeit zur Höchstform…",
+      "tags": [
+        "for-dad",
+        "for-him",
+        "fathers-day"
+      ],
+      "theme": "arena",
+      "sky": "#bfe3df",
+      "color": "#a9dccf",
+      "who": [
+        "dad",
+        "him",
+        "friend"
+      ],
+      "when": [
+        "winter",
+        "birthday",
+        "fathers"
+      ],
+      "mood": "cheeky",
+      "why": {
+        "en": "The fan who gets up only at half time.",
+        "de": "Für den Fan, der nur in der Halbzeit aufsteht.",
+        "it": "Per il tifoso che si alza solo all'intervallo."
+      },
+      "extra": {
+        "en": "Bring the sandwiches to the next match night.",
+        "de": "Bring zum nächsten Handballabend die belegten Brötchen mit.",
+        "it": "Porta i panini alla prossima serata di pallamano."
+      }
+    },
+    {
+      "slug": "le-foot-cest-du-theatre",
+      "img": "handball-france",
+      "niche": "handball",
+      "lang": "fr",
+      "name": "Le foot, c'est du théâtre. Le hand, c'est du sport.",
+      "product": "T-shirt",
+      "market": "Amazon.fr",
+      "amazon": null,
+      "quip": "We fall over too. Then we get up.",
+      "summary": "A footballer in tears by a red curtain, a handball player in mid-air.",
+      "body": [
+        "On the left, a footballer in tears in front of a theatre curtain. On the right, a handball player already shooting.",
+        "The French line means: football is theatre, handball is sport. A friendly dig for clubs, coaches and friends who follow the other game."
+      ],
+      "seo_title": "Le foot, c'est du théâtre Funny French Handball T-Shirt",
+      "seo_desc": "A footballer in tears by a red curtain, a handball player in mid-air. The French line means: football is theatre, handball is sport.",
+      "tags": [
+        "for-him",
+        "for-her",
+        "for-dad"
+      ],
+      "theme": "theatre",
+      "sky": "#f8d6c2",
+      "color": "#ffd873",
+      "who": [
+        "friend",
+        "dad",
+        "her",
+        "him"
+      ],
+      "when": [
+        "birthday",
+        "winter",
+        "fathers"
+      ],
+      "mood": "cheeky",
+      "why": {
+        "en": "The handball player with too many football friends.",
+        "de": "Für Handballer mit zu vielen Fußballfreunden.",
+        "it": "Per chi gioca a pallamano e ha troppi amici calciatori."
+      },
+      "extra": {
+        "en": "Take a football friend along to a handball match.",
+        "de": "Nimm einen Fußballfan mit zum Handballspiel.",
+        "it": "Porta un amico tifoso di calcio a una partita di pallamano."
+      }
+    },
+    {
+      "slug": "befestigte-wege-sind-fuer-anfaenger",
+      "img": "gravel",
+      "niche": "gravel",
+      "lang": "de",
+      "name": "Befestigte Wege sind für Anfänger",
+      "product": "Sweatshirt",
+      "market": "Amazon.de",
+      "amazon": null,
+      "quip": "Ich hab die Abkürzung genommen. Vier Stunden.",
+      "summary": "Links die Straße, rechts das Gravelbike auf der Schotterpiste.",
+      "body": [
+        "Zwei Wege auf denselben Berg, und das Rad steht auf dem matschigen.",
+        "Für Gravelbiker und Bikepacker, die Schotter und Waldwege dem Asphalt vorziehen und den halben Weg am Rücken mit nach Hause bringen."
+      ],
+      "seo_title": "Befestigte Wege sind für Anfänger Sweatshirt | Gravelbike",
+      "seo_desc": "Links die Straße, rechts das Gravelbike auf der Schotterpiste. Für Gravelbiker und Bikepacker, die Schotter und Waldwege dem Asphalt vorziehen und den halben…",
+      "tags": [
+        "for-him",
+        "for-her",
+        "for-dad",
+        "winter"
+      ],
+      "theme": "trail",
+      "sky": "#cfe3d0",
+      "color": "#c9d49a",
+      "who": [
+        "him",
+        "her",
+        "friend",
+        "partner"
+      ],
+      "when": [
+        "birthday",
+        "winter",
+        "fathers"
+      ],
+      "mood": "adventure",
+      "why": {
+        "en": "The rider whose 'short loop' is never short.",
+        "de": "Für alle, deren „kleine Runde“ nie klein ist.",
+        "it": "Per chi non fa mai davvero “un giro corto”."
+      },
+      "extra": {
+        "en": "Promise coffee and cake at the end of the next ride.",
+        "de": "Versprich Kaffee und Kuchen nach der nächsten Tour.",
+        "it": "Prometti caffè e torta alla fine del prossimo giro."
+      }
+    },
+    {
+      "slug": "keine-sorge-der-fi-fliegt-zuerst",
+      "img": "electrician-fi",
+      "niche": "electrician",
+      "lang": "de",
+      "name": "Keine Sorge, der FI fliegt zuerst",
+      "product": "Sweatshirt",
+      "market": "Amazon.de",
+      "amazon": null,
+      "quip": "Entspann dich. Hab ich schon mal gemacht.",
+      "summary": "Ein großer FI-Schutzschalter mit rotem Hebel, kurz vor dem Auslösen.",
+      "body": [
+        "Der Spruch für die Baustelle, die Werkstatt und den Schaltschrank, mit großem FI-Schutzschalter im Comic-Stil.",
+        "Für Elektriker, Elektroniker, Azubis und Meister, die auch unter Spannung entspannt bleiben."
+      ],
+      "seo_title": "Keine Sorge, der FI fliegt zuerst Sweatshirt | Elektriker Spruch",
+      "seo_desc": "Ein großer FI-Schutzschalter mit rotem Hebel, kurz vor dem Auslösen. Für Elektriker, Elektroniker, Azubis und Meister, die auch unter Spannung entspannt…",
+      "tags": [
+        "for-him",
+        "for-dad",
+        "fathers-day"
+      ],
+      "theme": "fuses",
+      "sky": "#d6e4e6",
+      "color": "#b7dcd9",
+      "who": [
+        "him",
+        "dad",
+        "colleague",
+        "student"
+      ],
+      "when": [
+        "birthday",
+        "fathers"
+      ],
+      "mood": "cheeky",
+      "why": {
+        "en": "The electrician everyone calls at the weekend.",
+        "de": "Für den Elektriker, den am Wochenende alle anrufen.",
+        "it": "Per l'elettricista che tutti chiamano nel weekend."
+      },
+      "extra": {
+        "en": "Promise one whole weekend without asking about a socket.",
+        "de": "Versprich ein ganzes Wochenende ohne Steckdosenfrage.",
+        "it": "Prometti un weekend intero senza chiedere di una presa."
+      }
+    },
+    {
+      "slug": "lunica-sveglia-che-amo",
+      "img": "carp-sveglia",
+      "niche": "carp-fishing",
+      "lang": "it",
+      "name": "L'unica sveglia che amo",
+      "product": "Felpa",
+      "market": "Amazon.it",
+      "amazon": null,
+      "quip": "Le tre di notte. Il suono più bello del mondo.",
+      "summary": "Un segnalatore che suona nella notte, con canna, mulinello e luna.",
+      "body": [
+        "L'unico suono per cui un carpista salta giù dal lettino. Con il doppio senso dell'amo.",
+        "Per chi passa le notti in riva al lago e a casa non sente mai la sveglia."
+      ],
+      "seo_title": "L'unica sveglia che amo Felpa Carpfishing Divertente",
+      "seo_desc": "Un segnalatore che suona nella notte, con canna, mulinello e luna. Per chi passa le notti in riva al lago e a casa non sente mai la sveglia.",
+      "tags": [
+        "for-him",
+        "for-dad",
+        "fathers-day"
+      ],
+      "theme": "night",
+      "sky": "#c3cdf0",
+      "color": "#b3bfea",
+      "who": [
+        "him",
+        "dad",
+        "friend",
+        "partner"
+      ],
+      "when": [
+        "winter",
+        "fathers",
+        "birthday"
+      ],
+      "mood": "adventure",
+      "why": {
+        "en": "The angler who sleeps through every other alarm.",
+        "de": "Für Angler, die jeden anderen Wecker überhören.",
+        "it": "Per il pescatore che non sente nessun'altra sveglia."
+      },
+      "extra": {
+        "en": "Fill a thermos and join them for one evening at the lake.",
+        "de": "Füll eine Thermoskanne und komm einen Abend mit an den See.",
+        "it": "Prepara un thermos e vai con lui una sera al lago."
+      }
+    },
+    {
+      "slug": "futuro-papa-2027",
+      "img": "futuro-papa",
+      "niche": "new-baby",
+      "lang": "it",
+      "name": "Futuro Papà 2027",
+      "product": "T-shirt",
+      "market": "Amazon.it",
+      "amazon": null,
+      "quip": "Ho una notizia. E una fetta di panettone.",
+      "summary": "Scritta retrò sopra un grande panettone già tagliato.",
+      "body": [
+        "Il modo più dolce per dire che il bebè arriva nel 2027: scritta retrò e panettone già aperto.",
+        "Per la foto sotto l'albero, il pranzo in famiglia o il brindisi di Capodanno."
+      ],
+      "seo_title": "Futuro Papà 2027 T-Shirt Annuncio Gravidanza",
+      "seo_desc": "Scritta retrò sopra un grande panettone già tagliato. Per la foto sotto l'albero, il pranzo in famiglia o il brindisi di Capodanno.",
+      "tags": [
+        "for-dad",
+        "for-him"
+      ],
+      "theme": "party",
+      "sky": "#ffd9b0",
+      "color": "#8fd0c4",
+      "who": [
+        "dad",
+        "him",
+        "partner"
+      ],
+      "when": [
+        "baby"
+      ],
+      "mood": "milestone",
+      "why": {
+        "en": "For a dad to be in 2027. Check the year before ordering.",
+        "de": "Für werdende Väter 2027. Prüfe vor der Bestellung das Jahr.",
+        "it": "Per chi diventa papà nel 2027. Controlla l'anno prima di ordinare."
+      },
+      "extra": {
+        "en": "Write the date of the first photo together on the card.",
+        "de": "Schreib das Datum des ersten gemeinsamen Fotos auf die Karte.",
+        "it": "Scrivi sul biglietto la data della prima foto insieme."
+      }
+    },
+    {
+      "slug": "futuro-nonno-2027",
+      "img": "futuro-nonno",
+      "niche": "new-baby",
+      "lang": "it",
+      "name": "Futuro Nonno 2027",
+      "product": "Felpa",
+      "market": "Amazon.it",
+      "amazon": null,
+      "quip": "Mi hanno promosso.",
+      "summary": "Una scatola aperta con due scarpine da neonato, nastri rossi e stelle.",
+      "body": [
+        "Due scarpine in una scatola e un titolo nuovo: futuro nonno dal 2027.",
+        "Per il pranzo di famiglia in cui qualcuno apre una scatola e tutti restano in silenzio."
+      ],
+      "seo_title": "Futuro Nonno 2027 Felpa Annuncio Nipotino",
+      "seo_desc": "Una scatola aperta con due scarpine da neonato, nastri rossi e stelle. Per il pranzo di famiglia in cui qualcuno apre una scatola e tutti restano in silenzio.",
+      "tags": [
+        "for-grandparents"
+      ],
+      "theme": "party",
+      "sky": "#d9ecf2",
+      "color": "#ffc3bd",
+      "who": [
+        "grandparents",
+        "dad"
+      ],
+      "when": [
+        "baby"
+      ],
+      "mood": "milestone",
+      "why": {
+        "en": "For a grandad to be in 2027. Check the year before ordering.",
+        "de": "Für werdende Opas 2027. Prüfe vor der Bestellung das Jahr.",
+        "it": "Per chi diventa nonno nel 2027. Controlla l'anno prima di ordinare."
+      },
+      "extra": {
+        "en": "Put a copy of the ultrasound photo in the card.",
+        "de": "Leg eine Kopie vom Ultraschallbild in die Karte.",
+        "it": "Metti nel biglietto una copia dell'ecografia."
+      }
+    },
+    {
+      "slug": "solo-un-partido-mas",
+      "img": "padel",
+      "niche": "padel",
+      "lang": "es",
+      "name": "Solo un partido más",
+      "product": "T-shirt",
+      "market": "Amazon.es",
+      "amazon": null,
+      "quip": "Dinner can wait. So can my knees.",
+      "summary": "A red padel racket covered in tally marks, with a ball and big letters.",
+      "body": [
+        "Eleven matches are scratched into the racket, and the Spanish line says: just one more match.",
+        "For padel players who book the next court before they have left this one."
+      ],
+      "seo_title": "Solo un partido más Funny Spanish Padel T-Shirt",
+      "seo_desc": "A red padel racket covered in tally marks, with a ball and big letters. For padel players who book the next court before they have left this one.",
+      "tags": [
+        "for-him",
+        "for-her"
+      ],
+      "theme": "padel",
+      "sky": "#bfe0f7",
+      "color": "#a9d4f2",
+      "who": [
+        "friend",
+        "partner",
+        "him",
+        "her",
+        "colleague"
+      ],
+      "when": [
+        "birthday",
+        "winter"
+      ],
+      "mood": "competitive",
+      "why": {
+        "en": "The player who has lost count of today's matches.",
+        "de": "Wer nicht mehr weiß, das wievielte Spiel es heute ist.",
+        "it": "Per chi ha perso il conto delle partite di oggi."
+      },
+      "extra": {
+        "en": "Book a court together and let them choose the partner.",
+        "de": "Bucht zusammen einen Platz und lass sie die Partner wählen.",
+        "it": "Prenotate un campo insieme e lascia scegliere le coppie."
+      }
+    },
+    {
+      "slug": "enroco-luego-existo",
+      "img": "chess-enroco",
+      "niche": "chess",
+      "lang": "es",
+      "name": "Enroco, luego existo",
+      "product": "T-shirt",
+      "market": "Amazon.es",
+      "amazon": null,
+      "quip": "Give me a minute. Or forty.",
+      "summary": "A pop art rook and king on the board, castling with style.",
+      "body": [
+        "I castle, therefore I am: the chess player's version of the most famous line in philosophy, in Spanish.",
+        "For club players, blitz addicts and anyone who thinks better behind a wall of pawns."
+      ],
+      "seo_title": "Enroco, luego existo Funny Spanish Chess T-Shirt",
+      "seo_desc": "A pop art rook and king on the board, castling with style. For club players, blitz addicts and anyone who thinks better behind a wall of pawns.",
+      "tags": [
+        "for-him",
+        "for-students"
+      ],
+      "theme": "chess",
+      "sky": "#ffe08a",
+      "color": "#ffd76a",
+      "who": [
+        "student",
+        "friend",
+        "him",
+        "dad"
+      ],
+      "when": [
+        "birthday",
+        "graduation"
+      ],
+      "mood": "competitive",
+      "why": {
+        "en": "The player who still replays last week's endgame.",
+        "de": "Wer noch das Endspiel von letzter Woche nachspielt.",
+        "it": "Per chi rigioca ancora il finale della settimana scorsa."
+      },
+      "extra": {
+        "en": "Write your first move on the card and wait for a reply.",
+        "de": "Schreib deinen ersten Zug auf die Karte und warte auf Antwort.",
+        "it": "Scrivi la tua prima mossa sul biglietto e aspetta la risposta."
+      }
+    },
+    {
+      "slug": "solo-madrugo-para-el-airsoft",
+      "img": "airsoft-madrugo",
+      "niche": "airsoft",
+      "lang": "es",
+      "name": "Solo madrugo para el airsoft",
+      "product": "T-shirt",
+      "market": "Amazon.es",
+      "amazon": null,
+      "quip": "Monday, 7 am: no. Sunday, 5 am: ready.",
+      "summary": "A steaming mug and a mesh mask with goggles, just before sunrise.",
+      "body": [
+        "The alarm clock is the enemy all week. On Sunday it is a teammate. The Spanish line means: I only get up early for airsoft.",
+        "Coffee, protective mask and a forest at dawn. No weapons on the shirt."
+      ],
+      "seo_title": "Solo madrugo para el airsoft Funny Spanish Airsoft T-Shirt",
+      "seo_desc": "A steaming mug and a mesh mask with goggles, just before sunrise. Coffee, protective mask and a forest at dawn. No weapons on the shirt.",
+      "tags": [
+        "for-him",
+        "for-dad"
+      ],
+      "theme": "camp",
+      "sky": "#ffdcaa",
+      "color": "#d9d69a",
+      "who": [
+        "him",
+        "friend",
+        "dad"
+      ],
+      "when": [
+        "birthday",
+        "fathers"
+      ],
+      "mood": "adventure",
+      "why": {
+        "en": "The player who is first in the car park on Sunday.",
+        "de": "Wer sonntags als Erster auf dem Parkplatz steht.",
+        "it": "Per chi la domenica arriva per primo al parcheggio."
+      },
+      "extra": {
+        "en": "Offer to bring breakfast to the next game.",
+        "de": "Biete an, zum nächsten Spieltag das Frühstück mitzubringen.",
+        "it": "Offriti di portare la colazione alla prossima partita."
+      }
+    },
+    {
+      "slug": "je-parle-couramment-abeille",
+      "img": "bee-abeille",
+      "niche": "beekeeping",
+      "lang": "fr",
+      "name": "Je parle couramment abeille",
+      "product": "T-shirt",
+      "market": "Amazon.fr",
+      "amazon": null,
+      "quip": "They started the conversation.",
+      "summary": "A wooden beehive that talks, with bees and flowers all around.",
+      "body": [
+        "Three speech bubbles come out of the hive, and together they say in French: I speak fluent bee.",
+        "For hobby beekeepers who talk to their bees more easily than to the neighbours."
+      ],
+      "seo_title": "Je parle couramment abeille Funny French Beekeeper T-Shirt",
+      "seo_desc": "A wooden beehive that talks, with bees and flowers all around. For hobby beekeepers who talk to their bees more easily than to the neighbours.",
+      "tags": [
+        "for-her",
+        "for-him",
+        "for-grandparents",
+        "fathers-day"
+      ],
+      "theme": "meadow",
+      "sky": "#ffeaa8",
+      "color": "#cfe39a",
+      "who": [
+        "her",
+        "him",
+        "dad",
+        "grandparents"
+      ],
+      "when": [
+        "fathers",
+        "birthday"
+      ],
+      "mood": "quiet",
+      "why": {
+        "en": "The beekeeper who gives every hive a name.",
+        "de": "Für Imker, die jedem Volk einen Namen geben.",
+        "it": "Per chi dà un nome a ogni arnia."
+      },
+      "extra": {
+        "en": "Add a packet of flower seeds the bees will like.",
+        "de": "Leg eine Tüte Blumensamen dazu, die Bienen mögen.",
+        "it": "Aggiungi una bustina di semi di fiori amati dalle api."
+      }
+    },
+    {
+      "slug": "si-on-perd-a-la-belote",
+      "img": "belote",
+      "niche": "card-games",
+      "lang": "fr",
+      "name": "Si on perd à la belote, c'est la faute de mon partenaire",
+      "product": "Sweatshirt",
+      "market": "Amazon.fr",
+      "amazon": null,
+      "quip": "I played it perfectly. Ask anyone but my partner.",
+      "summary": "Three playing cards on a bistro table with a checked cloth.",
+      "body": [
+        "Belote is France's favourite partner card game, and the line means: if we lose at belote, it's my partner's fault.",
+        "For card players at the café, at the club or at the family table, where nobody ever loses alone."
+      ],
+      "seo_title": "Si on perd à la belote Funny French Card Game Jumper",
+      "seo_desc": "Three playing cards on a bistro table with a checked cloth. For card players at the café, at the club or at the family table, where nobody ever loses alone.",
+      "tags": [
+        "for-grandparents",
+        "for-dad"
+      ],
+      "theme": "bistro",
+      "sky": "#ffdcb5",
+      "color": "#f2c08a",
+      "who": [
+        "grandparents",
+        "dad",
+        "friend",
+        "partner"
+      ],
+      "when": [
+        "birthday",
+        "fathers",
+        "winter"
+      ],
+      "mood": "competitive",
+      "why": {
+        "en": "The card player who explains every lost round.",
+        "de": "Wer jede verlorene Runde erklären kann.",
+        "it": "Per chi sa spiegare ogni mano persa."
+      },
+      "extra": {
+        "en": "Add a new deck of cards and an invitation to a rematch.",
+        "de": "Leg ein neues Kartenspiel und eine Einladung zur Revanche dazu.",
+        "it": "Aggiungi un mazzo di carte nuovo e l'invito alla rivincita."
+      }
     }
   ],
   "gifts": [
@@ -432,7 +1534,12 @@
       "face": "ice-fishing",
       "title": "Father's Day gifts for hobby dads",
       "intro": "Germany celebrates on 6 May 2027, the UK and US on 20 June 2027. Order a couple of weeks ahead.",
-      "date": "2027-05-06"
+      "date": "2027-05-06",
+      "dates": {
+        "en": "2027-06-20",
+        "de": "2027-05-06",
+        "it": "2027-03-19"
+      }
     },
     {
       "slug": "winter",

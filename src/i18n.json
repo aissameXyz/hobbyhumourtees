@@ -1,136 +1,1154 @@
 {
   "designs": {
     "im-only-here-for-the-180s": {
-      "de": {"product": "Sweatshirt & T-Shirt", "quip": "Frag mich nach meinem Checkout. Lieber nicht.", "summary": "Retro Dartscheibe mit drei Pfeilen in der Triple 20.",
-        "body": ["Eine retro Dartscheibe, drei Pfeile in der Triple 20 und ein ehrlicher Satz: I'm only here for the 180s.", "Für Ligaabende in der Kneipe, das Training am Board zu Hause und die große Darts-Saison im Winter."],
+      "de": {
+        "product": "Sweatshirt & T-Shirt",
+        "quip": "Frag mich nach meinem Checkout. Lieber nicht.",
+        "summary": "Retro Dartscheibe mit drei Pfeilen in der Triple 20.",
+        "body": [
+          "Eine retro Dartscheibe, drei Pfeile in der Triple 20 und ein ehrlicher Satz: I'm only here for the 180s.",
+          "Für Ligaabende in der Kneipe, das Training am Board zu Hause und die große Darts-Saison im Winter."
+        ],
         "alt": "Mann in schwarzem Darts Sweatshirt mit dem Spruch I'm only here for the 180s",
-        "seo_title": "I'm Only Here For The 180s Darts Sweatshirt & T-Shirt | Lustiges Darts Geschenk", "seo_desc": "Lustiger Darts Pullover und T-Shirt mit retro Dartscheibe und drei Pfeilen in der Triple 20. Erhältlich auf Amazon.co.uk und Amazon.com."},
-      "it": {"product": "Felpa e T-shirt", "quip": "Chiedimi del mio checkout. Anzi, meglio di no.", "summary": "Bersaglio retro con tre freccette nel triplo 20.",
-        "body": ["Un bersaglio retro con tre freccette nel triplo venti e una frase sincera: I'm only here for the 180s.", "Per le serate di campionato al pub, l'allenamento a casa e la grande stagione invernale delle freccette."],
+        "seo_title": "I'm Only Here For The 180s Darts Sweatshirt & T-Shirt | Lustiges Darts Geschenk",
+        "seo_desc": "Lustiger Darts Pullover und T-Shirt mit retro Dartscheibe und drei Pfeilen in der Triple 20. Erhältlich auf Amazon.co.uk und Amazon.com."
+      },
+      "it": {
+        "product": "Felpa e T-shirt",
+        "quip": "Chiedimi del mio checkout. Anzi, meglio di no.",
+        "summary": "Bersaglio retro con tre freccette nel triplo 20.",
+        "body": [
+          "Un bersaglio retro con tre freccette nel triplo venti e una frase sincera: I'm only here for the 180s.",
+          "Per le serate di campionato al pub, l'allenamento a casa e la grande stagione invernale delle freccette."
+        ],
         "alt": "Uomo con felpa nera freccette con la scritta I'm only here for the 180s",
-        "seo_title": "I'm Only Here For The 180s Felpa e T-shirt Freccette | Regalo Darts", "seo_desc": "Felpa e maglietta divertenti per giocatori di freccette con bersaglio retro e tre freccette nel triplo 20. Su Amazon.co.uk e Amazon.com."}
+        "seo_title": "I'm Only Here For The 180s Felpa e T-shirt Freccette | Regalo Darts",
+        "seo_desc": "Felpa e maglietta divertenti per giocatori di freccette con bersaglio retro e tre freccette nel triplo 20. Su Amazon.co.uk e Amazon.com."
+      }
     },
     "my-weekend-plan-airsoft": {
-      "en": {"product": "T-shirt", "quip": "The weekend already has a plan.", "summary": "Every airsoft player's weekend plan.",
-        "body": ["The weekend plan is simple: game on the field, mud on the boots, pizza with the team, then do it all again.", "A fun design with goggles, a muddy boot print and a pizza slice, for anyone who spends every Sunday at the airsoft field."],
+      "en": {
+        "product": "T-shirt",
+        "quip": "The weekend already has a plan.",
+        "summary": "Every airsoft player's weekend plan.",
+        "body": [
+          "The weekend plan is simple: game on the field, mud on the boots, pizza with the team, then do it all again.",
+          "A fun design with goggles, a muddy boot print and a pizza slice, for anyone who spends every Sunday at the airsoft field."
+        ],
         "alt": "Man wearing a black airsoft t-shirt that says My weekend plan: airsoft, mud, pizza, repeat",
-        "seo_title": "My Weekend Plan: Airsoft Mud Pizza Repeat T-Shirt | Funny Airsoft Shirt", "seo_desc": "Funny airsoft shirt: airsoft, mud, pizza, repeat. Original design with goggles, boot print and pizza for weekend players. Available on Amazon.it."},
-      "de": {"product": "T-Shirt", "quip": "Das Wochenende ist schon verplant.", "summary": "Der Wochenendplan jedes Airsoft Spielers.",
-        "body": ["Der Plan fürs Wochenende ist einfach: aufs Spielfeld, Matsch an den Stiefeln, Pizza mit dem Team und dann wieder von vorn.", "Lustiges Motiv mit Schutzbrille, Stiefelabdruck und Pizzastück für alle, die jeden Sonntag auf dem Airsoft Feld stehen."],
+        "seo_title": "My Weekend Plan: Airsoft Mud Pizza Repeat T-Shirt | Funny Airsoft Shirt",
+        "seo_desc": "Funny airsoft shirt: airsoft, mud, pizza, repeat. Original design with goggles, boot print and pizza for weekend players. Available on Amazon.it."
+      },
+      "de": {
+        "product": "T-Shirt",
+        "quip": "Das Wochenende ist schon verplant.",
+        "summary": "Der Wochenendplan jedes Airsoft Spielers.",
+        "body": [
+          "Der Plan fürs Wochenende ist einfach: aufs Spielfeld, Matsch an den Stiefeln, Pizza mit dem Team und dann wieder von vorn.",
+          "Lustiges Motiv mit Schutzbrille, Stiefelabdruck und Pizzastück für alle, die jeden Sonntag auf dem Airsoft Feld stehen."
+        ],
         "alt": "Mann in schwarzem Airsoft T-Shirt mit dem Spruch My weekend plan: airsoft, mud, pizza, repeat",
-        "seo_title": "My Weekend Plan Airsoft T-Shirt | Lustiges Shirt für Airsoft Spieler", "seo_desc": "Lustiges Airsoft T-Shirt: Airsoft, Matsch, Pizza, Wiederholen. Originelles Motiv für Wochenendspieler. Erhältlich auf Amazon.it."}
+        "seo_title": "My Weekend Plan Airsoft T-Shirt | Lustiges Shirt für Airsoft Spieler",
+        "seo_desc": "Lustiges Airsoft T-Shirt: Airsoft, Matsch, Pizza, Wiederholen. Originelles Motiv für Wochenendspieler. Erhältlich auf Amazon.it."
+      }
     },
     "airsoft-papa": {
-      "en": {"product": "T-shirt", "quip": "Dad's got a game day.", "summary": "Camping chairs, a thermos and coffee between rounds.",
-        "body": ["Two camping chairs, goggles, a thermos and coffee mugs: that's the break between rounds.", "For dads who would rather spend the weekend on the airsoft field than on the sofa, and for Father's Day."],
+      "en": {
+        "product": "T-shirt",
+        "quip": "Dad's got a game day.",
+        "summary": "Camping chairs, a thermos and coffee between rounds.",
+        "body": [
+          "Two camping chairs, goggles, a thermos and coffee mugs: that's the break between rounds.",
+          "For dads who would rather spend the weekend on the airsoft field than on the sofa, and for Father's Day."
+        ],
         "alt": "Man wearing an olive Airsoft Papa t-shirt with camping chairs and a thermos",
-        "seo_title": "Airsoft Papa T-Shirt | Funny Shirt for Airsoft Dads", "seo_desc": "Funny Airsoft Papa shirt with camping chairs, a thermos and coffee between rounds. For dads who play airsoft at the weekend. On Amazon.de."},
-      "it": {"product": "T-shirt", "quip": "Oggi papà ha la partita.", "summary": "Sedie da campeggio, thermos e caffè tra un round e l'altro.",
-        "body": ["Due sedie da campeggio, maschera, thermos e tazze di caffè: ecco la pausa tra una partita e l'altra.", "Per i papà che nel weekend preferiscono il campo di softair al divano, e per la festa del papà."],
+        "seo_title": "Airsoft Papa T-Shirt | Funny Shirt for Airsoft Dads",
+        "seo_desc": "Funny Airsoft Papa shirt with camping chairs, a thermos and coffee between rounds. For dads who play airsoft at the weekend. On Amazon.de."
+      },
+      "it": {
+        "product": "T-shirt",
+        "quip": "Oggi papà ha la partita.",
+        "summary": "Sedie da campeggio, thermos e caffè tra un round e l'altro.",
+        "body": [
+          "Due sedie da campeggio, maschera, thermos e tazze di caffè: ecco la pausa tra una partita e l'altra.",
+          "Per i papà che nel weekend preferiscono il campo di softair al divano, e per la festa del papà."
+        ],
         "alt": "Uomo con t-shirt verde oliva Airsoft Papa con sedie da campeggio e thermos",
-        "seo_title": "Airsoft Papa T-shirt | Maglietta Divertente per Papà Softair", "seo_desc": "Maglietta divertente Airsoft Papa con sedie da campeggio, thermos e caffè. Per papà che giocano a softair nel weekend. Su Amazon.de."}
+        "seo_title": "Airsoft Papa T-shirt | Maglietta Divertente per Papà Softair",
+        "seo_desc": "Maglietta divertente Airsoft Papa con sedie da campeggio, thermos e caffè. Per papà che giocano a softair nel weekend. Su Amazon.de."
+      }
     },
     "my-allotment-is-where-im-happiest": {
-      "de": {"product": "Sweatshirt", "quip": "Zum Tee bin ich zurück. Wahrscheinlich.", "summary": "Eine Tasse Tee auf der Gartenbank, mit Blick aufs Gemüsebeet.",
-        "body": ["Erst Tee, dann Unkraut. Eine Emaille-Tasse auf der Gartenbank, dahinter Tomaten, Bohnenstangen und Kohl.", "Ein warmes Vintage-Motiv für Kleingärtner und alle, die jede freie Stunde im Schrebergarten verbringen."],
+      "de": {
+        "product": "Sweatshirt",
+        "quip": "Zum Tee bin ich zurück. Wahrscheinlich.",
+        "summary": "Eine Tasse Tee auf der Gartenbank, mit Blick aufs Gemüsebeet.",
+        "body": [
+          "Erst Tee, dann Unkraut. Eine Emaille-Tasse auf der Gartenbank, dahinter Tomaten, Bohnenstangen und Kohl.",
+          "Ein warmes Vintage-Motiv für Kleingärtner und alle, die jede freie Stunde im Schrebergarten verbringen."
+        ],
         "alt": "Frau in schwarzem Garten Sweatshirt mit Teetasse auf der Gartenbank und dem Spruch My allotment is where I'm happiest",
-        "seo_title": "My Allotment Is Where I'm Happiest Sweatshirt | Garten Pullover", "seo_desc": "Gemütlicher Garten Pullover mit Teetasse auf der Gartenbank und dem Gemüsebeet. Für Kleingärtner und Selbstversorger. Erhältlich auf Amazon.co.uk."},
-      "it": {"product": "Felpa", "quip": "Torno per l'ora del tè. Forse.", "summary": "Una tazza di tè sul banco da giardino, con vista sull'orto.",
-        "body": ["Prima il tè, poi le erbacce. Una tazza smaltata sul banco, con pomodori, canne per fagioli e cavoli sullo sfondo.", "Un caldo design vintage per chi coltiva l'orto e passa lì ogni ora libera."],
+        "seo_title": "My Allotment Is Where I'm Happiest Sweatshirt | Garten Pullover",
+        "seo_desc": "Gemütlicher Garten Pullover mit Teetasse auf der Gartenbank und dem Gemüsebeet. Für Kleingärtner und Selbstversorger. Erhältlich auf Amazon.co.uk."
+      },
+      "it": {
+        "product": "Felpa",
+        "quip": "Torno per l'ora del tè. Forse.",
+        "summary": "Una tazza di tè sul banco da giardino, con vista sull'orto.",
+        "body": [
+          "Prima il tè, poi le erbacce. Una tazza smaltata sul banco, con pomodori, canne per fagioli e cavoli sullo sfondo.",
+          "Un caldo design vintage per chi coltiva l'orto e passa lì ogni ora libera."
+        ],
         "alt": "Donna con felpa nera da orto con tazza di tè e la scritta My allotment is where I'm happiest",
-        "seo_title": "My Allotment Is Where I'm Happiest Felpa | Felpa per Amanti dell'Orto", "seo_desc": "Felpa per chi ama l'orto: una tazza di tè sul banco da giardino e l'orto sullo sfondo. Disponibile su Amazon.co.uk."}
+        "seo_title": "My Allotment Is Where I'm Happiest Felpa | Felpa per Amanti dell'Orto",
+        "seo_desc": "Felpa per chi ama l'orto: una tazza di tè sul banco da giardino e l'orto sullo sfondo. Disponibile su Amazon.co.uk."
+      }
     },
     "id-rather-be-ice-fishing": {
-      "de": {"product": "Sweatshirt", "quip": "Die Fahne ist oben. Muss los.", "summary": "Ein klassischer Tip-Up aus Holz mit gehisster Fahne über dem Eisloch.",
-        "body": ["Ein hölzerner Tip-Up mit gehisster Fahne über dem Eisloch, denn nichts schlägt den Ruf \"Flag!\" über den See.", "Für Eisangler, die auf Zander, Barsch und Hecht gehen und die Tage bis zum ersten Eis zählen."],
+      "de": {
+        "product": "Sweatshirt",
+        "quip": "Die Fahne ist oben. Muss los.",
+        "summary": "Ein klassischer Tip-Up aus Holz mit gehisster Fahne über dem Eisloch.",
+        "body": [
+          "Ein hölzerner Tip-Up mit gehisster Fahne über dem Eisloch, denn nichts schlägt den Ruf \"Flag!\" über den See.",
+          "Für Eisangler, die auf Zander, Barsch und Hecht gehen und die Tage bis zum ersten Eis zählen."
+        ],
         "alt": "Mann in navy Sweatshirt mit Tip-Up Fahne und dem Spruch I'd rather be ice fishing",
-        "seo_title": "I'd Rather Be Ice Fishing Sweatshirt | Lustiger Eisangeln Pullover", "seo_desc": "Lustiger Eisangeln Pullover mit hölzernem Tip-Up und gehisster Fahne. Für Eisangler und Winterfans. Erhältlich auf Amazon.com."},
-      "it": {"product": "Felpa", "quip": "La bandierina è su. Devo andare.", "summary": "Un classico tip-up in legno con la bandierina alzata sul buco nel ghiaccio.",
-        "body": ["Un tip-up in legno con la bandierina alzata sul buco nel ghiaccio: il momento più bello della pesca invernale.", "Per chi pesca sul ghiaccio lucioperca, persico e luccio e conta i giorni fino al primo gelo."],
+        "seo_title": "I'd Rather Be Ice Fishing Sweatshirt | Lustiger Eisangeln Pullover",
+        "seo_desc": "Lustiger Eisangeln Pullover mit hölzernem Tip-Up und gehisster Fahne. Für Eisangler und Winterfans. Erhältlich auf Amazon.com."
+      },
+      "it": {
+        "product": "Felpa",
+        "quip": "La bandierina è su. Devo andare.",
+        "summary": "Un classico tip-up in legno con la bandierina alzata sul buco nel ghiaccio.",
+        "body": [
+          "Un tip-up in legno con la bandierina alzata sul buco nel ghiaccio: il momento più bello della pesca invernale.",
+          "Per chi pesca sul ghiaccio lucioperca, persico e luccio e conta i giorni fino al primo gelo."
+        ],
         "alt": "Uomo con felpa blu navy con tip-up e la scritta I'd rather be ice fishing",
-        "seo_title": "I'd Rather Be Ice Fishing Felpa | Felpa Divertente Pesca sul Ghiaccio", "seo_desc": "Felpa divertente per la pesca sul ghiaccio con tip-up in legno e bandierina alzata. Disponibile su Amazon.com."}
+        "seo_title": "I'd Rather Be Ice Fishing Felpa | Felpa Divertente Pesca sul Ghiaccio",
+        "seo_desc": "Felpa divertente per la pesca sul ghiaccio con tip-up in legno e bandierina alzata. Disponibile su Amazon.com."
+      }
     },
     "ich-komme-nur-zum-aufguss": {
-      "en": {"product": "Sweatshirt", "quip": "Sauna first. Talking later.", "summary": "Sauna bench, towel, bucket and ladle. Then it gets hot.",
-        "body": ["A sauna bench, a striped towel, a wooden bucket and a ladle. The German line means: I only come for the infusion.", "For sauna regulars, spa lovers and anyone who knows the infusion schedule better than their own calendar."],
+      "en": {
+        "product": "Sweatshirt",
+        "quip": "Sauna first. Talking later.",
+        "summary": "Sauna bench, towel, bucket and ladle. Then it gets hot.",
+        "body": [
+          "A sauna bench, a striped towel, a wooden bucket and a ladle. The German line means: I only come for the infusion.",
+          "For sauna regulars, spa lovers and anyone who knows the infusion schedule better than their own calendar."
+        ],
         "alt": "Woman wearing a black sauna sweatshirt with a sauna bench and the words Ich komme nur zum Aufguss",
-        "seo_title": "Ich komme nur zum Aufguss Sauna Sweatshirt | Funny German Sauna Jumper", "seo_desc": "Funny German sauna jumper: I only come for the infusion. Sauna bench, towel, bucket and ladle. For sauna lovers. On Amazon.de."},
-      "it": {"product": "Felpa", "quip": "Prima la sauna, poi si parla.", "summary": "Panca della sauna, asciugamano, secchio e mestolo. Poi fa caldo.",
-        "body": ["Una panca, un asciugamano a righe, un secchio di legno e un mestolo. La frase tedesca significa: vengo solo per l'Aufguss.", "Per gli appassionati di sauna e terme che conoscono gli orari dell'Aufguss meglio del calendario."],
+        "seo_title": "Ich komme nur zum Aufguss Sauna Sweatshirt | Funny German Sauna Jumper",
+        "seo_desc": "Funny German sauna jumper: I only come for the infusion. Sauna bench, towel, bucket and ladle. For sauna lovers. On Amazon.de."
+      },
+      "it": {
+        "product": "Felpa",
+        "quip": "Prima la sauna, poi si parla.",
+        "summary": "Panca della sauna, asciugamano, secchio e mestolo. Poi fa caldo.",
+        "body": [
+          "Una panca, un asciugamano a righe, un secchio di legno e un mestolo. La frase tedesca significa: vengo solo per l'Aufguss.",
+          "Per gli appassionati di sauna e terme che conoscono gli orari dell'Aufguss meglio del calendario."
+        ],
         "alt": "Donna con felpa nera da sauna con panca e la scritta Ich komme nur zum Aufguss",
-        "seo_title": "Ich komme nur zum Aufguss Felpa Sauna | Felpa Divertente Sauna", "seo_desc": "Felpa divertente per amanti della sauna: vengo solo per l'Aufguss. Panca, asciugamano, secchio e mestolo. Su Amazon.de."}
+        "seo_title": "Ich komme nur zum Aufguss Felpa Sauna | Felpa Divertente Sauna",
+        "seo_desc": "Felpa divertente per amanti della sauna: vengo solo per l'Aufguss. Panca, asciugamano, secchio e mestolo. Su Amazon.de."
+      }
     },
     "rentner-2027": {
-      "en": {"product": "Sweatshirt", "quip": "Every day is Saturday now.", "summary": "A retro deck chair in the sun for retiring in 2027.",
-        "body": ["A retro deck chair under the sun and the German words for Retiree 2027: finally off work for good.", "For the last day at work, the office farewell party and everyone counting the days to retirement."],
+      "en": {
+        "product": "Sweatshirt",
+        "quip": "Every day is Saturday now.",
+        "summary": "A retro deck chair in the sun for retiring in 2027.",
+        "body": [
+          "A retro deck chair under the sun and the German words for Retiree 2027: finally off work for good.",
+          "For the last day at work, the office farewell party and everyone counting the days to retirement."
+        ],
         "alt": "Older man wearing a grey Rentner 2027 sweatshirt with a deck chair and sun",
-        "seo_title": "Rentner 2027 Sweatshirt | Funny Retirement 2027 Jumper", "seo_desc": "Funny retirement jumper with a retro deck chair and sun: Rentner 2027 means Retiree 2027. For the last day at work and the farewell party. On Amazon.de."},
-      "it": {"product": "Felpa", "quip": "Da oggi è sempre sabato.", "summary": "Una sdraio retro al sole per chi va in pensione nel 2027.",
-        "body": ["Una sdraio retro sotto il sole e la scritta tedesca Rentner 2027, cioè pensionato 2027: finalmente libero per sempre.", "Per l'ultimo giorno di lavoro, la festa d'addio in ufficio e chi conta i giorni fino alla pensione."],
+        "seo_title": "Rentner 2027 Sweatshirt | Funny Retirement 2027 Jumper",
+        "seo_desc": "Funny retirement jumper with a retro deck chair and sun: Rentner 2027 means Retiree 2027. For the last day at work and the farewell party. On Amazon.de."
+      },
+      "it": {
+        "product": "Felpa",
+        "quip": "Da oggi è sempre sabato.",
+        "summary": "Una sdraio retro al sole per chi va in pensione nel 2027.",
+        "body": [
+          "Una sdraio retro sotto il sole e la scritta tedesca Rentner 2027, cioè pensionato 2027: finalmente libero per sempre.",
+          "Per l'ultimo giorno di lavoro, la festa d'addio in ufficio e chi conta i giorni fino alla pensione."
+        ],
         "alt": "Uomo anziano con felpa grigia Rentner 2027 con sdraio e sole",
-        "seo_title": "Rentner 2027 Felpa | Felpa Divertente Pensione 2027", "seo_desc": "Felpa divertente per la pensione con sdraio retro e sole: Rentner 2027 significa pensionato 2027. Per l'ultimo giorno di lavoro. Su Amazon.de."}
+        "seo_title": "Rentner 2027 Felpa | Felpa Divertente Pensione 2027",
+        "seo_desc": "Felpa divertente per la pensione con sdraio retro e sole: Rentner 2027 significa pensionato 2027. Per l'ultimo giorno di lavoro. Su Amazon.de."
+      }
     },
     "abi-2027": {
-      "en": {"product": "T-shirt", "quip": "The bell rings. For us, one last time.", "summary": "A red retro school bell: the very last ring.",
-        "body": ["A red retro school bell with ABI and 2027. Abi is short for Abitur, the German school-leaving exam.", "Big and readable so the whole year group can wear the same look: theme week, last school day pranks, prom and graduation."],
+      "en": {
+        "product": "T-shirt",
+        "quip": "The bell rings. For us, one last time.",
+        "summary": "A red retro school bell: the very last ring.",
+        "body": [
+          "A red retro school bell with ABI and 2027. Abi is short for Abitur, the German school-leaving exam.",
+          "Big and readable so the whole year group can wear the same look: theme week, last school day pranks, prom and graduation."
+        ],
         "alt": "Student wearing a light blue Abi 2027 t-shirt with a red school bell",
-        "seo_title": "Abi 2027 T-Shirt | Class of 2027 Shirt with Retro School Bell", "seo_desc": "Abi 2027 shirt with a red retro school bell for the German class of 2027: theme week, prom and the last school day. On Amazon.de."},
-      "it": {"product": "T-shirt", "quip": "Suona la campanella. Per noi, l'ultima volta.", "summary": "Una campanella retro rossa: l'ultimo suono.",
-        "body": ["Una campanella scolastica retro rossa con ABI e 2027. Abi sta per Abitur, la maturità tedesca.", "Grande e leggibile, perché tutta la classe possa indossarla: settimana a tema, ultimo giorno di scuola e ballo di fine anno."],
+        "seo_title": "Abi 2027 T-Shirt | Class of 2027 Shirt with Retro School Bell",
+        "seo_desc": "Abi 2027 shirt with a red retro school bell for the German class of 2027: theme week, prom and the last school day. On Amazon.de."
+      },
+      "it": {
+        "product": "T-shirt",
+        "quip": "Suona la campanella. Per noi, l'ultima volta.",
+        "summary": "Una campanella retro rossa: l'ultimo suono.",
+        "body": [
+          "Una campanella scolastica retro rossa con ABI e 2027. Abi sta per Abitur, la maturità tedesca.",
+          "Grande e leggibile, perché tutta la classe possa indossarla: settimana a tema, ultimo giorno di scuola e ballo di fine anno."
+        ],
         "alt": "Studente con t-shirt azzurra Abi 2027 con campanella rossa",
-        "seo_title": "Abi 2027 T-shirt | Maglietta Maturità 2027 con Campanella", "seo_desc": "Maglietta Abi 2027 con campanella retro rossa per i maturandi tedeschi del 2027. Disponibile su Amazon.de."}
+        "seo_title": "Abi 2027 T-shirt | Maglietta Maturità 2027 con Campanella",
+        "seo_desc": "Maglietta Abi 2027 con campanella retro rossa per i maturandi tedeschi del 2027. Disponibile su Amazon.de."
+      }
     },
     "objection-im-in-mock-trial": {
-      "de": {"product": "T-Shirt", "quip": "Einspruch stattgegeben. Outfit genehmigt.", "summary": "Ein grüner Aktenordner mit OBJECTION! Reiter.",
-        "body": ["Ein grüner Aktenordner mit OBJECTION! Reiter sagt alles: Wochenenden bei Wettbewerben, Abende über den Akten.", "Für Mock Trial Teams an Schulen und Unis, Anwälte, Zeugen und die Lehrer, die das Team trainieren."],
+      "de": {
+        "product": "T-Shirt",
+        "quip": "Einspruch stattgegeben. Outfit genehmigt.",
+        "summary": "Ein grüner Aktenordner mit OBJECTION! Reiter.",
+        "body": [
+          "Ein grüner Aktenordner mit OBJECTION! Reiter sagt alles: Wochenenden bei Wettbewerben, Abende über den Akten.",
+          "Für Mock Trial Teams an Schulen und Unis, Anwälte, Zeugen und die Lehrer, die das Team trainieren."
+        ],
         "alt": "Schüler in schwarzem T-Shirt mit Aktenordner und dem Spruch Objection! I'm in mock trial",
-        "seo_title": "Objection! I'm In Mock Trial T-Shirt | Lustiges Moot Court Shirt", "seo_desc": "Lustiges Mock Trial Shirt mit grünem Aktenordner und OBJECTION! Reiter. Für Schul- und Uni-Teams und Trainer. Erhältlich auf Amazon.com."},
-      "it": {"product": "T-shirt", "quip": "Obiezione accolta. Outfit approvato.", "summary": "Un raccoglitore verde con la linguetta OBJECTION!",
-        "body": ["Un raccoglitore verde con la linguetta OBJECTION! dice tutto: weekend in gara e serate sui fascicoli.", "Per le squadre di processo simulato di scuole e università, avvocati, testimoni e allenatori."],
+        "seo_title": "Objection! I'm In Mock Trial T-Shirt | Lustiges Moot Court Shirt",
+        "seo_desc": "Lustiges Mock Trial Shirt mit grünem Aktenordner und OBJECTION! Reiter. Für Schul- und Uni-Teams und Trainer. Erhältlich auf Amazon.com."
+      },
+      "it": {
+        "product": "T-shirt",
+        "quip": "Obiezione accolta. Outfit approvato.",
+        "summary": "Un raccoglitore verde con la linguetta OBJECTION!",
+        "body": [
+          "Un raccoglitore verde con la linguetta OBJECTION! dice tutto: weekend in gara e serate sui fascicoli.",
+          "Per le squadre di processo simulato di scuole e università, avvocati, testimoni e allenatori."
+        ],
         "alt": "Studente con t-shirt nera con raccoglitore e la scritta Objection! I'm in mock trial",
-        "seo_title": "Objection! I'm In Mock Trial T-shirt | Maglietta Processo Simulato", "seo_desc": "Maglietta divertente per il processo simulato con raccoglitore verde e linguetta OBJECTION!. Disponibile su Amazon.com."}
+        "seo_title": "Objection! I'm In Mock Trial T-shirt | Maglietta Processo Simulato",
+        "seo_desc": "Maglietta divertente per il processo simulato con raccoglitore verde e linguetta OBJECTION!. Disponibile su Amazon.com."
+      }
     },
     "cupid-missed": {
-      "de": {"product": "Sweatshirt", "quip": "Amors Zielen: miserabel. Mein Wochenende: super.", "summary": "Groovige Schrift und ein Herzpfeil, der knapp vorbeifliegt.",
-        "body": ["Retro Schrift im 70er-Stil mit einem Herzpfeil, der einfach vorbeifliegt. Amor hat verfehlt, und das ist völlig okay.", "Für den 14. Februar, Galentine's Abende, Single-Partys oder einen gemütlichen Abend ganz nach eigenem Geschmack."],
+      "de": {
+        "product": "Sweatshirt",
+        "quip": "Amors Zielen: miserabel. Mein Wochenende: super.",
+        "summary": "Groovige Schrift und ein Herzpfeil, der knapp vorbeifliegt.",
+        "body": [
+          "Retro Schrift im 70er-Stil mit einem Herzpfeil, der einfach vorbeifliegt. Amor hat verfehlt, und das ist völlig okay.",
+          "Für den 14. Februar, Galentine's Abende, Single-Partys oder einen gemütlichen Abend ganz nach eigenem Geschmack."
+        ],
         "alt": "Frau in schwarzem Anti-Valentinstag Sweatshirt mit dem Spruch Cupid missed und Herzpfeil",
-        "seo_title": "Cupid Missed Sweatshirt | Lustiger Anti Valentinstag Pullover", "seo_desc": "Lustiger Anti-Valentinstag Pullover mit Retro Schrift und vorbeifliegendem Herzpfeil. Für glückliche Singles. Auf Amazon.co.uk."},
-      "it": {"product": "Felpa", "quip": "La mira di Cupido: pessima. Il mio weekend: ottimo.", "summary": "Scritta groovy e una freccia a cuore che vola via.",
-        "body": ["Scritta retro anni Settanta con una freccia a cuore che passa oltre. Cupido ha mancato il bersaglio, e va benissimo così.", "Per il 14 febbraio, le serate tra amiche, le feste per single o una serata tranquilla a modo tuo."],
+        "seo_title": "Cupid Missed Sweatshirt | Lustiger Anti Valentinstag Pullover",
+        "seo_desc": "Lustiger Anti-Valentinstag Pullover mit Retro Schrift und vorbeifliegendem Herzpfeil. Für glückliche Singles. Auf Amazon.co.uk."
+      },
+      "it": {
+        "product": "Felpa",
+        "quip": "La mira di Cupido: pessima. Il mio weekend: ottimo.",
+        "summary": "Scritta groovy e una freccia a cuore che vola via.",
+        "body": [
+          "Scritta retro anni Settanta con una freccia a cuore che passa oltre. Cupido ha mancato il bersaglio, e va benissimo così.",
+          "Per il 14 febbraio, le serate tra amiche, le feste per single o una serata tranquilla a modo tuo."
+        ],
         "alt": "Donna con felpa nera anti San Valentino con la scritta Cupid missed e freccia a cuore",
-        "seo_title": "Cupid Missed Felpa | Felpa Divertente Anti San Valentino", "seo_desc": "Felpa divertente anti San Valentino con scritta retro e freccia a cuore che manca il bersaglio. Per single felici. Su Amazon.co.uk."}
+        "seo_title": "Cupid Missed Felpa | Felpa Divertente Anti San Valentino",
+        "seo_desc": "Felpa divertente anti San Valentino con scritta retro e freccia a cuore che manca il bersaglio. Per single felici. Su Amazon.co.uk."
+      }
+    },
+    "3-darts-0-points": {
+      "de": {
+        "product": "T-Shirt",
+        "quip": "Dreimal ins Holz. Das nenne ich konstant.",
+        "summary": "Eine Dartscheibe im Comic-Stil und drei Pfeile, alle daneben.",
+        "body": [
+          "Drei Pfeile geworfen, drei Pfeile im Holz, null Punkte auf der Tafel.",
+          "Für alle, die auf die Triple 20 zielen, den Rand treffen und trotzdem noch ein Leg spielen wollen."
+        ],
+        "seo_title": "3 Darts. 0 Points. Lustiges Darts T-Shirt für Danebenwerfer",
+        "seo_desc": "Eine Dartscheibe im Comic-Stil und drei Pfeile, alle daneben. Für alle, die auf die Triple 20 zielen, den Rand treffen und trotzdem noch ein Leg spielen…"
+      },
+      "it": {
+        "product": "T-shirt",
+        "quip": "Tre volte nel legno. Questa è costanza.",
+        "summary": "Un bersaglio in stile fumetto con tre freccette, tutte fuori.",
+        "body": [
+          "Tre freccette lanciate, tre nel legno, zero punti sul tabellone.",
+          "Per chi mira al triplo 20, prende il bordo e chiede comunque un'altra partita."
+        ],
+        "seo_title": "3 Darts. 0 Points. T-Shirt Divertente Freccette",
+        "seo_desc": "Un bersaglio in stile fumetto con tre freccette, tutte fuori. Per chi mira al triplo 20, prende il bordo e chiede comunque un'altra partita."
+      }
+    },
+    "the-last-piece-is-missing": {
+      "de": {
+        "product": "T-Shirt",
+        "quip": "Keiner geht, bis ich es gefunden habe.",
+        "summary": "Eine Lupe sucht im Puzzle nach der einen leeren Stelle.",
+        "body": [
+          "999 Teile auf dem Tisch und ein Loch in der Mitte. Der englische Spruch heißt: Das letzte Teil fehlt, und ich nehme das persönlich.",
+          "Für alle, die zuerst die Randteile sortieren und zweimal unter dem Sofa nachsehen."
+        ],
+        "seo_title": "The Last Piece Is Missing Lustiges Puzzle T-Shirt",
+        "seo_desc": "Eine Lupe sucht im Puzzle nach der einen leeren Stelle. Für alle, die zuerst die Randteile sortieren und zweimal unter dem Sofa nachsehen."
+      },
+      "it": {
+        "product": "T-shirt",
+        "quip": "Nessuno esce finché non lo trovo.",
+        "summary": "Una lente d'ingrandimento cerca l'unico spazio vuoto del puzzle.",
+        "body": [
+          "999 pezzi sul tavolo e un buco nel mezzo. La frase inglese significa: manca l'ultimo pezzo e la prendo sul personale.",
+          "Per chi comincia sempre dai bordi e controlla due volte sotto il divano."
+        ],
+        "seo_title": "The Last Piece Is Missing T-Shirt Divertente Puzzle",
+        "seo_desc": "Una lente d'ingrandimento cerca l'unico spazio vuoto del puzzle. Per chi comincia sempre dai bordi e controlla due volte sotto il divano."
+      }
+    },
+    "in-for-the-dip-here-for-the-tea": {
+      "de": {
+        "product": "Sweatshirt",
+        "quip": "Das Wasser ist herrlich. Gelogen.",
+        "summary": "Eine Bommelmütze auf einer dampfenden Teetasse, die Schwimmbrille am Henkel.",
+        "body": [
+          "Bommelmütze, Schwimmbrille und der wahre Grund fürs Eisbaden: der Tee danach. Der Spruch heißt: Rein zum Baden, hier für den Tee.",
+          "Für Eisbader, Seeschwimmer und alle, die nach dem Neujahrsschwimmen eine Tasse in der Hand brauchen."
+        ],
+        "seo_title": "In For The Dip, Here For The Tea Sweatshirt für Eisbader",
+        "seo_desc": "Eine Bommelmütze auf einer dampfenden Teetasse, die Schwimmbrille am Henkel. Für Eisbader, Seeschwimmer und alle, die nach dem Neujahrsschwimmen eine Tasse…"
+      },
+      "it": {
+        "product": "Felpa",
+        "quip": "L'acqua è bellissima. Non è vero.",
+        "summary": "Un berretto col pompon su una tazza di tè fumante, gli occhialini appesi al manico.",
+        "body": [
+          "Berretto, occhialini e il vero motivo per entrare in acqua: il tè caldo dopo. La frase significa: dentro per il tuffo, qui per il tè.",
+          "Per chi nuota al freddo, dal bagno di Capodanno alle mattine d'inverno al lago."
+        ],
+        "seo_title": "In For The Dip, Here For The Tea Felpa Nuoto in Acque Fredde",
+        "seo_desc": "Un berretto col pompon su una tazza di tè fumante, gli occhialini appesi al manico."
+      }
+    },
+    "our-team-name-was-better-than-our-score": {
+      "de": {
+        "product": "Sweatshirt",
+        "quip": "Der Teamname war unser Höhepunkt.",
+        "summary": "Eine Siegerrosette mit Bändern und der Holzlöffel für den letzten Platz.",
+        "body": [
+          "Zwanzig Minuten für einen genialen Teamnamen, dann letzter Platz. Der Spruch heißt: Unser Teamname war besser als unser Ergebnis.",
+          "In England bekommt der Letzte den Holzlöffel. Für Kneipenquiz-Teams, denen die Antwort immer erst nach der Abgabe einfällt."
+        ],
+        "seo_title": "Our Team Name Was Better Than Our Score Kneipenquiz Sweatshirt",
+        "seo_desc": "Eine Siegerrosette mit Bändern und der Holzlöffel für den letzten Platz. In England bekommt der Letzte den Holzlöffel."
+      },
+      "it": {
+        "product": "Felpa",
+        "quip": "Il nome della squadra è stato il momento migliore.",
+        "summary": "Una coccarda con i nastri e il cucchiaio di legno per gli ultimi.",
+        "body": [
+          "Venti minuti per un nome geniale, poi l'ultimo posto. La frase significa: il nome della squadra era meglio del punteggio.",
+          "In Inghilterra il cucchiaio di legno va a chi arriva ultimo. Per chi ricorda la risposta appena consegnato il foglio."
+        ],
+        "seo_title": "Our Team Name Was Better Than Our Score Felpa Pub Quiz",
+        "seo_desc": "Una coccarda con i nastri e il cucchiaio di legno per gli ultimi. In Inghilterra il cucchiaio di legno va a chi arriva ultimo."
+      }
+    },
+    "sieben-meter-bis-zum-kuehlschrank": {
+      "en": {
+        "product": "T-shirt",
+        "quip": "Half time. I'm on the squad.",
+        "summary": "A man in a bathrobe takes a seven-metre throw at an open fridge.",
+        "body": [
+          "A run-up in a bathrobe, a seven-metre throw and a sandwich in goal. The German line means: seven metres to the fridge, safely converted.",
+          "For handball fans who follow every match from the best seat in the living room."
+        ],
+        "seo_title": "Sieben Meter bis zum Kühlschrank Funny German Handball T-Shirt",
+        "seo_desc": "A man in a bathrobe takes a seven-metre throw at an open fridge. For handball fans who follow every match from the best seat in the living room."
+      },
+      "it": {
+        "product": "T-shirt",
+        "quip": "Intervallo. Adesso tocca a me.",
+        "summary": "Un uomo in accappatoio tira un sette metri verso il frigo aperto.",
+        "body": [
+          "Rincorsa in accappatoio, tiro dai sette metri e un panino in porta. La frase tedesca significa: sette metri fino al frigo, trasformati senza problemi.",
+          "Per i tifosi di pallamano che seguono ogni partita dal divano."
+        ],
+        "seo_title": "Sieben Meter bis zum Kühlschrank T-Shirt Pallamano",
+        "seo_desc": "Un uomo in accappatoio tira un sette metri verso il frigo aperto. Per i tifosi di pallamano che seguono ogni partita dal divano."
+      }
+    },
+    "le-foot-cest-du-theatre": {
+      "de": {
+        "product": "T-Shirt",
+        "quip": "Wir fallen auch hin. Aber wir stehen wieder auf.",
+        "summary": "Ein weinender Fußballer am roten Vorhang, eine Handballerin mitten im Sprungwurf.",
+        "body": [
+          "Links ein Fußballer in Tränen vor dem Theatervorhang, rechts eine Handballerin im Sprungwurf.",
+          "Der französische Spruch heißt: Fußball ist Theater, Handball ist Sport. Ein freundlicher Seitenhieb für Verein, Trainer und Fußballfreunde."
+        ],
+        "seo_title": "Le foot, c'est du théâtre Lustiges Handball T-Shirt",
+        "seo_desc": "Ein weinender Fußballer am roten Vorhang, eine Handballerin mitten im Sprungwurf. Der französische Spruch heißt: Fußball ist Theater, Handball ist Sport."
+      },
+      "it": {
+        "product": "T-shirt",
+        "quip": "Cadiamo anche noi. Poi ci rialziamo.",
+        "summary": "Un calciatore in lacrime davanti al sipario, una giocatrice di pallamano in volo.",
+        "body": [
+          "A sinistra un calciatore piange davanti al sipario rosso, a destra una giocatrice di pallamano sta già tirando.",
+          "La frase francese significa: il calcio è teatro, la pallamano è sport. Una presa in giro amichevole per gli amici tifosi di calcio."
+        ],
+        "seo_title": "Le foot, c'est du théâtre T-Shirt Divertente Pallamano",
+        "seo_desc": "Un calciatore in lacrime davanti al sipario, una giocatrice di pallamano in volo. La frase francese significa: il calcio è teatro, la pallamano è sport."
+      }
+    },
+    "befestigte-wege-sind-fuer-anfaenger": {
+      "en": {
+        "product": "Sweatshirt",
+        "quip": "I took the shortcut. It took four hours.",
+        "summary": "A smooth road on the left, a gravel bike on the dirt track on the right.",
+        "body": [
+          "Two ways up the same mountain, and the bike is on the muddy one. The German line means: paved roads are for beginners.",
+          "For gravel riders and bikepackers who come home with half the track on their back."
+        ],
+        "seo_title": "Befestigte Wege sind für Anfänger Funny Gravel Bike Jumper",
+        "seo_desc": "A smooth road on the left, a gravel bike on the dirt track on the right. For gravel riders and bikepackers who come home with half the track on their back."
+      },
+      "it": {
+        "product": "Felpa",
+        "quip": "Ho preso la scorciatoia. Quattro ore.",
+        "summary": "A sinistra la strada, a destra la gravel sullo sterrato.",
+        "body": [
+          "Due modi per salire sulla stessa montagna, e la bici è su quello pieno di fango. La frase tedesca significa: le strade asfaltate sono per principianti.",
+          "Per chi ama gravel e bikepacking e torna a casa con mezzo sentiero sulla schiena."
+        ],
+        "seo_title": "Befestigte Wege sind für Anfänger Felpa Gravel",
+        "seo_desc": "A sinistra la strada, a destra la gravel sullo sterrato. Per chi ama gravel e bikepacking e torna a casa con mezzo sentiero sulla schiena."
+      }
+    },
+    "keine-sorge-der-fi-fliegt-zuerst": {
+      "en": {
+        "product": "Sweatshirt",
+        "quip": "Relax. I've done this once before.",
+        "summary": "A big circuit breaker with a red switch, just about to trip.",
+        "body": [
+          "FI is the German name for the breaker that cuts the power before anything happens. The line means: don't worry, the breaker trips first.",
+          "For electricians, apprentices and colleagues who have heard every joke about being under tension."
+        ],
+        "seo_title": "Keine Sorge, der FI fliegt zuerst Funny German Electrician Jumper",
+        "seo_desc": "A big circuit breaker with a red switch, just about to trip. For electricians, apprentices and colleagues who have heard every joke about being under tension."
+      },
+      "it": {
+        "product": "Felpa",
+        "quip": "Tranquillo. L'ho già fatto una volta.",
+        "summary": "Un grande interruttore salvavita con la leva rossa, pronto a scattare.",
+        "body": [
+          "FI è il nome tedesco del salvavita. La frase significa: niente paura, prima scatta il salvavita.",
+          "Per elettricisti, apprendisti e colleghi che restano calmi anche sotto tensione."
+        ],
+        "seo_title": "Keine Sorge, der FI fliegt zuerst Felpa Elettricista",
+        "seo_desc": "Un grande interruttore salvavita con la leva rossa, pronto a scattare. Per elettricisti, apprendisti e colleghi che restano calmi anche sotto tensione."
+      }
+    },
+    "lunica-sveglia-che-amo": {
+      "en": {
+        "product": "Sweatshirt",
+        "quip": "Three in the morning. Best sound in the world.",
+        "summary": "A bite alarm going off at night, with a rod, a reel and the moon.",
+        "body": [
+          "The only alarm a carp angler jumps out of bed for. The Italian line means: the only alarm clock I love.",
+          "It is also a pun: amo is Italian for both 'I love' and 'fishing hook'."
+        ],
+        "seo_title": "L'unica sveglia che amo Funny Italian Carp Fishing Jumper",
+        "seo_desc": "A bite alarm going off at night, with a rod, a reel and the moon. It is also a pun: amo is Italian for both 'I love' and 'fishing hook'."
+      },
+      "de": {
+        "product": "Sweatshirt",
+        "quip": "Drei Uhr nachts. Das schönste Geräusch der Welt.",
+        "summary": "Ein Bissanzeiger schlägt nachts Alarm, dazu Rute, Rolle und Mond.",
+        "body": [
+          "Der einzige Alarm, für den Karpfenangler von der Liege springen. Der Spruch heißt: Der einzige Wecker, den ich liebe.",
+          "Und ein Wortspiel: amo heißt auf Italienisch „ich liebe“ und auch „Angelhaken“."
+        ],
+        "seo_title": "L'unica sveglia che amo Sweatshirt für Karpfenangler",
+        "seo_desc": "Ein Bissanzeiger schlägt nachts Alarm, dazu Rute, Rolle und Mond. Und ein Wortspiel: amo heißt auf Italienisch „ich liebe“ und auch „Angelhaken“."
+      }
+    },
+    "futuro-papa-2027": {
+      "en": {
+        "product": "T-shirt",
+        "quip": "I have news. And cake.",
+        "summary": "Retro lettering above a big panettone with one slice already gone.",
+        "body": [
+          "The Italian way to break the news: Futuro Papà 2027 means dad to be in 2027, served with a panettone.",
+          "For the photo under the tree, the family dinner or the New Year toast."
+        ],
+        "seo_title": "Futuro Papà 2027 Italian Dad To Be T-Shirt",
+        "seo_desc": "Retro lettering above a big panettone with one slice already gone. For the photo under the tree, the family dinner or the New Year toast."
+      },
+      "de": {
+        "product": "T-Shirt",
+        "quip": "Ich hab Neuigkeiten. Und Kuchen.",
+        "summary": "Retro-Schrift über einem großen Panettone, ein Stück fehlt schon.",
+        "body": [
+          "So verkündet man es auf Italienisch: Futuro Papà 2027 heißt werdender Papa 2027, serviert mit Panettone.",
+          "Für das Foto unterm Baum, das Familienessen oder das Anstoßen an Silvester."
+        ],
+        "seo_title": "Futuro Papà 2027 T-Shirt für werdende Väter",
+        "seo_desc": "Retro-Schrift über einem großen Panettone, ein Stück fehlt schon. Für das Foto unterm Baum, das Familienessen oder das Anstoßen an Silvester."
+      }
+    },
+    "futuro-nonno-2027": {
+      "en": {
+        "product": "Sweatshirt",
+        "quip": "I've been promoted.",
+        "summary": "An open box with two tiny knitted booties, red ribbons and stars.",
+        "body": [
+          "Futuro Nonno 2027 means grandad to be in 2027. One look at the booties and he will understand.",
+          "For the family dinner where somebody opens a box and everybody goes quiet."
+        ],
+        "seo_title": "Futuro Nonno 2027 Italian Grandad To Be Jumper",
+        "seo_desc": "An open box with two tiny knitted booties, red ribbons and stars. For the family dinner where somebody opens a box and everybody goes quiet."
+      },
+      "de": {
+        "product": "Sweatshirt",
+        "quip": "Ich wurde befördert.",
+        "summary": "Eine offene Schachtel mit zwei gestrickten Babyschühchen, roten Bändern und Sternen.",
+        "body": [
+          "Futuro Nonno 2027 heißt werdender Opa 2027. Ein Blick auf die Schühchen, und er weiß Bescheid.",
+          "Für das Familienessen, bei dem jemand eine Schachtel öffnet und alle still werden."
+        ],
+        "seo_title": "Futuro Nonno 2027 Sweatshirt für werdende Opas",
+        "seo_desc": "Eine offene Schachtel mit zwei gestrickten Babyschühchen, roten Bändern und Sternen."
+      }
+    },
+    "solo-un-partido-mas": {
+      "de": {
+        "product": "T-Shirt",
+        "quip": "Das Essen kann warten. Meine Knie auch.",
+        "summary": "Ein roter Padelschläger voller Strichlisten, dazu Ball und große Buchstaben.",
+        "body": [
+          "Elf Spiele sind in den Schläger geritzt, und der spanische Spruch heißt: Nur noch ein Spiel.",
+          "Für Padelspieler, die den nächsten Platz buchen, bevor sie vom ersten runter sind."
+        ],
+        "seo_title": "Solo un partido más Lustiges Padel T-Shirt",
+        "seo_desc": "Ein roter Padelschläger voller Strichlisten, dazu Ball und große Buchstaben. Für Padelspieler, die den nächsten Platz buchen, bevor sie vom ersten runter…"
+      },
+      "it": {
+        "product": "T-shirt",
+        "quip": "La cena può aspettare. Le ginocchia anche.",
+        "summary": "Una racchetta da padel rossa piena di tacche, con pallina e lettere grandi.",
+        "body": [
+          "Undici partite segnate sulla racchetta, e la frase spagnola dice: solo un'altra partita.",
+          "Per chi prenota il campo successivo prima di uscire da quello di adesso."
+        ],
+        "seo_title": "Solo un partido más T-Shirt Divertente Padel",
+        "seo_desc": "Una racchetta da padel rossa piena di tacche, con pallina e lettere grandi. Per chi prenota il campo successivo prima di uscire da quello di adesso."
+      }
+    },
+    "enroco-luego-existo": {
+      "de": {
+        "product": "T-Shirt",
+        "quip": "Gib mir eine Minute. Oder vierzig.",
+        "summary": "Turm und König im Pop-Art-Stil, mitten in der Rochade.",
+        "body": [
+          "Ich rochiere, also bin ich: der berühmteste Satz der Philosophie in der Schachversion, auf Spanisch.",
+          "Für Vereinsspieler, Blitzsüchtige und alle, die hinter einer Bauernmauer besser denken."
+        ],
+        "seo_title": "Enroco, luego existo Lustiges Schach T-Shirt",
+        "seo_desc": "Turm und König im Pop-Art-Stil, mitten in der Rochade. Für Vereinsspieler, Blitzsüchtige und alle, die hinter einer Bauernmauer besser denken."
+      },
+      "it": {
+        "product": "T-shirt",
+        "quip": "Dammi un minuto. O quaranta.",
+        "summary": "Torre e re in stile pop art, nel pieno dell'arrocco.",
+        "body": [
+          "Arrocco, dunque sono: la frase più famosa della filosofia in versione scacchi, in spagnolo.",
+          "Per chi gioca al circolo, chi vive di blitz e chi pensa meglio dietro un muro di pedoni."
+        ],
+        "seo_title": "Enroco, luego existo T-Shirt Divertente Scacchi",
+        "seo_desc": "Torre e re in stile pop art, nel pieno dell'arrocco. Per chi gioca al circolo, chi vive di blitz e chi pensa meglio dietro un muro di pedoni."
+      }
+    },
+    "solo-madrugo-para-el-airsoft": {
+      "de": {
+        "product": "T-Shirt",
+        "quip": "Montag, 7 Uhr: nein. Sonntag, 5 Uhr: bereit.",
+        "summary": "Eine dampfende Tasse und eine Schutzmaske mit Brille, kurz vor Sonnenaufgang.",
+        "body": [
+          "Unter der Woche ist der Wecker der Feind, am Sonntag ein Teamkollege. Der Spruch heißt: Früh aufstehen? Nur für Airsoft.",
+          "Kaffee, Schutzmaske und Wald im Morgengrauen. Keine Waffen auf dem Shirt."
+        ],
+        "seo_title": "Solo madrugo para el airsoft Lustiges Airsoft T-Shirt",
+        "seo_desc": "Eine dampfende Tasse und eine Schutzmaske mit Brille, kurz vor Sonnenaufgang. Kaffee, Schutzmaske und Wald im Morgengrauen. Keine Waffen auf dem Shirt."
+      },
+      "it": {
+        "product": "T-shirt",
+        "quip": "Lunedì alle 7: no. Domenica alle 5: pronto.",
+        "summary": "Una tazza fumante e una maschera con occhiali, poco prima dell'alba.",
+        "body": [
+          "Tutta la settimana la sveglia è il nemico, la domenica è una compagna di squadra. La frase significa: mi sveglio presto solo per il softair.",
+          "Caffè, maschera protettiva e bosco all'alba. Nessuna arma sulla maglietta."
+        ],
+        "seo_title": "Solo madrugo para el airsoft T-Shirt Softair Divertente",
+        "seo_desc": "Una tazza fumante e una maschera con occhiali, poco prima dell'alba. Caffè, maschera protettiva e bosco all'alba. Nessuna arma sulla maglietta."
+      }
+    },
+    "je-parle-couramment-abeille": {
+      "de": {
+        "product": "T-Shirt",
+        "quip": "Die haben angefangen.",
+        "summary": "Ein Bienenstock aus Holz, der spricht, mit Bienen und Blumen ringsum.",
+        "body": [
+          "Aus dem Bienenstock kommen drei Sprechblasen, zusammen sagen sie auf Französisch: Ich spreche fließend Biene.",
+          "Für Hobbyimker, die sich mit ihren Bienen besser unterhalten als mit den Nachbarn."
+        ],
+        "seo_title": "Je parle couramment abeille Lustiges Imker T-Shirt",
+        "seo_desc": "Ein Bienenstock aus Holz, der spricht, mit Bienen und Blumen ringsum. Für Hobbyimker, die sich mit ihren Bienen besser unterhalten als mit den Nachbarn."
+      },
+      "it": {
+        "product": "T-shirt",
+        "quip": "Hanno cominciato loro.",
+        "summary": "Un'arnia di legno che parla, con api e fiori tutto intorno.",
+        "body": [
+          "Dall'arnia escono tre fumetti che insieme dicono in francese: parlo correntemente l'ape.",
+          "Per apicoltori per passione che parlano più volentieri con le api che con i vicini."
+        ],
+        "seo_title": "Je parle couramment abeille T-Shirt Apicoltore Divertente",
+        "seo_desc": "Un'arnia di legno che parla, con api e fiori tutto intorno. Per apicoltori per passione che parlano più volentieri con le api che con i vicini."
+      }
+    },
+    "si-on-perd-a-la-belote": {
+      "de": {
+        "product": "Sweatshirt",
+        "quip": "Ich habe perfekt gespielt. Frag nur nicht meinen Partner.",
+        "summary": "Drei Spielkarten auf einem Bistrotisch mit karierter Decke.",
+        "body": [
+          "Belote ist das beliebteste Kartenspiel Frankreichs, gespielt zu zweit gegen zwei. Der Spruch heißt: Wenn wir beim Belote verlieren, ist mein Partner schuld.",
+          "Für Kartenspieler im Café, im Verein oder am Familientisch."
+        ],
+        "seo_title": "Si on perd à la belote Lustiges Kartenspieler Sweatshirt",
+        "seo_desc": "Drei Spielkarten auf einem Bistrotisch mit karierter Decke. Für Kartenspieler im Café, im Verein oder am Familientisch."
+      },
+      "it": {
+        "product": "Felpa",
+        "quip": "Ho giocato benissimo. Non chiedete al mio compagno.",
+        "summary": "Tre carte da gioco su un tavolino da bistrot con la tovaglia a quadri.",
+        "body": [
+          "La belote è il gioco di carte a coppie più amato in Francia. La frase significa: se perdiamo a belote è colpa del mio compagno.",
+          "Per chi gioca a carte al bar, al circolo o in famiglia, dove nessuno perde mai da solo."
+        ],
+        "seo_title": "Si on perd à la belote Felpa Divertente Giocatore di Carte",
+        "seo_desc": "Tre carte da gioco su un tavolino da bistrot con la tovaglia a quadri. Per chi gioca a carte al bar, al circolo o in famiglia, dove nessuno perde mai da solo."
+      }
     }
   },
   "niches": {
-    "darts": {"en": {"name": "Darts", "title": "Funny darts jumpers and shirts"}, "de": {"name": "Darts", "title": "Lustige Darts Pullover und Shirts", "intro": "Für Ligaspieler, Kneipenhelden und alle, die beim Fernsehen \"One hundred and eighty!\" rufen. Retro Darts Motive für die Wintersaison.", "more": "Unsere Darts Motive kommen direkt von der Scheibe: Maximum, Triple 20 und der Kumpel, der nur für die großen Würfe auftaucht.", "seo_title": "Lustige Darts Pullover und Shirts | Darts Geschenke", "seo_desc": "Lustige Darts Pullover und Shirts für Ligaspieler und Darts Fans: originelle Retro Motive für die Wintersaison."},
-      "it": {"name": "Freccette", "title": "Felpe e magliette divertenti per freccette", "intro": "Per chi gioca in campionato al pub e per i fan delle freccette. Design retro per la stagione invernale.", "more": "I nostri design nascono dalle battute che si sentono davvero davanti al bersaglio: il 180, il triplo venti e l'amico che arriva solo per i tiri migliori.", "seo_title": "Felpe e Magliette Freccette Divertenti | Regali Darts", "seo_desc": "Felpe e magliette divertenti per giocatori di freccette: design retro originali per la stagione invernale."}},
-    "airsoft": {"de": {"name": "Airsoft", "title": "Lustige Airsoft Shirts", "intro": "Matsch an den Stiefeln, Kaffee in der Thermoskanne, Pizza nach der letzten Runde. Lustige Motive für Wochenendspieler und Airsoft Papas. Keine Waffen auf den Shirts, nur der Spaß am Hobby.", "more": "Unsere Airsoft Motive feiern alles rund ums Spiel: die schlammigen Stiefel, die Kaffeepause und die Pizza mit dem Team.", "seo_title": "Lustige Airsoft Shirts | T-Shirts für Spieler und Papas", "seo_desc": "Lustige Airsoft Shirts für Wochenendspieler und Airsoft Papas. Originelle Motive ohne Waffen, nur der Spaß am Spieltag."},
-      "it": {"name": "Softair", "title": "Magliette softair divertenti", "intro": "Fango sugli anfibi, caffè nel thermos, pizza dopo l'ultimo round. Design divertenti per chi gioca a softair nel weekend e per i papà softgunner. Nessuna arma sulle magliette, solo il divertimento.", "more": "I nostri design softair celebrano tutto ciò che c'è intorno al gioco: gli anfibi infangati, la pausa caffè e la pizza con la squadra.", "seo_title": "Magliette Softair Divertenti | T-shirt per Giocatori e Papà", "seo_desc": "Magliette softair divertenti per chi gioca nel weekend e per i papà. Design originali senza armi."}},
-    "gardening": {"de": {"name": "Garten & Schrebergarten", "title": "Garten Pullover für Kleingärtner", "intro": "Eine Tasse Tee auf der Gartenbank, Tomaten am Strauch und nirgendwo sonst hin. Gemütliche Motive für Kleingärtner und Selbstversorger.", "more": "Für alle, die wissen, dass der beste Platz ein Klappstuhl neben den Bohnenstangen ist.", "seo_title": "Garten Pullover und Sweatshirts | Für Kleingärtner", "seo_desc": "Gemütliche Garten Pullover für Kleingärtner und Selbstversorger. Retro Motive für Gartenhaus und Gemüsebeet."},
-      "it": {"name": "Orto & giardino", "title": "Felpe per chi ama l'orto", "intro": "Una tazza di tè sul banco da giardino, pomodori sulla pianta e nessun posto dove andare. Design accoglienti per chi coltiva l'orto.", "more": "Per chi sa che il posto migliore è una sedia pieghevole accanto ai fagioli.", "seo_title": "Felpe per Amanti dell'Orto e del Giardinaggio", "seo_desc": "Felpe accoglienti per chi coltiva l'orto e ama il giardinaggio. Design retro originali."}},
-    "ice-fishing": {"de": {"name": "Eisangeln", "title": "Lustige Eisangeln Pullover", "intro": "Für alle, die die Tage bis zum ersten Eis zählen und für den Moment leben, wenn die Tip-Up Fahne hochgeht.", "more": "Gemacht für kalte Morgen auf dem See. Warme Pullover, denn genau das trägt man auf dem Eis.", "seo_title": "Lustige Eisangeln Pullover | Geschenke für Eisangler", "seo_desc": "Lustige Eisangeln Pullover für Eisangler: Tip-Ups, Eishütten und Vorfreude aufs erste Eis."},
-      "it": {"name": "Pesca sul ghiaccio", "title": "Felpe divertenti per la pesca sul ghiaccio", "intro": "Per chi conta i giorni fino al primo ghiaccio e vive per il momento in cui la bandierina del tip-up si alza.", "more": "Pensate per le mattine fredde sul lago. Felpe calde, perché è questo che si indossa sul ghiaccio.", "seo_title": "Felpe Divertenti Pesca sul Ghiaccio", "seo_desc": "Felpe divertenti per chi pesca sul ghiaccio: tip-up, capanni e la febbre del primo ghiaccio."}},
-    "sauna": {"en": {"name": "Sauna", "title": "Funny sauna jumpers", "intro": "For everyone who knows the infusion schedule better than their own calendar. Cosy sauna designs for spa lovers.", "more": "For sauna evenings with friends or the trip to the spa: designs for anyone already thinking about the next infusion.", "seo_title": "Funny Sauna Jumpers and Shirts | Gifts for Sauna Lovers", "seo_desc": "Funny sauna jumpers and shirts for sauna lovers and spa regulars. Original designs with German sauna humour."},
-      "it": {"name": "Sauna", "title": "Felpe divertenti per la sauna", "intro": "Per chi conosce gli orari dell'Aufguss meglio del proprio calendario. Design accoglienti per gli amanti di sauna e terme.", "more": "Per le serate in sauna con gli amici o il viaggio alle terme.", "seo_title": "Felpe Divertenti Sauna | Regali per Amanti della Sauna", "seo_desc": "Felpe divertenti per amanti della sauna e delle terme. Design originali con umorismo tedesco."}},
-    "retirement": {"en": {"name": "Retirement", "title": "Rentner 2027: retirement jumpers and shirts", "intro": "A deck chair, sunshine and no more work, ever. Designs for everyone retiring in 2027 and for the office farewell party.", "more": "A fun farewell gift for colleagues, dad, mum, grandad or grandma: every day is the weekend from now on.", "seo_title": "Retirement 2027 Jumpers and Shirts | Funny Retirement Gifts", "seo_desc": "Retirement 2027 jumpers and shirts: funny designs for the last day at work, the farewell party and the start of retirement."},
-      "it": {"name": "Pensione", "title": "Felpe e magliette per la pensione 2027", "intro": "Una sdraio, il sole e niente più lavoro. Design per chi va in pensione nel 2027 e per la festa d'addio in ufficio.", "more": "Un regalo d'addio divertente per colleghi, papà, mamma, nonno o nonna.", "seo_title": "Felpe Pensione 2027 | Regali Divertenti per la Pensione", "seo_desc": "Felpe e magliette per la pensione 2027: design divertenti per l'ultimo giorno di lavoro e la festa d'addio."}},
-    "graduation": {"en": {"name": "Graduation", "title": "Abi 2027 shirts for the class of 2027", "intro": "The last school bell is ringing. Readable designs for the German class of 2027: theme week, pranks and prom.", "more": "Big and clear so the whole year group can wear the same look. Great for class photos and the last school day of 2027.", "seo_title": "Abi 2027 Shirts | Class of 2027 Graduation T-Shirts", "seo_desc": "Abi 2027 shirts for the class of 2027: readable designs for theme week, pranks, prom and the last school day."},
-      "it": {"name": "Maturità", "title": "Magliette Abi 2027 per i maturandi", "intro": "Suona l'ultima campanella. Design leggibili per i maturandi tedeschi del 2027.", "more": "Grandi e chiari, perché tutta la classe possa vestirsi uguale. Perfetti per le foto di classe.", "seo_title": "Magliette Abi 2027 | T-shirt Maturità 2027", "seo_desc": "Magliette Abi 2027 per i maturandi: design leggibili per l'ultimo giorno di scuola e il ballo."}},
-    "mock-trial": {"de": {"name": "Mock Trial", "title": "Lustige Mock Trial Shirts", "intro": "Für Schüler, Anwälte, Zeugen und Trainer, die ihre Wochenenden bei Wettbewerben und ihre Abende über den Akten verbringen.", "more": "Für Wettbewerbe, Training und die Saisonabschlussfeier. Ideal für angehende Juristen.", "seo_title": "Lustige Mock Trial Shirts | T-Shirts für Moot Court Teams", "seo_desc": "Lustige Mock Trial Shirts für Schul- und Uni-Teams, Anwälte, Zeugen und Trainer."},
-      "it": {"name": "Processo simulato", "title": "Magliette divertenti per il processo simulato", "intro": "Per studenti, avvocati, testimoni e allenatori che passano i weekend in gara e le serate sui fascicoli.", "more": "Per le gare, gli allenamenti e la festa di fine stagione. Perfette per i futuri avvocati.", "seo_title": "Magliette Processo Simulato | Mock Trial T-shirt", "seo_desc": "Magliette divertenti per squadre di processo simulato, avvocati, testimoni e allenatori."}},
-    "anti-valentines": {"de": {"name": "Anti-Valentinstag", "title": "Lustige Anti-Valentinstag Pullover", "intro": "Amor hat gezielt, Amor hat verfehlt, und das ist völlig okay. Retro Motive für glückliche Singles.", "more": "Valentinstag ist schöner nach eigenen Regeln. Retro Schrift, kräftige Farben und ein Witz, den jeder versteht.", "seo_title": "Lustige Anti-Valentinstag Pullover | Für glückliche Singles", "seo_desc": "Lustige Anti-Valentinstag Pullover für glückliche Singles: Retro Motive für den 14. Februar."},
-      "it": {"name": "Anti San Valentino", "title": "Felpe divertenti anti San Valentino", "intro": "Cupido ha mirato, Cupido ha mancato, e va benissimo così. Design retro per single felici.", "more": "San Valentino è più bello a modo tuo. Scritte retro, colori vivaci e una battuta che tutti capiscono.", "seo_title": "Felpe Anti San Valentino Divertenti | Per Single Felici", "seo_desc": "Felpe divertenti anti San Valentino per single felici: design retro per il 14 febbraio."}}
+    "darts": {
+      "en": {
+        "name": "Darts",
+        "title": "Funny darts jumpers and shirts"
+      },
+      "de": {
+        "name": "Darts",
+        "title": "Lustige Darts Pullover und Shirts",
+        "intro": "Für Ligaspieler, Kneipenhelden und alle, die beim Fernsehen \"One hundred and eighty!\" rufen. Retro Darts Motive für die Wintersaison.",
+        "more": "Unsere Darts Motive kommen direkt von der Scheibe: Maximum, Triple 20 und der Kumpel, der nur für die großen Würfe auftaucht.",
+        "seo_title": "Lustige Darts Pullover und Shirts | Darts Geschenke",
+        "seo_desc": "Lustige Darts Pullover und Shirts für Ligaspieler und Darts Fans: originelle Retro Motive für die Wintersaison."
+      },
+      "it": {
+        "name": "Freccette",
+        "title": "Felpe e magliette divertenti per freccette",
+        "intro": "Per chi gioca in campionato al pub e per i fan delle freccette. Design retro per la stagione invernale.",
+        "more": "I nostri design nascono dalle battute che si sentono davvero davanti al bersaglio: il 180, il triplo venti e l'amico che arriva solo per i tiri migliori.",
+        "seo_title": "Felpe e Magliette Freccette Divertenti | Regali Darts",
+        "seo_desc": "Felpe e magliette divertenti per giocatori di freccette: design retro originali per la stagione invernale."
+      }
+    },
+    "airsoft": {
+      "de": {
+        "name": "Airsoft",
+        "title": "Lustige Airsoft Shirts",
+        "intro": "Matsch an den Stiefeln, Kaffee in der Thermoskanne, Pizza nach der letzten Runde. Lustige Motive für Wochenendspieler und Airsoft Papas. Keine Waffen auf den Shirts, nur der Spaß am Hobby.",
+        "more": "Unsere Airsoft Motive feiern alles rund ums Spiel: die schlammigen Stiefel, die Kaffeepause und die Pizza mit dem Team.",
+        "seo_title": "Lustige Airsoft Shirts | T-Shirts für Spieler und Papas",
+        "seo_desc": "Lustige Airsoft Shirts für Wochenendspieler und Airsoft Papas. Originelle Motive ohne Waffen, nur der Spaß am Spieltag."
+      },
+      "it": {
+        "name": "Softair",
+        "title": "Magliette softair divertenti",
+        "intro": "Fango sugli anfibi, caffè nel thermos, pizza dopo l'ultimo round. Design divertenti per chi gioca a softair nel weekend e per i papà softgunner. Nessuna arma sulle magliette, solo il divertimento.",
+        "more": "I nostri design softair celebrano tutto ciò che c'è intorno al gioco: gli anfibi infangati, la pausa caffè e la pizza con la squadra.",
+        "seo_title": "Magliette Softair Divertenti | T-shirt per Giocatori e Papà",
+        "seo_desc": "Magliette softair divertenti per chi gioca nel weekend e per i papà. Design originali senza armi."
+      }
+    },
+    "gardening": {
+      "de": {
+        "name": "Garten & Schrebergarten",
+        "title": "Garten Pullover für Kleingärtner",
+        "intro": "Eine Tasse Tee auf der Gartenbank, Tomaten am Strauch und nirgendwo sonst hin. Gemütliche Motive für Kleingärtner und Selbstversorger.",
+        "more": "Für alle, die wissen, dass der beste Platz ein Klappstuhl neben den Bohnenstangen ist.",
+        "seo_title": "Garten Pullover und Sweatshirts | Für Kleingärtner",
+        "seo_desc": "Gemütliche Garten Pullover für Kleingärtner und Selbstversorger. Retro Motive für Gartenhaus und Gemüsebeet."
+      },
+      "it": {
+        "name": "Orto & giardino",
+        "title": "Felpe per chi ama l'orto",
+        "intro": "Una tazza di tè sul banco da giardino, pomodori sulla pianta e nessun posto dove andare. Design accoglienti per chi coltiva l'orto.",
+        "more": "Per chi sa che il posto migliore è una sedia pieghevole accanto ai fagioli.",
+        "seo_title": "Felpe per Amanti dell'Orto e del Giardinaggio",
+        "seo_desc": "Felpe accoglienti per chi coltiva l'orto e ama il giardinaggio. Design retro originali."
+      }
+    },
+    "ice-fishing": {
+      "de": {
+        "name": "Eisangeln",
+        "title": "Lustige Eisangeln Pullover",
+        "intro": "Für alle, die die Tage bis zum ersten Eis zählen und für den Moment leben, wenn die Tip-Up Fahne hochgeht.",
+        "more": "Gemacht für kalte Morgen auf dem See. Warme Pullover, denn genau das trägt man auf dem Eis.",
+        "seo_title": "Lustige Eisangeln Pullover | Geschenke für Eisangler",
+        "seo_desc": "Lustige Eisangeln Pullover für Eisangler: Tip-Ups, Eishütten und Vorfreude aufs erste Eis."
+      },
+      "it": {
+        "name": "Pesca sul ghiaccio",
+        "title": "Felpe divertenti per la pesca sul ghiaccio",
+        "intro": "Per chi conta i giorni fino al primo ghiaccio e vive per il momento in cui la bandierina del tip-up si alza.",
+        "more": "Pensate per le mattine fredde sul lago. Felpe calde, perché è questo che si indossa sul ghiaccio.",
+        "seo_title": "Felpe Divertenti Pesca sul Ghiaccio",
+        "seo_desc": "Felpe divertenti per chi pesca sul ghiaccio: tip-up, capanni e la febbre del primo ghiaccio."
+      }
+    },
+    "sauna": {
+      "en": {
+        "name": "Sauna",
+        "title": "Funny sauna jumpers",
+        "intro": "For everyone who knows the infusion schedule better than their own calendar. Cosy sauna designs for spa lovers.",
+        "more": "For sauna evenings with friends or the trip to the spa: designs for anyone already thinking about the next infusion.",
+        "seo_title": "Funny Sauna Jumpers and Shirts | Gifts for Sauna Lovers",
+        "seo_desc": "Funny sauna jumpers and shirts for sauna lovers and spa regulars. Original designs with German sauna humour."
+      },
+      "it": {
+        "name": "Sauna",
+        "title": "Felpe divertenti per la sauna",
+        "intro": "Per chi conosce gli orari dell'Aufguss meglio del proprio calendario. Design accoglienti per gli amanti di sauna e terme.",
+        "more": "Per le serate in sauna con gli amici o il viaggio alle terme.",
+        "seo_title": "Felpe Divertenti Sauna | Regali per Amanti della Sauna",
+        "seo_desc": "Felpe divertenti per amanti della sauna e delle terme. Design originali con umorismo tedesco."
+      }
+    },
+    "retirement": {
+      "en": {
+        "name": "Retirement",
+        "title": "Rentner 2027: retirement jumpers and shirts",
+        "intro": "A deck chair, sunshine and no more work, ever. Designs for everyone retiring in 2027 and for the office farewell party.",
+        "more": "A fun farewell gift for colleagues, dad, mum, grandad or grandma: every day is the weekend from now on.",
+        "seo_title": "Retirement 2027 Jumpers and Shirts | Funny Retirement Gifts",
+        "seo_desc": "Retirement 2027 jumpers and shirts: funny designs for the last day at work, the farewell party and the start of retirement."
+      },
+      "it": {
+        "name": "Pensione",
+        "title": "Felpe e magliette per la pensione 2027",
+        "intro": "Una sdraio, il sole e niente più lavoro. Design per chi va in pensione nel 2027 e per la festa d'addio in ufficio.",
+        "more": "Un regalo d'addio divertente per colleghi, papà, mamma, nonno o nonna.",
+        "seo_title": "Felpe Pensione 2027 | Regali Divertenti per la Pensione",
+        "seo_desc": "Felpe e magliette per la pensione 2027: design divertenti per l'ultimo giorno di lavoro e la festa d'addio."
+      }
+    },
+    "graduation": {
+      "en": {
+        "name": "Graduation",
+        "title": "Abi 2027 shirts for the class of 2027",
+        "intro": "The last school bell is ringing. Readable designs for the German class of 2027: theme week, pranks and prom.",
+        "more": "Big and clear so the whole year group can wear the same look. Great for class photos and the last school day of 2027.",
+        "seo_title": "Abi 2027 Shirts | Class of 2027 Graduation T-Shirts",
+        "seo_desc": "Abi 2027 shirts for the class of 2027: readable designs for theme week, pranks, prom and the last school day."
+      },
+      "it": {
+        "name": "Maturità",
+        "title": "Magliette Abi 2027 per i maturandi",
+        "intro": "Suona l'ultima campanella. Design leggibili per i maturandi tedeschi del 2027.",
+        "more": "Grandi e chiari, perché tutta la classe possa vestirsi uguale. Perfetti per le foto di classe.",
+        "seo_title": "Magliette Abi 2027 | T-shirt Maturità 2027",
+        "seo_desc": "Magliette Abi 2027 per i maturandi: design leggibili per l'ultimo giorno di scuola e il ballo."
+      }
+    },
+    "mock-trial": {
+      "de": {
+        "name": "Mock Trial",
+        "title": "Lustige Mock Trial Shirts",
+        "intro": "Für Schüler, Anwälte, Zeugen und Trainer, die ihre Wochenenden bei Wettbewerben und ihre Abende über den Akten verbringen.",
+        "more": "Für Wettbewerbe, Training und die Saisonabschlussfeier. Ideal für angehende Juristen.",
+        "seo_title": "Lustige Mock Trial Shirts | T-Shirts für Moot Court Teams",
+        "seo_desc": "Lustige Mock Trial Shirts für Schul- und Uni-Teams, Anwälte, Zeugen und Trainer."
+      },
+      "it": {
+        "name": "Processo simulato",
+        "title": "Magliette divertenti per il processo simulato",
+        "intro": "Per studenti, avvocati, testimoni e allenatori che passano i weekend in gara e le serate sui fascicoli.",
+        "more": "Per le gare, gli allenamenti e la festa di fine stagione. Perfette per i futuri avvocati.",
+        "seo_title": "Magliette Processo Simulato | Mock Trial T-shirt",
+        "seo_desc": "Magliette divertenti per squadre di processo simulato, avvocati, testimoni e allenatori."
+      }
+    },
+    "anti-valentines": {
+      "de": {
+        "name": "Anti-Valentinstag",
+        "title": "Lustige Anti-Valentinstag Pullover",
+        "intro": "Amor hat gezielt, Amor hat verfehlt, und das ist völlig okay. Retro Motive für glückliche Singles.",
+        "more": "Valentinstag ist schöner nach eigenen Regeln. Retro Schrift, kräftige Farben und ein Witz, den jeder versteht.",
+        "seo_title": "Lustige Anti-Valentinstag Pullover | Für glückliche Singles",
+        "seo_desc": "Lustige Anti-Valentinstag Pullover für glückliche Singles: Retro Motive für den 14. Februar."
+      },
+      "it": {
+        "name": "Anti San Valentino",
+        "title": "Felpe divertenti anti San Valentino",
+        "intro": "Cupido ha mirato, Cupido ha mancato, e va benissimo così. Design retro per single felici.",
+        "more": "San Valentino è più bello a modo tuo. Scritte retro, colori vivaci e una battuta che tutti capiscono.",
+        "seo_title": "Felpe Anti San Valentino Divertenti | Per Single Felici",
+        "seo_desc": "Felpe divertenti anti San Valentino per single felici: design retro per il 14 febbraio."
+      }
+    },
+    "padel": {
+      "de": {
+        "name": "Padel",
+        "title": "Lustige Padel Shirts",
+        "intro": "Noch ein Spiel, dann ab nach Hause. Padel Motive für alle, die das vor drei Spielen gesagt haben.",
+        "more": "Padel spielt man zu viert in einem Glaskäfig. Die Wände gehören zum Spiel, die Ausreden auch.",
+        "seo_title": "Lustige Padel Shirts | Hobby & Humour Tees",
+        "seo_desc": "Noch ein Spiel, dann ab nach Hause. Padel Motive für alle, die das vor drei Spielen gesagt haben. Padel spielt man zu viert in einem Glaskäfig."
+      },
+      "it": {
+        "name": "Padel",
+        "title": "Magliette divertenti padel",
+        "intro": "Un'altra partita e poi a casa. Design per chi l'ha detto tre partite fa.",
+        "more": "Il padel si gioca in quattro in un campo di vetro: le pareti fanno parte del gioco, e anche le scuse.",
+        "seo_title": "Magliette divertenti padel | Hobby & Humour Tees",
+        "seo_desc": "Un'altra partita e poi a casa. Design per chi l'ha detto tre partite fa. Il padel si gioca in quattro in un campo di vetro: le pareti fanno parte del gioco…"
+      }
+    },
+    "new-baby": {
+      "de": {
+        "name": "Baby 2027",
+        "title": "Shirts zur Babyankündigung 2027",
+        "intro": "Für werdende Papas und Opas 2027. Zwei italienische Motive, die es der Familie ganz ohne Rede sagen.",
+        "more": "Anziehen, zum Essen kommen und abwarten. Irgendwer liest das Shirt noch vor der Suppe.",
+        "seo_title": "Shirts zur Babyankündigung 2027 | Hobby & Humour Tees",
+        "seo_desc": "Für werdende Papas und Opas 2027. Zwei italienische Motive, die es der Familie ganz ohne Rede sagen. Anziehen, zum Essen kommen und abwarten."
+      },
+      "it": {
+        "name": "Bebè 2027",
+        "title": "Magliette annuncio bebè 2027",
+        "intro": "Per chi diventa papà o nonno nel 2027. Due design per dirlo alla famiglia senza fare discorsi.",
+        "more": "Basta indossarla a pranzo e aspettare. Qualcuno la leggerà prima dell'antipasto.",
+        "seo_title": "Magliette annuncio bebè 2027 | Hobby & Humour Tees",
+        "seo_desc": "Per chi diventa papà o nonno nel 2027. Due design per dirlo alla famiglia senza fare discorsi. Basta indossarla a pranzo e aspettare."
+      }
+    },
+    "wild-swimming": {
+      "de": {
+        "name": "Eisbaden",
+        "title": "Lustige Pullover für Eisbader",
+        "intro": "Zwei Minuten im Wasser, zwei Stunden davon erzählen. Motive für alle, die sich ihren Tee verdienen.",
+        "more": "Für Eisbader, Seeschwimmer und alle mit mehr Bommelmützen als Badehosen.",
+        "seo_title": "Lustige Pullover für Eisbader | Hobby & Humour Tees",
+        "seo_desc": "Zwei Minuten im Wasser, zwei Stunden davon erzählen. Motive für alle, die sich ihren Tee verdienen."
+      },
+      "it": {
+        "name": "Nuoto in acque fredde",
+        "title": "Felpe divertenti per nuotare al freddo",
+        "intro": "Due minuti in acqua, due ore a raccontarlo. Design per chi il tè se lo guadagna.",
+        "more": "Per chi nuota al mare d'inverno, si tuffa nei laghi e possiede più berretti che costumi.",
+        "seo_title": "Felpe divertenti per nuotare al freddo | Hobby & Humour Tees",
+        "seo_desc": "Due minuti in acqua, due ore a raccontarlo. Design per chi il tè se lo guadagna. Per chi nuota al mare d'inverno, si tuffa nei laghi e possiede più berretti…"
+      }
+    },
+    "beekeeping": {
+      "de": {
+        "name": "Imkern",
+        "title": "Lustige Imker Shirts",
+        "intro": "Für alle, die nach fünf Minuten von ihren Völkern erzählen. Imkerhumor ohne Stachel.",
+        "more": "Für den Garten, den Honigstand und den Imkerverein, wo immer jemand fragt: Stechen die?",
+        "seo_title": "Lustige Imker Shirts | Hobby & Humour Tees",
+        "seo_desc": "Für alle, die nach fünf Minuten von ihren Völkern erzählen. Imkerhumor ohne Stachel."
+      },
+      "it": {
+        "name": "Apicoltura",
+        "title": "Magliette divertenti per apicoltori",
+        "intro": "Per chi dopo cinque minuti parla già delle sue arnie. Umorismo da apicoltori, senza pungiglione.",
+        "more": "Per il giardino, il banco del miele e gli incontri in associazione, dove qualcuno chiede sempre: ma pungono?",
+        "seo_title": "Magliette divertenti per apicoltori | Hobby & Humour Tees",
+        "seo_desc": "Per chi dopo cinque minuti parla già delle sue arnie. Umorismo da apicoltori, senza pungiglione."
+      }
+    },
+    "gravel": {
+      "de": {
+        "name": "Gravelbike",
+        "title": "Lustige Gravelbike Pullover",
+        "intro": "Die Straße führt um den Berg herum. Du nicht. Motive für alle, die lieber Schotter fahren.",
+        "more": "Für Gravelbiker und Bikepacker, die einen guten Tag in Matsch messen und nicht in Kilometern.",
+        "seo_title": "Lustige Gravelbike Pullover | Hobby & Humour Tees",
+        "seo_desc": "Die Straße führt um den Berg herum. Du nicht. Motive für alle, die lieber Schotter fahren."
+      },
+      "it": {
+        "name": "Gravel",
+        "title": "Felpe divertenti gravel",
+        "intro": "La strada gira intorno alla montagna. Tu no. Design per chi preferisce lo sterrato.",
+        "more": "Per chi ama gravel e bikepacking e misura una bella giornata in fango, non in chilometri.",
+        "seo_title": "Felpe divertenti gravel | Hobby & Humour Tees",
+        "seo_desc": "La strada gira intorno alla montagna. Tu no. Design per chi preferisce lo sterrato."
+      }
+    },
+    "carp-fishing": {
+      "de": {
+        "name": "Karpfenangeln",
+        "title": "Lustige Pullover für Karpfenangler",
+        "intro": "Nächte am See, ein Ohr am Bissanzeiger. Für Angler, die in Stiefeln schlafen.",
+        "more": "Karpfenangeln ist vor allem Warten, und wer es liebt, würde keine Minute davon tauschen.",
+        "seo_title": "Lustige Pullover für Karpfenangler | Hobby & Humour Tees",
+        "seo_desc": "Nächte am See, ein Ohr am Bissanzeiger. Für Angler, die in Stiefeln schlafen. Karpfenangeln ist vor allem Warten, und wer es liebt, würde keine Minute davon…"
+      },
+      "it": {
+        "name": "Carpfishing",
+        "title": "Felpe divertenti carpfishing",
+        "intro": "Notti al lago, un orecchio sempre al segnalatore. Per chi dorme con gli stivali.",
+        "more": "Il carpfishing è soprattutto attesa, e chi lo ama non ne cambierebbe un minuto.",
+        "seo_title": "Felpe divertenti carpfishing | Hobby & Humour Tees",
+        "seo_desc": "Notti al lago, un orecchio sempre al segnalatore. Per chi dorme con gli stivali. Il carpfishing è soprattutto attesa, e chi lo ama non ne cambierebbe un…"
+      }
+    },
+    "card-games": {
+      "de": {
+        "name": "Kartenspiele",
+        "title": "Lustige Pullover für Kartenspieler",
+        "intro": "Beim Kartenspielen verliert keiner allein. Dafür gibt es Partner.",
+        "more": "Für Cafétische, Vereinsturniere und Familienabende, die mit einer Diskussion über die dritte Runde enden.",
+        "seo_title": "Lustige Pullover für Kartenspieler | Hobby & Humour Tees",
+        "seo_desc": "Beim Kartenspielen verliert keiner allein. Dafür gibt es Partner. Für Cafétische, Vereinsturniere und Familienabende, die mit einer Diskussion über die…"
+      },
+      "it": {
+        "name": "Giochi di carte",
+        "title": "Felpe divertenti per giocatori di carte",
+        "intro": "A carte nessuno perde da solo. I compagni servono a questo.",
+        "more": "Per i tavolini del bar, i tornei e le serate in famiglia che finiscono a discutere della terza mano.",
+        "seo_title": "Felpe divertenti per giocatori di carte | Hobby & Humour Tees",
+        "seo_desc": "A carte nessuno perde da solo. I compagni servono a questo. Per i tavolini del bar, i tornei e le serate in famiglia che finiscono a discutere della terza…"
+      }
+    },
+    "pub-quiz": {
+      "de": {
+        "name": "Kneipenquiz",
+        "title": "Lustige Pullover fürs Kneipenquiz",
+        "intro": "Für Teams, die man wegen des Namens kennt und nicht wegen der Platzierung.",
+        "more": "Für den wöchentlichen Quizabend, den Abend mit Kollegen und alle, die schon mal eine richtige Antwort durchgestrichen haben.",
+        "seo_title": "Lustige Pullover fürs Kneipenquiz | Hobby & Humour Tees",
+        "seo_desc": "Für Teams, die man wegen des Namens kennt und nicht wegen der Platzierung. Für den wöchentlichen Quizabend, den Abend mit Kollegen und alle, die schon mal…"
+      },
+      "it": {
+        "name": "Pub quiz",
+        "title": "Felpe divertenti per il pub quiz",
+        "intro": "Per le squadre famose per il nome, non per il risultato.",
+        "more": "Per le serate quiz, le uscite tra colleghi e chi ha già cancellato almeno una risposta giusta.",
+        "seo_title": "Felpe divertenti per il pub quiz | Hobby & Humour Tees",
+        "seo_desc": "Per le squadre famose per il nome, non per il risultato. Per le serate quiz, le uscite tra colleghi e chi ha già cancellato almeno una risposta giusta."
+      }
+    },
+    "electrician": {
+      "de": {
+        "name": "Elektriker",
+        "title": "Lustige Elektriker Pullover",
+        "intro": "Handwerkerhumor für alle, die auch unter Spannung entspannt bleiben.",
+        "more": "Für die Baustelle, die Werkstatt und die Familienfeier, auf der immer jemand nach einer Steckdose fragt.",
+        "seo_title": "Lustige Elektriker Pullover | Hobby & Humour Tees",
+        "seo_desc": "Handwerkerhumor für alle, die auch unter Spannung entspannt bleiben. Für die Baustelle, die Werkstatt und die Familienfeier, auf der immer jemand nach einer…"
+      },
+      "it": {
+        "name": "Elettricista",
+        "title": "Felpe divertenti per elettricisti",
+        "intro": "Umorismo del mestiere per chi resta calmo anche sotto tensione.",
+        "more": "Per il cantiere, l'officina e la festa di famiglia dove qualcuno chiede sempre di una presa.",
+        "seo_title": "Felpe divertenti per elettricisti | Hobby & Humour Tees",
+        "seo_desc": "Umorismo del mestiere per chi resta calmo anche sotto tensione. Per il cantiere, l'officina e la festa di famiglia dove qualcuno chiede sempre di una presa."
+      }
+    },
+    "chess": {
+      "de": {
+        "name": "Schach",
+        "title": "Lustige Schach Shirts",
+        "intro": "Für alle, die acht Züge vorausdenken und dann die Dame einstellen.",
+        "more": "Für den Verein, die Parkbank und die Blitzpartie, die nur drei Minuten dauern sollte.",
+        "seo_title": "Lustige Schach Shirts | Hobby & Humour Tees",
+        "seo_desc": "Für alle, die acht Züge vorausdenken und dann die Dame einstellen. Für den Verein, die Parkbank und die Blitzpartie, die nur drei Minuten dauern sollte."
+      },
+      "it": {
+        "name": "Scacchi",
+        "title": "Magliette divertenti scacchi",
+        "intro": "Per chi pensa otto mosse avanti e poi regala la regina.",
+        "more": "Per il circolo, la panchina del parco e la partita blitz che doveva durare tre minuti.",
+        "seo_title": "Magliette divertenti scacchi | Hobby & Humour Tees",
+        "seo_desc": "Per chi pensa otto mosse avanti e poi regala la regina. Per il circolo, la panchina del parco e la partita blitz che doveva durare tre minuti."
+      }
+    },
+    "jigsaw": {
+      "de": {
+        "name": "Puzzeln",
+        "title": "Lustige Puzzle Shirts",
+        "intro": "Erst der Rand, dann der Himmel, dann die Suche unter dem Sofa.",
+        "more": "Für Puzzleclubs, verregnete Wochenenden und Esstische, die gerade niemand benutzen darf.",
+        "seo_title": "Lustige Puzzle Shirts | Hobby & Humour Tees",
+        "seo_desc": "Erst der Rand, dann der Himmel, dann die Suche unter dem Sofa. Für Puzzleclubs, verregnete Wochenenden und Esstische, die gerade niemand benutzen darf."
+      },
+      "it": {
+        "name": "Puzzle",
+        "title": "Magliette divertenti puzzle",
+        "intro": "Prima i bordi, poi il cielo, poi la ricerca sotto il divano.",
+        "more": "Per i weekend di pioggia e i tavoli da pranzo che nessuno può usare.",
+        "seo_title": "Magliette divertenti puzzle | Hobby & Humour Tees",
+        "seo_desc": "Prima i bordi, poi il cielo, poi la ricerca sotto il divano. Per i weekend di pioggia e i tavoli da pranzo che nessuno può usare."
+      }
+    },
+    "handball": {
+      "de": {
+        "name": "Handball",
+        "title": "Lustige Handball Shirts",
+        "intro": "Hinfallen, aufstehen, zurück in die Abwehr. Handballhumor für die Halle und fürs Sofa.",
+        "more": "Ein Motiv auf Deutsch, eins auf Französisch: für Spieler, Trainer, Eltern auf der Tribüne und Fans mit Stammplatz auf der Couch.",
+        "seo_title": "Lustige Handball Shirts | Hobby & Humour Tees",
+        "seo_desc": "Hinfallen, aufstehen, zurück in die Abwehr. Handballhumor für die Halle und fürs Sofa."
+      },
+      "it": {
+        "name": "Pallamano",
+        "title": "Magliette divertenti pallamano",
+        "intro": "Cadere, rialzarsi, tornare in difesa. Umorismo per il palazzetto e per il divano.",
+        "more": "Un design in tedesco e uno in francese, per chi gioca, chi allena, i genitori in tribuna e i tifosi da divano.",
+        "seo_title": "Magliette divertenti pallamano | Hobby & Humour Tees",
+        "seo_desc": "Cadere, rialzarsi, tornare in difesa. Umorismo per il palazzetto e per il divano. Un design in tedesco e uno in francese, per chi gioca, chi allena, i…"
+      }
+    }
   },
   "gifts": {
-    "for-dad": {"de": {"label": "Papa", "title": "Geschenke für Papas mit Hobby", "intro": "Für den Papa, der schon jedes Gadget hat, aber sein Hobby trotzdem gern auf der Brust trägt: Darts, Airsoft und Eisangeln."}, "it": {"label": "Papà", "title": "Regali per papà con un hobby", "intro": "Per il papà che ha già tutto ma indosserebbe volentieri il suo hobby: freccette, softair e pesca sul ghiaccio."}},
-    "for-him": {"de": {"label": "Ihn", "title": "Lustige Hobby Geschenke für ihn", "intro": "Shirts und Pullover für den Mann, dessen Kalender um sein Hobby herum gebaut ist."}, "it": {"label": "Lui", "title": "Regali divertenti per lui", "intro": "Magliette e felpe per l'uomo che organizza il calendario intorno al suo hobby."}},
-    "for-her": {"de": {"label": "Sie", "title": "Lustige Hobby Geschenke für sie", "intro": "Für die Frau, die für Garten, Sauna oder ihr glückliches Single-Leben lebt. Gemütliche Pullover mit Witz."}, "it": {"label": "Lei", "title": "Regali divertenti per lei", "intro": "Per la donna che vive per l'orto, la sauna o una felice vita da single. Felpe accoglienti con una battuta."}},
-    "for-grandparents": {"de": {"label": "Großeltern", "title": "Geschenke für Großeltern und Rentner", "intro": "Für Opas und Omas mit Zeit für ihre Lieblingsdinge: Gemüsebeet, zugefrorener See, Liegestuhl."}, "it": {"label": "Nonni", "title": "Regali per nonni e neo pensionati", "intro": "Per nonni con tempo per le loro passioni: l'orto, il lago ghiacciato, la sdraio."}},
-    "for-students": {"de": {"label": "Schüler", "title": "Shirts für Schüler und Schulteams", "intro": "Abi 2027 Shirts und Team Shirts für Schul-AGs. Große, gut lesbare Motive für Gruppenfotos."}, "it": {"label": "Studenti", "title": "Magliette per studenti e squadre scolastiche", "intro": "Magliette per la maturità 2027 e per le squadre scolastiche. Design grandi e leggibili per le foto di gruppo."}},
-    "retirement": {"de": {"label": "Ruhestand", "title": "Lustige Geschenke zum Ruhestand", "intro": "Für den letzten Arbeitstag, die Abschiedsfeier und den ersten Montag ohne Termine."}, "it": {"label": "Pensione", "title": "Regali divertenti per la pensione", "intro": "Per l'ultimo giorno di lavoro, la festa d'addio e il primo lunedì senza impegni."}},
-    "graduation": {"de": {"label": "Abschluss", "title": "Abi 2027 und Abschluss Shirts", "intro": "Für die letzte Schulglocke, den Abiball und jedes Foto im Jahrbuch."}, "it": {"label": "Diploma", "title": "Magliette per il diploma 2027", "intro": "Per l'ultima campanella, il ballo di fine anno e ogni foto dell'annuario."}},
-    "valentines": {"de": {"label": "Valentinstag", "title": "Anti-Valentinstag Outfits", "intro": "Der 14. Februar nach deinen Regeln. Für Galentine's Abende, Single-Partys und alle, die Amor verfehlt hat."}, "it": {"label": "San Valentino", "title": "Outfit anti San Valentino", "intro": "Il 14 febbraio a modo tuo. Per serate tra amiche, feste per single e chiunque Cupido abbia mancato."}},
-    "fathers-day": {"de": {"label": "Vatertag", "title": "Vatertag Geschenke für Hobby Papas", "intro": "Vatertag ist am 6. Mai 2027. Bestellt am besten zwei Wochen vorher."}, "it": {"label": "Festa del papà", "title": "Regali per la festa del papà", "intro": "In Italia la festa del papà è il 19 marzo 2027. Ordina con un paio di settimane di anticipo."}},
-    "winter": {"de": {"label": "Winter", "title": "Warme Hobby Pullover für den Winter", "intro": "Darts-Saison, erstes Eis, Saunaabende und frostige Morgen im Garten. Pullover für die kalten Monate."}, "it": {"label": "Inverno", "title": "Felpe calde per gli hobby invernali", "intro": "Stagione delle freccette, primo ghiaccio, serate in sauna e mattine gelide nell'orto. Felpe per i mesi freddi."}}
+    "for-dad": {
+      "de": {
+        "label": "Papa",
+        "title": "Geschenke für Papas mit Hobby",
+        "intro": "Für den Papa, der schon jedes Gadget hat, aber sein Hobby trotzdem gern auf der Brust trägt: Darts, Airsoft und Eisangeln."
+      },
+      "it": {
+        "label": "Papà",
+        "title": "Regali per papà con un hobby",
+        "intro": "Per il papà che ha già tutto ma indosserebbe volentieri il suo hobby: freccette, softair e pesca sul ghiaccio."
+      }
+    },
+    "for-him": {
+      "de": {
+        "label": "Ihn",
+        "title": "Lustige Hobby Geschenke für ihn",
+        "intro": "Shirts und Pullover für den Mann, dessen Kalender um sein Hobby herum gebaut ist."
+      },
+      "it": {
+        "label": "Lui",
+        "title": "Regali divertenti per lui",
+        "intro": "Magliette e felpe per l'uomo che organizza il calendario intorno al suo hobby."
+      }
+    },
+    "for-her": {
+      "de": {
+        "label": "Sie",
+        "title": "Lustige Hobby Geschenke für sie",
+        "intro": "Für die Frau, die für Garten, Sauna oder ihr glückliches Single-Leben lebt. Gemütliche Pullover mit Witz."
+      },
+      "it": {
+        "label": "Lei",
+        "title": "Regali divertenti per lei",
+        "intro": "Per la donna che vive per l'orto, la sauna o una felice vita da single. Felpe accoglienti con una battuta."
+      }
+    },
+    "for-grandparents": {
+      "de": {
+        "label": "Großeltern",
+        "title": "Geschenke für Großeltern und Rentner",
+        "intro": "Für Opas und Omas mit Zeit für ihre Lieblingsdinge: Gemüsebeet, zugefrorener See, Liegestuhl."
+      },
+      "it": {
+        "label": "Nonni",
+        "title": "Regali per nonni e neo pensionati",
+        "intro": "Per nonni con tempo per le loro passioni: l'orto, il lago ghiacciato, la sdraio."
+      }
+    },
+    "for-students": {
+      "de": {
+        "label": "Schüler",
+        "title": "Shirts für Schüler und Schulteams",
+        "intro": "Abi 2027 Shirts und Team Shirts für Schul-AGs. Große, gut lesbare Motive für Gruppenfotos."
+      },
+      "it": {
+        "label": "Studenti",
+        "title": "Magliette per studenti e squadre scolastiche",
+        "intro": "Magliette per la maturità 2027 e per le squadre scolastiche. Design grandi e leggibili per le foto di gruppo."
+      }
+    },
+    "retirement": {
+      "de": {
+        "label": "Ruhestand",
+        "title": "Lustige Geschenke zum Ruhestand",
+        "intro": "Für den letzten Arbeitstag, die Abschiedsfeier und den ersten Montag ohne Termine."
+      },
+      "it": {
+        "label": "Pensione",
+        "title": "Regali divertenti per la pensione",
+        "intro": "Per l'ultimo giorno di lavoro, la festa d'addio e il primo lunedì senza impegni."
+      }
+    },
+    "graduation": {
+      "de": {
+        "label": "Abschluss",
+        "title": "Abi 2027 und Abschluss Shirts",
+        "intro": "Für die letzte Schulglocke, den Abiball und jedes Foto im Jahrbuch."
+      },
+      "it": {
+        "label": "Diploma",
+        "title": "Magliette per il diploma 2027",
+        "intro": "Per l'ultima campanella, il ballo di fine anno e ogni foto dell'annuario."
+      }
+    },
+    "valentines": {
+      "de": {
+        "label": "Valentinstag",
+        "title": "Anti-Valentinstag Outfits",
+        "intro": "Der 14. Februar nach deinen Regeln. Für Galentine's Abende, Single-Partys und alle, die Amor verfehlt hat."
+      },
+      "it": {
+        "label": "San Valentino",
+        "title": "Outfit anti San Valentino",
+        "intro": "Il 14 febbraio a modo tuo. Per serate tra amiche, feste per single e chiunque Cupido abbia mancato."
+      }
+    },
+    "fathers-day": {
+      "de": {
+        "label": "Vatertag",
+        "title": "Vatertag Geschenke für Hobby Papas",
+        "intro": "Vatertag ist am 6. Mai 2027. Bestellt am besten zwei Wochen vorher."
+      },
+      "it": {
+        "label": "Festa del papà",
+        "title": "Regali per la festa del papà",
+        "intro": "In Italia la festa del papà è il 19 marzo 2027. Ordina con un paio di settimane di anticipo."
+      }
+    },
+    "winter": {
+      "de": {
+        "label": "Winter",
+        "title": "Warme Hobby Pullover für den Winter",
+        "intro": "Darts-Saison, erstes Eis, Saunaabende und frostige Morgen im Garten. Pullover für die kalten Monate."
+      },
+      "it": {
+        "label": "Inverno",
+        "title": "Felpe calde per gli hobby invernali",
+        "intro": "Stagione delle freccette, primo ghiaccio, serate in sauna e mattine gelide nell'orto. Felpe per i mesi freddi."
+      }
+    }
   }
 }
