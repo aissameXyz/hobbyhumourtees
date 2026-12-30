@@ -622,6 +622,7 @@
     {
       "slug": "airsoft-papa",
       "img": "airsoft-papa",
+      "for": ["dad"],
       "niche": "airsoft",
       "lang": "de",
       "name": "Airsoft Papa",
@@ -1145,6 +1146,7 @@
     {
       "slug": "futuro-papa-2027",
       "img": "futuro-papa",
+      "for": ["dad", "partner", "sibling", "friend"],
       "niche": "new-baby",
       "lang": "it",
       "name": "Futuro Papà 2027",
@@ -1189,6 +1191,7 @@
     {
       "slug": "futuro-nonno-2027",
       "img": "futuro-nonno",
+      "for": ["grandpa"],
       "niche": "new-baby",
       "lang": "it",
       "name": "Futuro Nonno 2027",

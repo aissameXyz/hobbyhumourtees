@@ -74,20 +74,51 @@ def ideas(lang, shirt_links):
     out.append(f'<details name="ideas"><summary><svg aria-hidden="true"><use href="{{R}}assets/gift-icons.svg#gift"/></svg>{e(u["any"])}</summary>{items(gs)}</details>')
     return "".join(out)
 
+BY = {g["id"]: g for g in GIFTS}
+AGES = {"grandma": "s", "grandpa": "s", "teen": "t", "child": "k", "baby": "b"}
+for _k, _p in F["people"].items():
+    for _g in _p["g"]: assert AGES.get(_k, "a") in BY[_g]["age"], f"finder.json: {_g} is not for {_k}"
+for _k, _p in F["moments"].items():
+    for _g in _p["g"]: assert _k in BY[_g]["plus"] + BY[_g]["only"], f"finder.json: {_g} is not for {_k}"
+
+def face(k): return f'<svg aria-hidden="true" viewBox="0 0 100 100">{worlds.face(k)}</svg>'
+
+def starters(lang):
+    """Gift ideas by person and by occasion, as text, each with a way into the game."""
+    i, u = LI[lang], {k: v[LI[lang]] for k, v in F["ui"].items()}
+    names = lambda p: "<ul>" + "".join(f"<li>{e(text(BY[g], lang)[0])}</li>" for g in p["g"]) + "</ul>"
+    who = "".join(f'<article><a href="#who={k}" tabindex="-1" aria-hidden="true"><svg><use href="#f-{k}"/></svg></a><div><h3><a href="#who={k}">{e(p["h"][i])}</a></h3>{names(p)}</div></article>' for k, p in F["people"].items())
+    when = "".join(f'<article><div><h3><a href="#when={k}">{e(p["h"][i])}</a></h3>{names(p)}</div></article>' for k, p in F["moments"].items())
+    return (f'<section class="starters" id="people"><h2>{e(u["people"])}</h2><p>{e(u["peoplep"])}</p><div>{who}</div></section>',
+            f'<section class="starters when" id="occasions"><h2>{e(u["moments"])}</h2><div>{when}</div></section>')
+
+def still():
+    """The parcel as a picture, smiling, for pages without the game."""
+    s = re.sub(r'<path class="pk-hmm".*?/>|<ellipse class="pk-oh".*?/>', "", PARCEL)
+    return s.replace('class="pk"', 'class="parcel"').replace("pkb", "pkc")
+
+def invite(lang, faces=False):
+    """The way into the game from a blog post: a short strip, or the first question itself."""
+    i, u = LI[lang], {k: v[LI[lang]] for k, v in F["ui"].items()}
+    if faces:
+        return (f'<div class="ask-who"><h2>{e(u["ctaw"])}</h2><div>' + "".join(f'<a href="{{F}}#who={k}">{face(k)}<span>{e(o["n"][i])}</span></a>' for k, o in F["opts"]["who"].items()) + "</div></div>")
+    return f'<aside class="invite">{still()}<div><h2>{e(u["ctah"])}</h2><p>{e(u["ctap"])}</p><a class="pill" href="{{F}}">{e(u["ctab"])}</a></div></aside>'
+
 def body(lang, shirts, langs, words, shirt_links):
     i = LI[lang]; u = {k: v[i] for k, v in F["ui"].items()}
+    people, occasions = starters(lang)
     scenes = {"start": "party"} | {k: o["s"] for k, o in F["opts"]["where"].items()}
     sym = "".join(f'<symbol id="s-{s}" viewBox="0 0 640 640" preserveAspectRatio="xMidYMax slice">{worlds.scene(s)}</symbol>' for s in sorted(set(scenes.values())))
     faces = "".join(f'<symbol id="f-{k}" viewBox="0 0 100 100">{worlds.face(k)}</symbol>' for k in F["opts"]["who"])
     d = json.dumps(data(lang, shirts, langs, words), ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
     return f"""<svg width="0" height="0" class="defs" aria-hidden="true">{sym}{faces}</svg>
-<section class="game" id="game"><h1 class="game-name">{e(F['title'][i])}</h1>
+<section class="game" id="game">
 <div class="booth"><svg class="booth-scene" aria-hidden="true"><use href="#s-party"/></svg><div class="pk-box"><div class="pop" aria-hidden="true"></div>{PARCEL}</div><div class="clues" hidden><small>{e(u['peel'])}</small><div></div></div></div>
-<div class="desk"><p class="race" hidden><span><b>{len(GIFTS)}</b> {e(u['running'])}</span><span class="pile" aria-hidden="true">{'<i></i>' * 36}</span></p>
+<div class="desk"><h1 class="game-name">{e(F['title'][i])}</h1><p class="race" hidden><span><b>{len(GIFTS)}</b> {e(u['running'])}</span><span class="pile" aria-hidden="true">{'<i></i>' * 36}</span></p>
 <h2 class="say" tabindex="-1">{e(F['ask']['who'][i])}</h2><div class="answers"></div><noscript><p>{e(u['nojs'])}</p></noscript>
 <form class="line" hidden><label for="line">{e(u['type'])}</label><div><input id="line" maxlength="140" autocomplete="off" placeholder="{e(u['ex'])}"><button class="outline">{e(u['typego'])}</button></div><p role="status"></p></form>
 <div class="steps" hidden><button type="button" class="skip">{e(u['skip'])}</button><button type="button" class="now">{e(u['now'])}</button></div></div></section>
-<section id="ideas"><h2>{e(u['all'].format(n=len(GIFTS)))}</h2><p>{e(u['honest'])}</p><div class="shelf">{ideas(lang, shirt_links)}</div></section>
+{people}<section id="ideas"><h2>{e(u['all'].format(n=len(GIFTS)))}</h2><p>{e(u['honest'])}</p><div class="shelf">{ideas(lang, shirt_links)}</div></section>{occasions}
 <section class="game-faq"><h2>{e(u['faq'])}</h2>{''.join(f'<h3>{e(q)}</h3><p>{e(a)}</p>' for q, a in F['faq'][lang])}</section>
 <div id="paper-card"><img alt="" hidden><svg hidden><use/></svg><p></p></div>
 <script type="application/json" id="data">{d}</script>"""

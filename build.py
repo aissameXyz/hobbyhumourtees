@@ -356,12 +356,17 @@ def finalize():
 # ---------------------------------------------------------------- components
 def art(d, small=False, alt="", lazy=True):
     """The transparent print."""
+    if d["img"] == "finder": return finder.still()
     return f'<img{" loading=lazy" if lazy else ""} src="{{R}}img/{d["slug"]}/{"artwork-sm" if small else "artwork"}.webp" alt="{e(alt)}" width="{d["_art"][0]}" height="{d["_art"][1]}">'
+
+# The parcel can be the cover of a blog post, like a design ("cover": "finder")
+PARCEL = {"img": "finder", "slug": "gift-finder", "color": "#ffd9b0", "sky": "#ffd9b0", "theme": "party"}
 
 def main_img(d):
     return f"{BASE}/img/{d['slug']}/{'1' if d['_imgs'] else 'share'}.jpg"
 
 def moving(d):
+    if d["img"] == "finder": return f'<div class="art">{finder.still()}</div>'
     return worlds.illustration(d["img"], f'{{R}}img/{d["slug"]}/artwork.webp', d["_art"])
 
 def world(d, label=""):
@@ -429,7 +434,7 @@ def hobby_entity(slug, name):
 def build_lang(lang):
     t = T[lang]; w = W[lang]; o = OPT[lang]; P = PREFIX[lang]; HOME = f"{BASE}/{P}"
     ds, ns, gs = localize(lang)
-    dby = {d["slug"]: d for d in ds}; dimg = {d["img"]: d for d in ds}; gby = {g["slug"]: g for g in gs}; nby = {n["slug"]: n for n in ns}
+    dby = {d["slug"]: d for d in ds}; dimg = {d["img"]: d for d in ds} | {"finder": PARCEL}; gby = {g["slug"]: g for g in gs}; nby = {n["slug"]: n for n in ns}
     in_gift = lambda g: [d for d in ds if g["slug"] in d.get("tags", [])]
     niche_ds = lambda s: [d for d in ds if d["niche"] == s]
     lp_guides = [g for g in guides]
@@ -471,10 +476,10 @@ def build_lang(lang):
          extra_head=f'<link rel="preload" as="image" href="{"../" * P.count("/")}img/{first["slug"]}/artwork.webp">', world=first["sky"])
 
     # ---------- gift finder (the guessing game, see finder.py)
-    f_ = lambda k: finder.F[k][LI[lang]]
+    f_ = lambda k: finder.F[k][LI[lang]].replace("{n}", str(len(finder.GIFTS)))
     shirts = [{"id": d["img"], "shirt": True, "slug": d["slug"], "name": d["name"], "quip": d["quip"], "why": d["why"][lang], "color": d["color"], "size": d["_art"],
                "tags": [finder.NICHE[d["niche"]]] if d["niche"] in finder.NICHE else [], "whens": [WHEN_SHIRT[d["niche"]]] if d["niche"] in WHEN_SHIRT else [],
-               "lang": print_lang(d), "offers": [{"store": s_, "item": i_, "url": u_, "label": PRODUCT_NAMES[lang][i_]} for s_, i_, u_ in offers(d)]} for d in show]
+               **({"for": d["for"]} if "for" in d else {}), "lang": print_lang(d), "offers": [{"store": s_, "item": i_, "url": u_, "label": PRODUCT_NAMES[lang][i_]} for s_, i_, u_ in offers(d)]} for d in show]
     links = {}
     for n in ns:
         if n["slug"] in finder.NICHE: links.setdefault(finder.NICHE[n["slug"]], []).append((f"{{L}}niches/{n['slug']}/", n["title"]))
@@ -483,8 +488,13 @@ def build_lang(lang):
     ld = [{"@context": "https://schema.org", "@type": "WebPage", "@id": u, "url": u, "name": f_("title"), "description": f_("seo_desc"), "inLanguage": lang,
            "isPartOf": {"@id": SITE_ID}, "publisher": {"@id": ORG_ID},
            "breadcrumb": crumbs([(t["home"], HOME), (w["gift"], u)])},
+          {"@context": "https://schema.org", "@type": "WebApplication", "@id": u + "#app", "name": f_("app"), "url": u, "description": f_("seo_desc"), "inLanguage": lang, "applicationCategory": "LifestyleApplication",
+           "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "isAccessibleForFree": True, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"},
+           "image": f"{BASE}/img/gift-finder/share-{lang}.jpg", "publisher": {"@id": ORG_ID}},
           {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in finder.F["faq"][lang]]}]
-    page("finder", lang, f"{P}{FINDER[lang]}/index.html", f_("seo_title"), f_("seo_desc"), body, jsonld=ld, world="#ffd9b0")
+    gp = [g for g in guides if g["cover"] == "finder" and lbase(g["lang"]) == lang]
+    if gp: body += f'<section class="game-faq"><h2>{e(t["guides_h"])}</h2>{posts(gp + [g for g in guides if g not in gp and lbase(g["lang"]) == lang and g.get("cat", "gifts") == "gifts"][:3])}</section>'
+    page("finder", lang, f"{P}{FINDER[lang]}/index.html", f_("seo_title"), f_("seo_desc"), body, og_img=f"{BASE}/img/gift-finder/share-{lang}.jpg", jsonld=ld, world="#ffd9b0")
 
     # ---------- niches = topic hubs (pillar page per hobby)
     for n in ns:
@@ -593,6 +603,8 @@ def build_lang(lang):
             elif k == "h3": parts.append(f"<h3>{e(v)}</h3>")
             elif k == "ul": parts.append("<ul>" + "".join(f"<li>{e(x)}</li>" for x in v) + "</ul>")
             elif k == "design": parts.append(f'<div class="inline-design">{card(dby[v], lang)}<div><p>{e(dby[v]["summary"])}</p>{offer_links(dby[v], lang)}</div></div>')
+            elif k == "play": parts.append(finder.invite(lang, faces=True).replace("{F}", fi))
+            elif k == "img": parts.append(f'<img class="shot" loading="lazy" src="{{R}}img/gift-finder/{v[0]}" alt="{e(v[1])}" width="{v[2]}" height="{v[3]}">')
             elif k == "a": parts.append(f'<p class="more-link"><a href="{{L}}{e(v[0])}">{e(v[1])}</a></p>')
         cover = dimg[g["cover"]]
         gn = guide_niche(g)
@@ -605,14 +617,15 @@ def build_lang(lang):
         by = f'<p class="by">{e(t["cat_" + g.get("cat", "gifts")])}, <time datetime="{g.get("date", TODAY)}">{g.get("date", TODAY)}</time></p>'
         body = f"""<article class="design post {tint(cover)}">
 {feature(cover, g['title'], "", f'<a href="{{L}}blog/">← Blog</a>{crumb_hub}', by)}
-<div class="prose">{''.join(parts)}{hub_more}</div>
+<div class="prose">{''.join(parts)}{hub_more}{finder.invite(lang).replace("{F}", fi) if g.get("cat", "gifts") == "gifts" and g["cover"] != "finder" else ""}</div>
 <section class="sec"><h2>{e(t['more_posts'])}</h2>{posts(rel[:4])}</section></article>"""
+        photo = f"{BASE}/img/gift-finder/share-{lang}.jpg" if cover is PARCEL else f"{BASE}/img/{cover['slug']}/1.jpg"
         u = f"{HOME}blog/{g['slug']}/"
         gd = [dby[s_] for s_ in g["designs"] if s_ in dby]
         topics = [nby[x] for x in dict.fromkeys(d["niche"] for d in gd)]
         trail = [(t["home"], HOME), ("Blog", f"{HOME}blog/")] + ([(hub["name"], f"{HOME}niches/{hub['slug']}/")] if hub else []) + [(g["title"], u)]
         ld = [{"@context": "https://schema.org", "@type": "BlogPosting", "@id": u + "#article", "url": u, "headline": g["title"], "inLanguage": g["lang"], "description": g["desc"],
-               "image": f"{BASE}/img/{cover['slug']}/1.jpg", "datePublished": g.get("date", TODAY), "dateModified": g.get("updated", g.get("date", TODAY)),
+               "image": photo, "datePublished": g.get("date", TODAY), "dateModified": g.get("updated", g.get("date", TODAY)),
                "articleSection": t["cat_" + g.get("cat", "gifts")],
                "author": {"@type": "Organization", "@id": ORG_ID, "name": BRAND, "url": BASE + "/"},
                "publisher": {"@type": "Organization", "@id": ORG_ID, "name": BRAND, "logo": {"@type": "ImageObject", "url": BASE + "/img/brand/logo-512.png"}},
@@ -621,8 +634,8 @@ def build_lang(lang):
                "mentions": [{"@type": "VisualArtwork", "name": d["name"], "url": f"{HOME}designs/{d['slug']}/"} for d in gd],
                "mainEntityOfPage": u},
               {"@context": "https://schema.org", **crumbs(trail)}]
-        page(f"guide:{g['slug']}", lang, f"{P}blog/{g['slug']}/index.html", g["title"], g["desc"], body,
-             og_img=f"{BASE}/img/{cover['slug']}/1.jpg", og_type="article", html_lang=g["lang"],
+        page(f"guide:{g.get('set', g['slug'])}", lang, f"{P}blog/{g['slug']}/index.html", g["title"], g["desc"], body,
+             og_img=photo, og_type="article", html_lang=g["lang"],
              extra_head=f'<meta property="article:published_time" content="{g.get("date", TODAY)}">' + (f'\n<meta property="article:section" content="{e(hub["name"])}">' if hub else ""), jsonld=ld, world=cover["sky"])
 
     # ---------- blog index
@@ -675,6 +688,7 @@ def main():
     open(os.path.join(OUT, "assets", "gift-icons.svg"), "w", encoding="utf-8").write(finder.icons())
     shutil.copytree(os.path.join(SRC, "fonts"), os.path.join(OUT, "assets", "fonts"))
     build_images()
+    shutil.copytree(os.path.join(SRC, "images", "gift-finder"), os.path.join(OUT, "img", "gift-finder"), dirs_exist_ok=True)  # share pictures and screenshots of the game
     for l in LANGS: build_lang(l)
     urls = finalize()
     sm = ['<?xml version="1.0" encoding="UTF-8"?>',
@@ -684,6 +698,9 @@ def main():
         if key.startswith("design:"):
             d = next(x for x in base_designs if x["slug"] == key[7:])
             imgs = "".join(f"<image:image><image:loc>{BASE}/img/{d['slug']}/{i[0]}.jpg</image:loc></image:image>" for i in d["_imgs"])
+        if key == "finder" or key == "guide:gift-quiz":
+            l = next(l for l in LANGS if alts.get(l) == u)
+            imgs = f"<image:image><image:loc>{BASE}/img/gift-finder/share-{l}.jpg</image:loc></image:image>"
         al = "".join(f'<xhtml:link rel="alternate" hreflang="{l}" href="{a}"/>' for l, a in alts.items()) if len(alts) > 1 else ""
         sm.append(f"<url><loc>{u}</loc><lastmod>{lm}</lastmod>{al}{imgs}</url>")
     sm.append("</urlset>")

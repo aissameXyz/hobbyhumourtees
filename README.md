@@ -43,3 +43,6 @@ A guessing game: a talking parcel asks up to nine questions and unwraps its gues
 - `src/icons/`: Phosphor Icons, duotone, MIT licence (`LICENSE.txt`). Icon names: phosphoricons.com. Copy a new one there before using it.
 - Answers stay in the part of the address after `#`; the gift card text never leaves the device.
 - Shop links of the general ideas are plain Amazon searches, without a referral code. Shirts without an Amazon link stay out until they have one.
+- `people` and `moments` in `src/finder.json` are the lists by person and by occasion under the game (idea ids from `gifts.txt`, checked when building). `{n}` in the copy becomes the number of ideas.
+- A shirt that only suits some people gets `"for": ["dad"]` in `src/site.json`.
+- Blog posts can use the parcel as `"cover": "finder"`, the block `["play", ""]` (the first question, as links into the game) and `["img", [file, alt, width, height]]` for a picture in `src/images/gift-finder/`. Posts with the same `"set"` are translations of each other. Every other gift post ends with an invitation to play.

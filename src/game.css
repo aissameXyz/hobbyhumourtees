@@ -1,7 +1,7 @@
 /* The gift guessing game (finder pages only) */
 .defs{position:absolute}
 .game{display:grid;grid-template-columns:minmax(300px,38%) 1fr;min-height:min(760px,calc(100vh - 90px));border-bottom:var(--line);scroll-margin-top:0}
-.game-name{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden;white-space:nowrap}
+.game-name{font:700 17px/1.3 Text,sans-serif;letter-spacing:0;margin-bottom:-6px}.done .game-name{margin-bottom:4px}
 .booth{position:relative;isolation:isolate;overflow:hidden;border-right:var(--line);display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding:20px 20px 22px;min-height:440px}
 .booth-scene{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
 .pk-box{position:relative;width:min(84%,370px)}
@@ -109,6 +109,16 @@
 .shelf li{margin:0 0 10px}
 .shelf .actions{display:flex;flex-wrap:wrap;gap:10px;padding:6px 14px 18px}
 .shelf .actions a{font-size:15px;padding:9px 15px;text-align:center}
+.starters{padding:4vw var(--edge) 0}
+.starters>p{max-width:70ch;margin-top:18px}
+.starters>div{display:grid;grid-template-columns:repeat(3,1fr);gap:0 4vw;margin-top:22px}
+.starters article{padding:18px 0;border-top:2px dashed;display:flex;gap:16px;min-width:0}
+.starters svg{width:74px;height:74px;display:block;transition:rotate .2s}
+.starters article:hover svg{rotate:-6deg}
+.starters h3{font-size:20px}.starters h3 a{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:2px}
+.starters h3 a:hover{background:var(--yellow)}
+.starters ul{list-style:none;margin:8px 0 0;padding:0;font-size:16px;line-height:1.4}
+.starters.when{padding:0 var(--edge) 4vw}
 .game-faq{padding:2vw var(--edge) 6vw}
 .game-faq h3{margin:26px 0 8px}
 .game-faq p{max-width:75ch}
@@ -150,7 +160,8 @@
  .guesses{grid-template-columns:1fr}
  .gift{height:190px}.gift svg{width:120px;height:120px}.gift img{height:168px}
  .shelf{columns:1}
- #ideas,.game-faq{padding-inline:14px}
+ #ideas,.game-faq,.starters{padding-inline:14px}.starters>div{grid-template-columns:1fr}.starters.when>div{grid-template-columns:1fr 1fr;gap:0 18px}
+ .game-name{text-align:center;font-size:15px;margin:-8px 0 6px}
 }
 @media(max-width:360px){.stamp{font-size:13px}.line div{flex-wrap:wrap}}
 @media print{#paper-card svg{width:52mm;height:52mm;margin:auto;display:block}}
