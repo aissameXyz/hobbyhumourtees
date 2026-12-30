@@ -167,12 +167,12 @@ Game day paid for | Cover the pitch or field fee for them and a friend.
 Ein bezahlter Spieltag | Übernimm Platz- oder Spielfeldgebühr für zwei.
 Una giornata di gioco pagata | Offri il campo a chi riceve il regalo e a un amico.
 
-dartflights; target; 1; tas; p; darts;
+dartflights; paper-plane-tilt; 1; tas; p; darts;
 Set of dart flights and stems | Always needed, never bought in time.
 Dart Flights und Schäfte im Set | Immer gebraucht, nie rechtzeitig gekauft.
 Set di alette e astine per freccette | Servono sempre, non si comprano mai in tempo.
 
-dartsurround; circle-dashed; 2; tas; pf; darts;
+dartsurround; target; 2; tas; pf; darts;
 Dartboard surround | Kind to the wall behind the board.
 Dartscheiben Auffangring | Gut für die Wand hinter der Scheibe.
 Protezione da parete per bersaglio | Un regalo anche per il muro dietro al bersaglio.

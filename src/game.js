@@ -57,7 +57,7 @@ if (document.getElementById('game')) (() => {
   const label = k => k === 'joke' ? opts.joke[a.joke].n : opts[k][a[k]].n
   function view(v) {
     const s = use('#s-' + opts.where[v].s), u = s.firstChild
-    s.setAttribute('viewBox', '0 ' + ({out: 150, sport: 110, sofa: 90, kitchen: 60, shed: 40}[v] || 40) + ' 640 427'); u.setAttribute('width', 640); u.setAttribute('height', 640)
+    s.setAttribute('preserveAspectRatio', 'xMidYMid slice'); s.setAttribute('viewBox', '0 ' + ({out: 150, sport: 110, sofa: 90, kitchen: 60, shed: 40}[v] || 40) + ' 640 427'); u.setAttribute('width', 640); u.setAttribute('height', 640)
     if (v === 'social') ['friend', 'colleague', 'partner'].forEach((f, j) => { const x = u.cloneNode(); x.setAttribute('href', '#f-' + f); for (const [k, n] of [['x', 40 + j * 180], ['y', 245], ['width', 210], ['height', 222]]) x.setAttribute(k, n); s.append(x) })
     return s
   }
