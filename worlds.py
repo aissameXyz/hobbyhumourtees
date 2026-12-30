@@ -94,9 +94,46 @@ SCENES = {
     "party": '<path d="M0 470H640V640H0Z" fill="#c9583f"/><path d="M0 470H640V486H0Z" fill="#fff2da"/><path d="M0 60Q160 170 320 70T640 60" fill="none" stroke="#284b4d" stroke-width="5"/><g stroke="#284b4d" stroke-width="3">'
              + _rep(12, lambda j: f'<circle cx="{26 + j * 53}" cy="{98 + 24 * sin(j * 1.05):.0f}" r="13" fill="{("#ff8d5c", "#ffd65a", "#6fc3b2", "#f2718a")[j % 4]}"/>') + '</g><g class="confetti">'
              + _rep(40, lambda j: f'<rect width="8" height="18" rx="3" fill="{("#e2583f", "#ffd65a", "#4aa694")[j % 3]}" transform="translate({j * 187 % 640} {150 + j * 57 % 300}) rotate({j * 27})"/>') + '</g>',
+    "room": '<rect width="640" height="640" fill="#f5b98a"/><g stroke="#eda775" stroke-width="16">' + _rep(9, lambda j: f'<path d="M{j * 80 + 8} 0V470"/>') + '</g><path d="M0 462H640V640H0Z" fill="#b9694a"/><path d="M0 462H640V478H0Z" fill="#fff2da"/>'
+            '<g stroke="#430d31" stroke-width="6" stroke-linejoin="round"><rect x="46" y="70" width="170" height="190" rx="8" fill="#a9dbe8"/><path d="M131 70V260M46 160H216" fill="none"/><path d="M36 60H86Q82 190 40 268ZM226 60H176Q180 190 222 268Z" fill="#e2583f"/><rect x="292" y="84" width="112" height="86" rx="4" fill="#fff2da"/><path d="M300 162l30 -40 22 24 18 -14 26 30Z" fill="#6fae7c"/><path d="M546 470V190" fill="none"/><path d="M504 190L522 108H570L588 190Z" fill="#ffdf43"/><path d="M40 330Q40 296 76 296H470Q506 296 506 330V400H40Z" fill="#3f8c8c"/><path d="M18 372Q18 346 44 346T72 372V410H474V372Q474 346 500 346T528 372V486H18Z" fill="#4fa3a0"/><path d="M40 486V506M506 486V506" fill="none"/></g><ellipse cx="320" cy="572" rx="270" ry="40" fill="#ffd98e" stroke="#430d31" stroke-width="5"/>',
+    "kitchen": '<rect width="640" height="640" fill="#cfe8df"/><g stroke="#b2d5c9" stroke-width="4">' + _rep(9, lambda j: f'<path d="M{j * 80} 0V420M0 {j * 52}H640"/>') + '</g><g stroke="#430d31" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"><path d="M40 84H600" fill="none"/>'
+               '<path d="M110 84v34M230 84v30M350 84v38M480 84v30" fill="none"/><circle cx="110" cy="158" r="38" fill="#4d5a63"/><path d="M192 118h78v46q0 18 -18 18h-42q-18 0 -18 -18Z" fill="#e2583f"/><circle cx="350" cy="166" r="42" fill="#f6b84a"/><path d="M446 118h70l-10 66h-50Z" fill="#fff2da"/>'
+               '<rect x="26" y="300" width="80" height="118" rx="12" fill="#ffdf43"/><rect x="528" y="270" width="84" height="148" rx="10" fill="#e2583f"/><path d="M540 306h60" fill="none"/><path d="M0 418H640V452H0Z" fill="#fff2da"/><path d="M0 452H640V650H0Z" fill="#4f9c8c"/><path d="M214 452V640M426 452V640M90 486h36M302 486h36M516 486h36" fill="none"/></g><path d="M0 590H640V640H0Z" fill="#c9794f"/>',
+    "workshop": '<rect width="640" height="640" fill="#e9b872"/><g fill="#c98f49">' + _rep(170, lambda j: f'<circle cx="{j % 17 * 40}" cy="{j // 17 * 40 + 16}" r="4"/>') + '</g><g stroke="#430d31" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">'
+                '<g transform="translate(70 70) rotate(-8)"><path d="M22 40V170H42V40Z" fill="#d06a3c"/><path d="M-10 0H70V40H-10Z" fill="#78909a"/></g><g transform="translate(196 60)"><path d="M0 0H130L112 44H0Z" fill="#b9cdd2"/><path d="M-46 0H0V44H-30Z" fill="#d06a3c"/></g><g transform="translate(200 150)"><path d="M0 0h26v60h-26Z" fill="#e2583f"/><path d="M9 60h8v66h-8Z" fill="#b9cdd2"/></g><g transform="translate(400 52)"><circle cx="56" cy="56" r="54" fill="#ffdf43"/><circle cx="56" cy="56" r="20" fill="#fff2da"/></g><g transform="translate(556 60) rotate(6)"><path d="M0 0q-22 24 0 46V150h24V46q22 -22 0 -46v24H0Z" fill="#b9cdd2"/></g><path d="M0 424H640V466H0Z" fill="#a85f35"/><path d="M30 466V640M610 466V640" stroke-width="30"/><path d="M36 366h96v58H36Z" fill="#3f8c8c"/><path d="M66 366v-20h36v20" fill="none"/><path d="M516 388h90v36h-90Z" fill="#f6b84a"/></g><path d="M0 596H640V640H0Z" fill="#7c5a4c"/>',
     "hearts": '<g class="mist">' + _rep(16, lambda j: f'<path fill="#ff7699" transform="translate({j * 179 % 640} {j * 75 % 640}) rotate({22 if j % 2 else -22})" d="M0 0C-45-50-75 0 0 50C75 0 45-50 0 0"/>') + '</g>',
 }
 
 def stage(sky, theme):
     """The square illustrated backdrop on inner pages."""
     return f'<svg viewBox="0 0 640 640" aria-hidden="true" class="backdrop"><defs><linearGradient id="wash" x2="0" y2="1"><stop stop-color="{sky}"/><stop offset=".69" stop-color="#fff4d9"/></linearGradient></defs><rect height="640" width="640" fill="url(#wash)"/>{SCENES[theme]}<ellipse cx="320" cy="589" rx="204" ry="21" fill="#2b0d322e"/></svg>'
+
+def scene(theme):
+    """A backdrop for the gift finder, without the page's sky gradient."""
+    return f'<rect width="640" height="640" fill="{dict(trail="#cfe3d0", party="#ffd9b0").get(theme, "#bfe3df")}"/>{SCENES[theme]}'
+
+# The people of the gift finder: skin, hair, shirt, hair behind the head, hair in front, extras
+_CAP = '<path d="M25 42Q25 17 50 17T75 42Q62 33 50 33T25 42Z"/>'
+_GLASSES = '<g fill="#ffffff55"><circle cx="41" cy="48" r="8"/><circle cx="59" cy="48" r="8"/></g><path fill="none" d="M49 48h2"/>'
+FACES = {
+    "mum": ("#f3b98d", "#7a3b25", "#e2583f", '<path d="M22 42Q22 14 50 14T78 42V66Q78 76 66 76H34Q22 76 22 66Z"/>', '<path d="M26 44Q30 24 54 24Q72 26 74 44Q62 42 54 32Q44 44 26 44Z"/>', ""),
+    "dad": ("#c98558", "#2f2430", "#3f8c8c", "", _CAP, '<path fill="HAIR" d="M27 54Q29 78 50 79T73 54Q66 64 50 63T27 54Z"/><path fill="#fff" d="M43 68q7 5 14 0Z"/>'),
+    "partner": ("#8d5638", "#2a1a24", "#ffdf43", '<circle cx="50" cy="38" r="30"/>', '<path d="M27 42Q34 24 50 25T73 42Q60 34 50 34T27 42Z"/>', '<path fill="#e84a6f" d="M80 30c-9 -12 -20 2 0 14c20 -12 9 -26 0 -14Z"/>'),
+    "friend": ("#ffd3ae", "#f0a63a", "#7d6bd0", '<path d="M24 40Q22 14 50 14T76 40L80 58H20Z"/>', '<path d="M26 44V34Q50 20 74 34V44Q50 36 26 44Z"/>', ""),
+    "sibling": ("#e8a97e", "#a4452a", "#98bf63", "", '<path d="M24 44Q20 26 30 24Q34 12 46 18Q56 8 64 18Q78 18 76 44Q66 34 50 35T24 44Z"/>', '<g stroke="none" fill="#b86a45"><circle cx="35" cy="57" r="1.8"/><circle cx="40" cy="60" r="1.8"/><circle cx="60" cy="60" r="1.8"/><circle cx="65" cy="57" r="1.8"/></g>'),
+    "grandma": ("#f7c9a6", "#e4e2ea", "#c65f8e", '<circle cx="50" cy="15" r="12"/>', '<path d="M24 44Q22 18 50 18T76 44Q64 40 50 28Q36 40 24 44Z"/>', _GLASSES),
+    "grandpa": ("#e9b48d", "#efeef2", "#6f8f4a", '<circle cx="26" cy="47" r="7"/><circle cx="74" cy="47" r="7"/>', '<path fill="#8b5a3a" d="M24 36Q28 14 50 14T76 36L86 40H24Z"/>', _GLASSES + '<path fill="HAIR" d="M36 60Q44 54 50 60Q56 54 64 60Q58 68 50 64Q42 68 36 60Z"/>'),
+    "colleague": ("#a86a45", "#3a2530", "#fff2da", '<path d="M25 40Q24 14 50 14T75 40V56H25Z"/>', '<path d="M26 42Q32 22 50 23T74 42Q56 40 44 30Q38 40 26 42Z"/>', '<path fill="#e2583f" d="M46 80h8l4 20H42Z"/>' + _GLASSES),
+    "teen": ("#ffcfa6", "#4b7fc4", "#430d31", '<path d="M23 44Q23 14 50 14T77 44V60H23Z"/>', '<path d="M24 46Q26 20 54 20T76 40Q64 50 44 34Q38 46 24 46Z"/>', '<path fill="none" stroke-width="5" d="M23 48Q20 10 50 10T77 48"/><rect x="17" y="42" width="11" height="17" rx="5" fill="#ffdf43"/><rect x="72" y="42" width="11" height="17" rx="5" fill="#ffdf43"/>'),
+    "child": ("#d99768", "#33222d", "#f96443", '<circle cx="21" cy="30" r="12"/><circle cx="79" cy="30" r="12"/>', _CAP, '<path fill="#fff" d="M43 63q7 9 14 0Z"/>'),
+    "baby": ("#ffd9bd", "#c98a4b", "#a9dbe8", "", '<path fill="none" d="M50 22q-9 -10 1 -13q8 1 3 8"/>', '<circle cx="50" cy="64" r="7" fill="#ffdf43"/><circle cx="50" cy="64" r="2.5" fill="INK"/>'),
+    "new": ("#b9a3c4", "#8c739b", "#8c739b", "", '<path d="M24 38Q28 16 50 16T76 38L90 42H12Z" fill="#6d4f80"/>', '<rect x="28" y="42" width="44" height="13" rx="6" fill="#6d4f80"/>'),
+}
+
+def face(kind):
+    skin, hair, shirt, back, front, extra = FACES[kind]
+    extra = extra.replace("HAIR", hair).replace("INK", "#430d31")
+    eyes = "" if kind == "new" else '<g fill="#430d31" stroke="none"><circle cx="41" cy="48" r="3"/><circle cx="59" cy="48" r="3"/></g>'
+    mouth = "" if kind in ("dad", "baby", "child", "grandpa") else '<path fill="none" d="M42 61q8 7 16 0"/>'
+    return (f'<g stroke="#430d31" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><g fill="{hair}">{back}</g><path fill="{shirt}" d="M12 104Q14 80 38 78H62Q86 80 88 104Z"/><path fill="{skin}" d="M42 66H58V80Q50 88 42 80Z"/>'
+            f'<circle cx="50" cy="46" r="25" fill="{skin}"/>{mouth}<g fill="{hair}">{front}</g>{extra}{eyes}</g>')

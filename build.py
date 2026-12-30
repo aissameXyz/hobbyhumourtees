@@ -12,7 +12,7 @@ Run:  pip install pillow && python3 build.py
 """
 import json, os, shutil, html, datetime, copy, hashlib
 from PIL import Image
-import worlds
+import finder, worlds
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(ROOT, "src")
@@ -25,7 +25,7 @@ LASTMOD_FILE = os.path.join(SRC, "lastmod.json")
 BASE = cfg["base_url"].rstrip("/")
 BRAND = cfg["brand"]
 PIN = cfg["pinterest"]
-JS_V = hashlib.sha1(b"".join(open(os.path.join(SRC, f), "rb").read() for f in ("site.js", "match.js"))).hexdigest()[:8]
+JS_V = hashlib.sha1(b"".join(open(os.path.join(SRC, f), "rb").read() for f in ("site.js", "match.js", "game.js", "game.css"))).hexdigest()[:8]
 CSS_V = hashlib.sha1(open(os.path.join(SRC, "site.css"), "rb").read()).hexdigest()[:8]
 TODAY = datetime.date.today().isoformat()
 YEAR = datetime.date.today().year
@@ -114,7 +114,7 @@ LEGAL = {
    priv="Privacy", p1="This website does not use cookies, analytics, advertising trackers, social media plugins or contact forms, and it does not collect or store personal data from you. If you close the language bar, your choice is saved only in your own browser (local storage) so the bar does not come back. You can clear it at any time in your browser settings.",
    host="Hosting.", p2="The site is hosted on GitHub Pages (GitHub, Inc., USA). When you open a page, GitHub processes technical data such as your IP address in server logs to deliver the site and keep it secure. We have no access to those logs.", gh="GitHub Privacy Statement",
    search="Search engines.", p_search="We use Google Search Console to see how the site appears in Google search results. It works with aggregated search data from Google and does not place any code or cookie on this website.",
-   links="Links to Amazon and Pinterest.", p3="Buttons on this site link to Amazon product pages and to Pinterest. Nothing is sent to those sites until you click. Once you follow a link, the privacy policy of that site applies. The links are plain links, not affiliate links.",
+   links="Links to Amazon and Pinterest.", p3="Buttons on this site link to Amazon product and search pages and to Pinterest. Nothing is sent to those sites until you click. Once you follow a link, the privacy policy of that site applies. The links are plain links, not affiliate links.",
    rights="Your rights.", p4="Because this website does not collect personal data, there is nothing we hold about you. For questions about orders or your Amazon account, please contact Amazon customer service.", tm="Trademarks",
    p5=f"Amazon is a trademark of Amazon.com, Inc. or its affiliates. Pinterest is a trademark of Pinterest, Inc. {BRAND} is not affiliated with or endorsed by Amazon or Pinterest.", upd="Last updated"),
  "de": dict(t="Nutzungsbedingungen & Datenschutz",
@@ -129,7 +129,7 @@ LEGAL = {
    priv="Datenschutz", p1="Diese Website verwendet keine Cookies, keine Analyse- oder Werbe-Tracker, keine Social-Media-Plugins und keine Kontaktformulare und erhebt oder speichert keine personenbezogenen Daten von dir. Wenn du die Sprachleiste schließt, wird diese Wahl nur in deinem eigenen Browser (Local Storage) gespeichert, damit die Leiste nicht wieder erscheint. Du kannst sie jederzeit in deinen Browser-Einstellungen löschen.",
    host="Hosting.", p2="Die Website wird bei GitHub Pages (GitHub, Inc., USA) gehostet. Beim Aufruf einer Seite verarbeitet GitHub technische Daten wie deine IP-Adresse in Server-Logs, um die Seite auszuliefern und abzusichern. Wir haben keinen Zugriff auf diese Logs.", gh="Datenschutzerklärung von GitHub",
    search="Suchmaschinen.", p_search="Wir nutzen die Google Search Console, um zu sehen, wie die Website in der Google Suche erscheint. Sie arbeitet mit zusammengefassten Suchdaten von Google und bindet keinen Code und kein Cookie auf dieser Website ein.",
-   links="Links zu Amazon und Pinterest.", p3="Schaltflächen auf dieser Website verlinken auf Amazon Produktseiten und auf Pinterest. Erst beim Klick wird etwas an diese Seiten übertragen. Sobald du einem Link folgst, gilt die Datenschutzerklärung der jeweiligen Seite. Es handelt sich um einfache Links, keine Affiliate-Links.",
+   links="Links zu Amazon und Pinterest.", p3="Schaltflächen auf dieser Website verlinken auf Amazon Produkt- und Suchseiten und auf Pinterest. Erst beim Klick wird etwas an diese Seiten übertragen. Sobald du einem Link folgst, gilt die Datenschutzerklärung der jeweiligen Seite. Es handelt sich um einfache Links, keine Affiliate-Links.",
    rights="Deine Rechte.", p4="Da diese Website keine personenbezogenen Daten erhebt, liegen uns keine Daten über dich vor. Bei Fragen zu Bestellungen oder deinem Amazon Konto wende dich bitte an den Amazon Kundenservice.", tm="Marken",
    p5=f"Amazon ist eine Marke von Amazon.com, Inc. oder verbundenen Unternehmen. Pinterest ist eine Marke von Pinterest, Inc. {BRAND} steht in keiner Verbindung zu Amazon oder Pinterest und wird von ihnen nicht unterstützt.", upd="Stand"),
  "it": dict(t="Termini e privacy",
@@ -144,7 +144,7 @@ LEGAL = {
    priv="Privacy", p1="Questo sito non usa cookie, strumenti di analisi, tracker pubblicitari, plugin social o moduli di contatto e non raccoglie né conserva i tuoi dati personali. Se chiudi la barra della lingua, la scelta viene salvata solo nel tuo browser (local storage) perché la barra non ricompaia. Puoi cancellarla in qualsiasi momento dalle impostazioni del browser.",
    host="Hosting.", p2="Il sito è ospitato su GitHub Pages (GitHub, Inc., USA). Quando apri una pagina, GitHub tratta dati tecnici come il tuo indirizzo IP nei log del server per fornire il sito e proteggerlo. Non abbiamo accesso a questi log.", gh="Informativa privacy di GitHub",
    search="Motori di ricerca.", p_search="Usiamo Google Search Console per vedere come il sito appare nei risultati di Google. Lavora con dati di ricerca aggregati di Google e non inserisce alcun codice o cookie in questo sito.",
-   links="Link ad Amazon e Pinterest.", p3="I pulsanti di questo sito portano alle pagine prodotto di Amazon e a Pinterest. Nulla viene inviato a questi siti finché non clicchi. Quando segui un link, si applica l'informativa privacy di quel sito. Sono link semplici, non link di affiliazione.",
+   links="Link ad Amazon e Pinterest.", p3="I pulsanti di questo sito portano a pagine prodotto e di ricerca di Amazon e a Pinterest. Nulla viene inviato a questi siti finché non clicchi. Quando segui un link, si applica l'informativa privacy di quel sito. Sono link semplici, non link di affiliazione.",
    rights="I tuoi diritti.", p4="Poiché questo sito non raccoglie dati personali, non conserviamo alcun dato su di te. Per domande su ordini o sul tuo account Amazon, contatta l'assistenza clienti di Amazon.", tm="Marchi",
    p5=f"Amazon è un marchio di Amazon.com, Inc. o delle sue affiliate. Pinterest è un marchio di Pinterest, Inc. {BRAND} non è affiliato né approvato da Amazon o Pinterest.", upd="Ultimo aggiornamento"),
 }
@@ -287,7 +287,8 @@ def page(key, lang, path, title, desc, body, og_img=None, og_type="website", ext
 <link rel="preload" as="font" type="font/woff2" href="{r}assets/fonts/display.woff2" crossorigin>
 <link rel="stylesheet" href="{r}assets/site.css?v={CSS_V}">
 <noscript><style>.picker,.menu,#locale{{display:none}}header{{flex-wrap:wrap}}nav{{display:flex;flex-wrap:wrap}}</style></noscript>
-{f'<script defer src="{r}assets/match.js?v={JS_V}"></script>' if key == "finder" else ''}<script defer src="{r}assets/site.js?v={JS_V}"></script>
+<script defer src="{r}assets/site.js?v={JS_V}"></script>
+{f'<link rel="stylesheet" href="{r}assets/game.css?v={JS_V}"><script defer src="{r}assets/match.js?v={JS_V}"></script><script defer src="{r}assets/game.js?v={JS_V}"></script>' if key == "finder" else ''}
 {extra_head}
 {''.join('<script type="application/ld+json">' + json.dumps(j, ensure_ascii=False).replace('<', chr(92) + 'u003c') + '</script>' for j in lds)}
 </head>
@@ -373,7 +374,14 @@ def tint(d):
 
 def card(d, lang):
     o = OPT[lang]
-    return f'<a class="card" href="{{L}}designs/{d["slug"]}/"><div style="background:{d["color"]}">{art(d, alt=d["summary"])}</div><small>{e(o["hobby"][d["niche"]])} · {e(o["language"][lbase(d["lang"])])}{"" if offers(d) else " · " + e(W[lang]["soon"])}</small><h3 lang="{d["lang"]}">{e(d["name"])}\u00a0↗</h3></a>'
+    return f'<a class="card" href="{{L}}designs/{d["slug"]}/"><div style="background:{d["color"]}">{art(d, alt=d["summary"])}</div><small>{e(o["hobby"][d["niche"]])} · {e(o["language"][print_lang(d)])}{"" if offers(d) else " · " + e(W[lang]["soon"])}</small><h3 lang="{d["lang"]}">{e(d["name"])}\u00a0↗</h3></a>'
+
+# Designs for a moment rather than a hobby: the occasion that calls for them in the gift finder
+WHEN_SHIRT = {"retirement": "retire", "graduation": "graduation", "new-baby": "newbaby", "anti-valentines": "valentine"}
+
+def print_lang(d):
+    """The language of the words on the print ("print" in site.json when it is not the language of the page texts)."""
+    return lbase(d.get("print") or d["lang"])
 
 def offers(d):
     """Every live listing as (store, item, url)."""
@@ -438,10 +446,6 @@ def build_lang(lang):
     def grid(dl): return f'<div class="grid">{"".join(card(d, lang) for d in dl)}</div>'
     live = live_first(ds)
     show = [d for d in live if offers(d)]  # the slider and the finder only show what can be bought
-    used = {"who": {x for d in show for x in d["who"]}, "when": {x for d in show for x in d["when"]}, "hobby": {d["niche"] for d in show},
-            "mood": {d["mood"] for d in show}, "language": {lbase(d["lang"]) for d in show},
-            "store": {x[0] for d in show for x in offers(d)}, "item": {x[1] for d in show for x in offers(d)}}
-    fo = {g: {k: v for k, v in x.items() if k in used[g]} for g, x in o.items()}
 
     # ---------- home
     def slide(d, n):
@@ -466,38 +470,21 @@ def build_lang(lang):
     page("home", lang, f"{P}index.html", t["title_home"], t["desc_home"], body, jsonld=ld,
          extra_head=f'<link rel="preload" as="image" href="{"../" * P.count("/")}img/{first["slug"]}/artwork.webp">', world=first["sky"])
 
-    # ---------- gift finder
-    quiz = "".join(f"""<fieldset><legend><b>{k:02d}</b> {e(w[g])}</legend>
-{''.join(f'<button type="button" data-group="{g}" data-value="{v}" aria-pressed="false">{e(name)}</button>' for v, name in fo[g].items())}</fieldset>""" for k, g in enumerate(("who", "when", "hobby", "mood"), 1))
-    limits = "".join(f'<label>{e(w[g])}<select name="{g}"><option value="">{e(w["any"])}</option>{"".join(f"<option value={v}>{e(name)}</option>" for v, name in fo[g].items())}</select></label>' for g in ("store", "item", "language"))
-    data = {"data": [{"key": d["img"], "who": d["who"], "when": d["when"], "mood": d["mood"], "hobby": d["niche"], "lang": d["lang"],
-                      "offers": [{"store": s, "item": i, "url": u} for s, i, u in offers(d)]} for d in show], "opts": fo, "w": w}
-    ideas = "".join(f"""<article data-key="{d['img']}">
-<a href="{{L}}designs/{d['slug']}/" class="poster" style="background:{d['color']}">{art(d, alt=d['summary'])}</a>
-<div class="idea-copy"><small>{e(o['hobby'][d['niche']])} · {e(w['print'])} · {e(o['language'][lbase(d['lang'])])}</small>
-<h3><a href="{{L}}designs/{d['slug']}/" lang="{d['lang']}">{e(d['name'])} ↗</a></h3><p>{e(d['why'][lang])}</p>
-<p class="extra">{e(d['extra'][lang])}</p><div class="result-tools" hidden>{offer_links(d, lang)}
-<details class="note"><summary>{e(w['write'])}</summary><label>{e(w['message'])}<textarea maxlength="220" rows="3">{e(d['quip'])}</textarea></label><small>{e(w['privacy'])}</small><button class="outline print-note">{e(w['printCard'])}</button></details></div></div></article>""" for d in show)
-    body = f"""<section class="finder"><div class="intro-gift"><div><h1>{e(w['findTitle'])}</h1><p>{e(w['intro'])}</p></div>
-<div class="parcel" aria-hidden="true"><div class="ribbon"></div><div class="lid"></div><div class="tag">?</div></div></div>
-<noscript><p>{e(w['fallback'])}</p></noscript>
-<form id="clues" hidden><div class="shortcuts"><strong>{e(w['sample'])}</strong>{''.join(f'<a href="#{e(h)}">{e(n[LI[lang]])} ↗</a>' for h, n in LAB['presets'])}</div>
-<details class="guess"><summary>{e(w['mystery'])}</summary><div>{''.join(f'<button type="button" data-guess="{d["img"]}">“{e(d["quip"])}”</button>' for d in show)}</div></details>
-<p>{e(w['hint'])}</p><div class="questions">{quiz}</div>
-<details id="limits"><summary>{e(w['limits'])}</summary><div>{limits}</div></details>
-<div class="actions"><button class="pill" type="submit">{BOX}{e(w['go'])}</button><button type="reset" class="reset">{e(w['clear'])}</button><output aria-live="polite"></output></div></form>
-<section id="results" tabindex="-1" hidden><div class="row"><h2>{e(w['picked'])}</h2><button class="edit">{e(w['edit'])} ↑</button></div>
-<p role="status"></p><div id="picks"></div>
-<div class="actions"><button class="outline share">{e(w['share'])}</button><small class="local-warning" hidden>{e(w['localLink'])}</small><button class="reset">{e(w['clear'])}</button><input readonly hidden aria-label="URL"></div></section>
-<details class="explain"><summary>{e(w['rules'])}</summary><p>{e(w['explain'])}</p></details></section>
-<section id="ideas"><h2>{e(w['try'])}</h2><div class="ideas">{ideas}</div></section>
-<div id="paper-card"><img alt=""><p></p></div>
-<script type="application/json" id="data">{json.dumps(data, ensure_ascii=False).replace('<', chr(92) + 'u003c')}</script>"""
+    # ---------- gift finder (the guessing game, see finder.py)
+    f_ = lambda k: finder.F[k][LI[lang]]
+    shirts = [{"id": d["img"], "shirt": True, "slug": d["slug"], "name": d["name"], "quip": d["quip"], "why": d["why"][lang], "color": d["color"], "size": d["_art"],
+               "tags": [finder.NICHE[d["niche"]]] if d["niche"] in finder.NICHE else [], "whens": [WHEN_SHIRT[d["niche"]]] if d["niche"] in WHEN_SHIRT else [],
+               "lang": print_lang(d), "offers": [{"store": s_, "item": i_, "url": u_, "label": PRODUCT_NAMES[lang][i_]} for s_, i_, u_ in offers(d)]} for d in show]
+    links = {}
+    for n in ns:
+        if n["slug"] in finder.NICHE: links.setdefault(finder.NICHE[n["slug"]], []).append((f"{{L}}niches/{n['slug']}/", n["title"]))
+    body = finder.body(lang, shirts, o["language"], {k: w[k] for k in ("write", "message", "privacy", "printCard")}, links)
     u = f"{HOME}{FINDER[lang]}/"
-    ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "@id": u, "url": u, "name": w["findTitle"], "description": w["intro"], "inLanguage": lang,
+    ld = [{"@context": "https://schema.org", "@type": "WebPage", "@id": u, "url": u, "name": f_("title"), "description": f_("seo_desc"), "inLanguage": lang,
            "isPartOf": {"@id": SITE_ID}, "publisher": {"@id": ORG_ID},
-           "breadcrumb": crumbs([(t["home"], HOME), (w["gift"], u)])}, itemlist(show, lang)]
-    page("finder", lang, f"{P}{FINDER[lang]}/index.html", f"{w['findTitle']} | {BRAND}", w["intro"], body, jsonld=ld, world="#bce1d3")
+           "breadcrumb": crumbs([(t["home"], HOME), (w["gift"], u)])},
+          {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in finder.F["faq"][lang]]}]
+    page("finder", lang, f"{P}{FINDER[lang]}/index.html", f_("seo_title"), f_("seo_desc"), body, jsonld=ld, world="#ffd9b0")
 
     # ---------- niches = topic hubs (pillar page per hobby)
     for n in ns:
@@ -572,8 +559,8 @@ def build_lang(lang):
 <div>{side[0]}{side[1]}</div></section>""" if imgs else f'<section class="wear">{side[0]}{side[1]}</section>'
         body = f"""<article class="design {tint(d)}">
 <p class="crumbs">{home}</p><section class="feature">{world(d, d['summary'])}
-<div class="buy"><a class="badge" href="{f"{fi}#hobby={d['niche']}" if stores else f"{{L}}niches/{d['niche']}/"}">{e(o['hobby'][d['niche']])} ↗</a><h1 lang="{d['lang']}">{e(d['name'])}</h1>
-<h3>{e(d['quip'])}</h3><p>{e(d['summary'])}</p><small>{e(w['print'])} · {e(o['language'][lbase(d['lang'])])}</small>
+<div class="buy"><a class="badge" href="{f"{fi}#what={finder.NICHE[d['niche']]}" if d['niche'] in finder.NICHE else f"{fi}#when={WHEN_SHIRT[d['niche']]}" if d['niche'] in WHEN_SHIRT else f"{{L}}niches/{d['niche']}/"}">{e(o['hobby'][d['niche']])} ↗</a><h1 lang="{d['lang']}">{e(d['name'])}</h1>
+<h3>{e(d['quip'])}</h3><p>{e(d['summary'])}</p><small>{e(w['print'])} · {e(o['language'][print_lang(d)])}</small>
 {buy}</div></section>
 {wear}
 <h2>{e(w['more'])}</h2>{grid(related)}
@@ -684,7 +671,8 @@ def main():
     if os.path.exists(OUT): shutil.rmtree(OUT)
     os.makedirs(os.path.join(OUT, "assets"))
     shutil.copy(os.path.join(SRC, "site.css"), os.path.join(OUT, "assets", "site.css"))
-    for f in ("site.js", "match.js"): shutil.copy(os.path.join(SRC, f), os.path.join(OUT, "assets", f))
+    for f in ("site.js", "match.js", "game.js", "game.css"): shutil.copy(os.path.join(SRC, f), os.path.join(OUT, "assets", f))
+    open(os.path.join(OUT, "assets", "gift-icons.svg"), "w", encoding="utf-8").write(finder.icons())
     shutil.copytree(os.path.join(SRC, "fonts"), os.path.join(OUT, "assets", "fonts"))
     build_images()
     for l in LANGS: build_lang(l)
